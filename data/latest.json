@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-11-27T21:45:56+00:00",
- "tone": "8 of 12 tracked prices rose and 4 fell. Biggest mover: Henry Hub gas -4.9% to 3.49 USD/mmBtu (as at Fri 27 Nov 19:44 GMT).",
+ "generated_at": "2026-11-28T14:27:36+00:00",
+ "tone": "7 of 12 tracked prices rose and 5 fell. Biggest mover: Henry Hub gas -4.9% to 3.49 USD/mmBtu (as at Sat 28 Nov 23:38 GMT).",
  "metrics": [
   {
    "id": "brent",
@@ -10,17 +10,19 @@
    "blurb": "The global benchmark price for crude oil. Most oil cargoes price off it.",
    "kpi": true,
    "fallback": "CNBC live quote, then the daily oil report, then EIA/FRED",
-   "value": 95.27,
-   "change": -1.3,
-   "as_of": "2026-11-27T20:00:00+00:00",
+   "value": 95.44,
+   "change": 0.17,
+   "as_of": "2026-11-28T05:00:00+00:00",
    "source": "ICE Brent Crude (Jan'27) via CNBC",
    "instrument": "ICE Brent Crude (Jan'27)",
+   "change_since": "2026-11-27T20:00:00+00:00",
+   "change_since_label": "Fri 27 Nov 20:00 GMT",
    "stale": false,
    "refreshed": true,
-   "collected_at": "2026-11-27T21:45:56+00:00",
-   "as_of_label": "Fri 27 Nov 20:00 GMT",
+   "collected_at": "2026-11-28T14:27:36+00:00",
+   "as_of_label": "Sat 28 Nov 05:00 GMT",
    "max_sessions": 1,
-   "age_days": 0.08,
+   "age_days": 0.4,
    "age_sessions": 0,
    "observed_today": true,
    "freshness": "current",
@@ -36,15 +38,15 @@
    "fallback": "CNBC live quote, then the daily oil report, then EIA/FRED",
    "value": 83.33,
    "change": -0.35,
-   "as_of": "2026-11-27T19:44:59+00:00",
+   "as_of": "2026-11-28T23:38:04+00:00",
    "source": "WTI Crude (Jan'27) via CNBC",
    "instrument": "WTI Crude (Jan'27)",
    "stale": false,
    "refreshed": true,
-   "collected_at": "2026-11-27T21:45:56+00:00",
-   "as_of_label": "Fri 27 Nov 19:44 GMT",
+   "collected_at": "2026-11-28T14:27:36+00:00",
+   "as_of_label": "Sat 28 Nov 23:38 GMT",
    "max_sessions": 1,
-   "age_days": 0.09,
+   "age_days": -0.38,
    "age_sessions": 0,
    "observed_today": true,
    "freshness": "current",
@@ -58,21 +60,23 @@
    "blurb": "Europe's benchmark gas price, set in the Netherlands.",
    "kpi": true,
    "fallback": "read from the daily European gas report",
-   "value": 87.8,
-   "change": null,
-   "as_of": "2026-11-25T22:00:21+00:00",
+   "value": 86.58,
+   "change": -1.22,
+   "as_of": "2026-11-27T22:00:23+00:00",
    "source": "Daily European gas report",
-   "source_url": "https://www.hellenicshippingnews.com/european-natural-gas-prices-drop-amid-forecasts-for-milder-temperatures/",
+   "source_url": "https://www.hellenicshippingnews.com/europe-gas-slides-toward-weekly-loss-diverging-from-crude-as-attacks-lift-oil/",
+   "change_since": "2026-11-25T22:00:21+00:00",
+   "change_since_label": "Wed 25 Nov 22:00 GMT",
    "stale": false,
    "refreshed": true,
-   "collected_at": "2026-11-27T21:45:56+00:00",
-   "as_of_label": "Wed 25 Nov 22:00 GMT",
+   "collected_at": "2026-11-28T14:27:36+00:00",
+   "as_of_label": "Fri 27 Nov 22:00 GMT",
    "max_sessions": 1,
-   "age_days": 1.99,
-   "age_sessions": 2,
+   "age_days": 0.69,
+   "age_sessions": 0,
    "observed_today": false,
-   "freshness": "lagged",
-   "lagged": true
+   "freshness": "current",
+   "lagged": false
   },
   {
    "id": "henry_hub",
@@ -84,15 +88,15 @@
    "fallback": "CNBC live quote, then EIA/FRED",
    "value": 3.486,
    "change": -0.172,
-   "as_of": "2026-11-27T19:44:59+00:00",
+   "as_of": "2026-11-28T23:38:05+00:00",
    "source": "Natural Gas (Jan'27) via CNBC",
    "instrument": "Natural Gas (Jan'27)",
    "stale": false,
    "refreshed": true,
-   "collected_at": "2026-11-27T21:45:56+00:00",
-   "as_of_label": "Fri 27 Nov 19:44 GMT",
+   "collected_at": "2026-11-28T14:27:36+00:00",
+   "as_of_label": "Sat 28 Nov 23:38 GMT",
    "max_sessions": 1,
-   "age_days": 0.09,
+   "age_days": -0.38,
    "age_sessions": 0,
    "observed_today": true,
    "freshness": "current",
@@ -112,10 +116,10 @@
    "source": "ICE API2 Rotterdam Coal via CNBC",
    "stale": true,
    "refreshed": false,
-   "collected_at": "2026-11-27T21:45:56+00:00",
+   "collected_at": "2026-11-28T14:27:36+00:00",
    "as_of_label": "Wed 25 Nov 22:05 GMT",
    "max_sessions": 2,
-   "age_days": 1.99,
+   "age_days": 2.68,
    "age_sessions": 2,
    "observed_today": false,
    "freshness": "stale",
@@ -131,15 +135,15 @@
    "fallback": "CNBC live quote (ULSD heating oil front-month)",
    "value": 3.719,
    "change": 0.0165,
-   "as_of": "2026-11-27T19:44:42+00:00",
+   "as_of": "2026-11-28T23:38:04+00:00",
    "source": "ULSD Heating Oil (Dec'26) via CNBC",
    "instrument": "ULSD Heating Oil (Dec'26)",
    "stale": false,
    "refreshed": true,
-   "collected_at": "2026-11-27T21:45:56+00:00",
-   "as_of_label": "Fri 27 Nov 19:44 GMT",
+   "collected_at": "2026-11-28T14:27:36+00:00",
+   "as_of_label": "Sat 28 Nov 23:38 GMT",
    "max_sessions": 1,
-   "age_days": 0.09,
+   "age_days": -0.38,
    "age_sessions": 0,
    "observed_today": true,
    "freshness": "current",
@@ -155,15 +159,15 @@
    "fallback": "CNBC live quote (RBOB front-month)",
    "value": 2.4489,
    "change": 0.0066,
-   "as_of": "2026-11-27T19:37:41+00:00",
+   "as_of": "2026-11-28T23:38:05+00:00",
    "source": "RBOB Gas (Dec'26) via CNBC",
    "instrument": "RBOB Gas (Dec'26)",
    "stale": false,
    "refreshed": true,
-   "collected_at": "2026-11-27T21:45:56+00:00",
-   "as_of_label": "Fri 27 Nov 19:37 GMT",
+   "collected_at": "2026-11-28T14:27:36+00:00",
+   "as_of_label": "Sat 28 Nov 23:38 GMT",
    "max_sessions": 1,
-   "age_days": 0.09,
+   "age_days": -0.38,
    "age_sessions": 0,
    "observed_today": true,
    "freshness": "current",
@@ -179,17 +183,17 @@
    "fallback": "CNBC live quote",
    "value": 12.84,
    "change": 0.32,
-   "as_of": "2026-11-27T20:30:00+00:00",
+   "as_of": "2026-11-27T00:00:00+00:00",
    "source": "Breakwave Dry Bulk Shipping ETF via CNBC",
    "instrument": "Breakwave Dry Bulk Shipping ETF",
    "stale": false,
    "refreshed": true,
-   "collected_at": "2026-11-27T21:45:56+00:00",
-   "as_of_label": "Fri 27 Nov 20:30 GMT",
+   "collected_at": "2026-11-28T14:27:36+00:00",
+   "as_of_label": "Fri 27 Nov",
    "max_sessions": 2,
-   "age_days": 0.05,
+   "age_days": 1.6,
    "age_sessions": 0,
-   "observed_today": true,
+   "observed_today": false,
    "freshness": "current",
    "lagged": false
   },
@@ -203,17 +207,17 @@
    "fallback": "CNBC live quote",
    "value": 839.8,
    "change": 12.65,
-   "as_of": "2026-11-27T18:10:00+00:00",
+   "as_of": "2026-11-27T00:00:00+00:00",
    "source": "Breakwave Tanker Shipping ETF via CNBC",
    "instrument": "Breakwave Tanker Shipping ETF",
    "stale": false,
    "refreshed": true,
-   "collected_at": "2026-11-27T21:45:56+00:00",
-   "as_of_label": "Fri 27 Nov 18:10 GMT",
+   "collected_at": "2026-11-28T14:27:36+00:00",
+   "as_of_label": "Fri 27 Nov",
    "max_sessions": 2,
-   "age_days": 0.15,
+   "age_days": 1.6,
    "age_sessions": 0,
-   "observed_today": true,
+   "observed_today": false,
    "freshness": "current",
    "lagged": false
   },
@@ -231,10 +235,10 @@
    "source_url": "https://www.hellenicshippingnews.com/baltic-dry-index-scales-near-2-month-peak/",
    "stale": false,
    "refreshed": true,
-   "collected_at": "2026-11-27T21:45:56+00:00",
+   "collected_at": "2026-11-28T14:27:36+00:00",
    "as_of_label": "Wed 25 Nov 22:00 GMT",
    "max_sessions": 2,
-   "age_days": 1.99,
+   "age_days": 2.69,
    "age_sessions": 2,
    "observed_today": false,
    "freshness": "current",
@@ -254,10 +258,10 @@
    "source_url": "https://www.hellenicshippingnews.com/baltic-dry-index-up-for-4th-day-3/",
    "stale": false,
    "refreshed": true,
-   "collected_at": "2026-11-27T21:45:56+00:00",
+   "collected_at": "2026-11-28T14:27:36+00:00",
    "as_of_label": "Thu 26 Nov 22:00 GMT",
    "max_sessions": 2,
-   "age_days": 0.99,
+   "age_days": 1.69,
    "age_sessions": 1,
    "observed_today": false,
    "freshness": "current",
@@ -277,10 +281,10 @@
    "source_url": "https://www.hellenicshippingnews.com/baltic-dry-index-up-for-4th-day-3/",
    "stale": false,
    "refreshed": true,
-   "collected_at": "2026-11-27T21:45:56+00:00",
+   "collected_at": "2026-11-28T14:27:36+00:00",
    "as_of_label": "Thu 26 Nov 22:00 GMT",
    "max_sessions": 2,
-   "age_days": 0.99,
+   "age_days": 1.69,
    "age_sessions": 1,
    "observed_today": false,
    "freshness": "current",
@@ -294,18 +298,20 @@
    "blurb": "The Baltic Exchange's headline dry bulk freight index. Published late afternoon London time, so a morning brief shows the previous session.",
    "kpi": true,
    "value": 3137,
-   "change": -15,
-   "as_of": "2026-11-27T13:00:50+00:00",
+   "change": 0,
+   "as_of": "2026-11-27T22:00:57+00:00",
    "source": "Baltic Exchange via Hellenic Shipping News",
-   "source_url": "https://www.hellenicshippingnews.com/baltic-dry-index-falls-to-3137-down-15-points/",
+   "source_url": "https://www.hellenicshippingnews.com/baltic-dry-index-falls-on-friday-but-rises-4-6-this-week/",
+   "change_since": "2026-11-27T13:00:50+00:00",
+   "change_since_label": "Fri 27 Nov 13:00 GMT",
    "stale": false,
    "refreshed": true,
-   "collected_at": "2026-11-27T21:45:56+00:00",
-   "as_of_label": "Fri 27 Nov 13:00 GMT",
+   "collected_at": "2026-11-28T14:27:36+00:00",
+   "as_of_label": "Fri 27 Nov 22:00 GMT",
    "max_sessions": 2,
-   "age_days": 0.37,
+   "age_days": 0.69,
    "age_sessions": 0,
-   "observed_today": true,
+   "observed_today": false,
    "freshness": "current",
    "lagged": false
   },
@@ -316,14 +322,14 @@
    "group": "bunkers",
    "blurb": "Price of the main low-sulphur marine fuel at the world's biggest bunker port.",
    "kpi": true,
-   "value": 811.5,
-   "change": 2.0,
-   "as_of": "2026-11-27T21:46:29+00:00",
+   "value": 831.5,
+   "change": 20.0,
+   "as_of": "2026-11-28T14:28:10+00:00",
    "source": "shipandbunker.com",
    "stale": false,
    "refreshed": true,
-   "collected_at": "2026-11-27T21:45:56+00:00",
-   "as_of_label": "Fri 27 Nov 21:46 GMT",
+   "collected_at": "2026-11-28T14:27:36+00:00",
+   "as_of_label": "Sat 28 Nov 14:28 GMT",
    "max_sessions": 1,
    "age_days": 0.0,
    "age_sessions": 0,
@@ -338,14 +344,14 @@
    "group": "bunkers",
    "blurb": "The same fuel in Europe's biggest bunker port.",
    "kpi": false,
-   "value": 692.5,
-   "change": 16.5,
-   "as_of": "2026-11-27T21:46:29+00:00",
+   "value": 687.0,
+   "change": -5.5,
+   "as_of": "2026-11-28T14:28:10+00:00",
    "source": "shipandbunker.com",
    "stale": false,
    "refreshed": true,
-   "collected_at": "2026-11-27T21:45:56+00:00",
-   "as_of_label": "Fri 27 Nov 21:46 GMT",
+   "collected_at": "2026-11-28T14:27:36+00:00",
+   "as_of_label": "Sat 28 Nov 14:28 GMT",
    "max_sessions": 1,
    "age_days": 0.0,
    "age_sessions": 0,
@@ -360,14 +366,14 @@
    "group": "bunkers",
    "blurb": "The Middle East bunker hub, where most VLCC voyages refuel.",
    "kpi": false,
-   "value": 799.0,
-   "change": 19.0,
-   "as_of": "2026-11-27T21:46:29+00:00",
+   "value": 804.0,
+   "change": 5.0,
+   "as_of": "2026-11-28T14:28:10+00:00",
    "source": "shipandbunker.com",
    "stale": false,
    "refreshed": true,
-   "collected_at": "2026-11-27T21:45:56+00:00",
-   "as_of_label": "Fri 27 Nov 21:46 GMT",
+   "collected_at": "2026-11-28T14:27:36+00:00",
+   "as_of_label": "Sat 28 Nov 14:28 GMT",
    "max_sessions": 1,
    "age_days": 0.0,
    "age_sessions": 0,
@@ -382,14 +388,14 @@
    "group": "bunkers",
    "blurb": "The US Gulf bunker price.",
    "kpi": false,
-   "value": 739.5,
-   "change": 19.5,
-   "as_of": "2026-11-27T21:46:29+00:00",
+   "value": 734.5,
+   "change": -5.0,
+   "as_of": "2026-11-28T14:28:10+00:00",
    "source": "shipandbunker.com",
    "stale": false,
    "refreshed": true,
-   "collected_at": "2026-11-27T21:45:56+00:00",
-   "as_of_label": "Fri 27 Nov 21:46 GMT",
+   "collected_at": "2026-11-28T14:27:36+00:00",
+   "as_of_label": "Sat 28 Nov 14:28 GMT",
    "max_sessions": 1,
    "age_days": 0.0,
    "age_sessions": 0,
@@ -404,24 +410,24 @@
    "group": "energy",
    "blurb": "Roughly what a refinery makes turning a barrel of crude into diesel. Computed as the gasoil price converted to barrels minus Brent. Fat margins make refineries run hard, which creates product tanker cargo.",
    "kpi": false,
-   "value": 60.93,
+   "value": 60.76,
    "change": null,
-   "as_of": "2026-11-27T19:44:42+00:00",
+   "as_of": "2026-11-28T05:00:00+00:00",
    "source": "derived: gasoil − brent",
    "stale": false,
-   "age_days": 0.09,
+   "age_days": 0.4,
    "derived_from": [
     "gasoil",
     "brent"
    ],
-   "collected_at": "2026-11-27T21:45:56+00:00",
-   "as_of_label": "Fri 27 Nov 19:44 GMT",
+   "collected_at": "2026-11-28T14:27:36+00:00",
+   "as_of_label": "Sat 28 Nov 05:00 GMT",
    "max_sessions": 1,
    "age_sessions": 0,
    "observed_today": true,
    "freshness": "current",
    "lagged": false,
-   "derived_freshness_from": "gasoil"
+   "derived_freshness_from": "brent"
   },
   {
    "id": "brent_wti_spread",
@@ -430,24 +436,24 @@
    "group": "energy",
    "blurb": "How much more Brent costs than WTI. A wide gap makes exporting US crude profitable, which means more long-haul cargoes and stronger tanker demand.",
    "kpi": false,
-   "value": 11.94,
+   "value": 12.11,
    "change": null,
-   "as_of": "2026-11-27T19:44:59+00:00",
+   "as_of": "2026-11-28T05:00:00+00:00",
    "source": "derived: brent − wti",
    "stale": false,
-   "age_days": 0.09,
+   "age_days": 0.4,
    "derived_from": [
     "brent",
     "wti"
    ],
-   "collected_at": "2026-11-27T21:45:56+00:00",
-   "as_of_label": "Fri 27 Nov 19:44 GMT",
+   "collected_at": "2026-11-28T14:27:36+00:00",
+   "as_of_label": "Sat 28 Nov 05:00 GMT",
    "max_sessions": 1,
    "age_sessions": 0,
    "observed_today": true,
    "freshness": "current",
    "lagged": false,
-   "derived_freshness_from": "wti"
+   "derived_freshness_from": "brent"
   }
  ],
  "rates": [
@@ -463,10 +469,10 @@
    "source": "Baltic Exchange via Reuters/Hellenic",
    "status": "ok",
    "source_url": "https://www.hellenicshippingnews.com/vlcc-market-moved-higher-last-week/",
-   "collected_at": "2026-11-27T21:45:56+00:00",
+   "collected_at": "2026-11-28T14:27:36+00:00",
    "as_of_label": "Sun 22 Nov 22:00 GMT",
    "max_sessions": 9,
-   "age_days": 4.99,
+   "age_days": 5.69,
    "age_sessions": 5,
    "observed_today": false,
    "freshness": "current",
@@ -485,10 +491,10 @@
    "source": "Baltic Exchange via Reuters/Hellenic",
    "status": "ok",
    "source_url": "https://www.hellenicshippingnews.com/vlcc-market-moved-higher-last-week/",
-   "collected_at": "2026-11-27T21:45:56+00:00",
+   "collected_at": "2026-11-28T14:27:36+00:00",
    "as_of_label": "Sun 22 Nov 22:00 GMT",
    "max_sessions": 9,
-   "age_days": 4.99,
+   "age_days": 5.69,
    "age_sessions": 5,
    "observed_today": false,
    "freshness": "current",
@@ -507,10 +513,10 @@
    "source": "Baltic Exchange via Reuters/Hellenic",
    "status": "ok",
    "source_url": "https://www.hellenicshippingnews.com/vlcc-market-moved-higher-last-week/",
-   "collected_at": "2026-11-27T21:45:56+00:00",
+   "collected_at": "2026-11-28T14:27:36+00:00",
    "as_of_label": "Sun 22 Nov 22:00 GMT",
    "max_sessions": 9,
-   "age_days": 4.99,
+   "age_days": 5.69,
    "age_sessions": 5,
    "observed_today": false,
    "freshness": "current",
@@ -529,10 +535,10 @@
    "source": "Baltic Exchange via Reuters/Hellenic",
    "status": "ok",
    "source_url": "https://www.hellenicshippingnews.com/vlcc-market-moved-higher-last-week/",
-   "collected_at": "2026-11-27T21:45:56+00:00",
+   "collected_at": "2026-11-28T14:27:36+00:00",
    "as_of_label": "Sun 22 Nov 22:00 GMT",
    "max_sessions": 9,
-   "age_days": 4.99,
+   "age_days": 5.69,
    "age_sessions": 5,
    "observed_today": false,
    "freshness": "current",
@@ -551,10 +557,10 @@
    "source": "Baltic Exchange via Reuters/Hellenic",
    "status": "ok",
    "source_url": "https://www.hellenicshippingnews.com/vlcc-market-moved-higher-last-week/",
-   "collected_at": "2026-11-27T21:45:56+00:00",
+   "collected_at": "2026-11-28T14:27:36+00:00",
    "as_of_label": "Sun 22 Nov 22:00 GMT",
    "max_sessions": 9,
-   "age_days": 4.99,
+   "age_days": 5.69,
    "age_sessions": 5,
    "observed_today": false,
    "freshness": "current",
@@ -573,10 +579,10 @@
    "source": "Baltic Exchange via Reuters/Hellenic",
    "status": "ok",
    "source_url": "https://www.hellenicshippingnews.com/vlcc-market-moved-higher-last-week/",
-   "collected_at": "2026-11-27T21:45:56+00:00",
+   "collected_at": "2026-11-28T14:27:36+00:00",
    "as_of_label": "Sun 22 Nov 22:00 GMT",
    "max_sessions": 9,
-   "age_days": 4.99,
+   "age_days": 5.69,
    "age_sessions": 5,
    "observed_today": false,
    "freshness": "current",
@@ -595,7 +601,7 @@
    "source": null,
    "status": "unavailable",
    "why_unavailable": "Not quoted in the latest published market report. The Baltic assessment itself is a paid product; this row fills whenever the figure appears in the public commentary.",
-   "collected_at": "2026-11-27T21:45:56+00:00",
+   "collected_at": "2026-11-28T14:27:36+00:00",
    "as_of_label": null,
    "max_sessions": 2,
    "age_days": null,
@@ -617,7 +623,7 @@
    "source": null,
    "status": "unavailable",
    "why_unavailable": "Not quoted in the latest published market report. The Baltic assessment itself is a paid product; this row fills whenever the figure appears in the public commentary.",
-   "collected_at": "2026-11-27T21:45:56+00:00",
+   "collected_at": "2026-11-28T14:27:36+00:00",
    "as_of_label": null,
    "max_sessions": 2,
    "age_days": null,
@@ -639,7 +645,7 @@
    "source": null,
    "status": "unavailable",
    "why_unavailable": "Not quoted in the latest published market report. The Baltic assessment itself is a paid product; this row fills whenever the figure appears in the public commentary.",
-   "collected_at": "2026-11-27T21:45:56+00:00",
+   "collected_at": "2026-11-28T14:27:36+00:00",
    "as_of_label": null,
    "max_sessions": 2,
    "age_days": null,
@@ -661,7 +667,7 @@
    "source": null,
    "status": "unavailable",
    "why_unavailable": "Not quoted in the latest published market report. The Baltic assessment itself is a paid product; this row fills whenever the figure appears in the public commentary.",
-   "collected_at": "2026-11-27T21:45:56+00:00",
+   "collected_at": "2026-11-28T14:27:36+00:00",
    "as_of_label": null,
    "max_sessions": 2,
    "age_days": null,
@@ -683,10 +689,10 @@
    "source": "Baltic Exchange via Reuters/Hellenic",
    "status": "ok",
    "source_url": "https://www.hellenicshippingnews.com/lng-market-remained-under-pressure-last-week-as-lpgs-firmed/",
-   "collected_at": "2026-11-27T21:45:56+00:00",
+   "collected_at": "2026-11-28T14:27:36+00:00",
    "as_of_label": "Mon 23 Nov 11:00 GMT",
    "max_sessions": 9,
-   "age_days": 4.45,
+   "age_days": 5.14,
    "age_sessions": 4,
    "observed_today": false,
    "freshness": "current",
@@ -705,10 +711,10 @@
    "source": "Baltic Exchange via Reuters/Hellenic",
    "status": "ok",
    "source_url": "https://www.hellenicshippingnews.com/lng-market-remained-under-pressure-last-week-as-lpgs-firmed/",
-   "collected_at": "2026-11-27T21:45:56+00:00",
+   "collected_at": "2026-11-28T14:27:36+00:00",
    "as_of_label": "Mon 23 Nov 11:00 GMT",
    "max_sessions": 9,
-   "age_days": 4.45,
+   "age_days": 5.14,
    "age_sessions": 4,
    "observed_today": false,
    "freshness": "current",
@@ -727,10 +733,10 @@
    "source": "Baltic Exchange via Reuters/Hellenic",
    "status": "ok",
    "source_url": "https://www.hellenicshippingnews.com/lng-market-remained-under-pressure-last-week-as-lpgs-firmed/",
-   "collected_at": "2026-11-27T21:45:56+00:00",
+   "collected_at": "2026-11-28T14:27:36+00:00",
    "as_of_label": "Mon 23 Nov 11:00 GMT",
    "max_sessions": 9,
-   "age_days": 4.45,
+   "age_days": 5.14,
    "age_sessions": 4,
    "observed_today": false,
    "freshness": "current",
@@ -749,10 +755,10 @@
    "source": "Baltic Exchange via Reuters/Hellenic",
    "status": "ok",
    "source_url": "https://www.hellenicshippingnews.com/lng-market-remained-under-pressure-last-week-as-lpgs-firmed/",
-   "collected_at": "2026-11-27T21:45:56+00:00",
+   "collected_at": "2026-11-28T14:27:36+00:00",
    "as_of_label": "Mon 23 Nov 11:00 GMT",
    "max_sessions": 9,
-   "age_days": 4.45,
+   "age_days": 5.14,
    "age_sessions": 4,
    "observed_today": false,
    "freshness": "current",
@@ -1292,20 +1298,38 @@
     "nordic": false
    },
    {
-    "title": "US Disables Chinese-Owned Bulker Running the Iran Blockade",
-    "link": "https://maritime-executive.com/article/us-disables-chinese-owned-bulker-running-the-iran-blockade",
-    "published": "2026-11-27T21:23:26+00:00",
-    "summary": "US Central Command is reporting that American forces disabled a Chinese-owned bulker on Thursday, November 26, which it is accusing of attempting to r...",
+    "title": "Elaine Chao Outlines Priorities for U.S. Maritime Future at Webb Institute",
+    "link": "https://maritime-executive.com/article/elaine-chao-outlines-priorities-for-us-maritime-future-at-webb-institute",
+    "published": "2026-11-28T02:36:25+00:00",
+    "summary": "Webb Institute welcomed the Honorable Elaine Chao, 18th U.S. Secretary of Transportation and 24th U.S. Secretary of Labor, on November 16, 2026, and c...",
     "source": "Maritime Executive",
     "kind": "market",
     "nordic": false
    },
    {
-    "title": "HMM and NEXTPOWER Agree on Green Sailing Service Partnership",
-    "link": "https://www.hellenicshippingnews.com/hmm-and-nextpower-agree-on-green-sailing-service-partnership/",
-    "published": "2026-11-27T18:00:59+00:00",
-    "summary": "HMM has entered into a strategic partnership with NEXTPOWER, a U.S.-based global renewable energy company, under its Green Sailing Service program. This collaboration facilitates the transfer of verified greenhouse gas (GHG) emission reductions, supporting NEXTPOWER’s sustainability commitments and supply chain decarbonization goals. HMM’s ‘Green Sailing Service’ transfers GHG reductions achieved by using low-carbon ",
+    "title": "‘Everything is at stake’ going into MEPC 85, warns UCL’s Smith",
+    "link": "https://ship.energy/information/everything-is-at-stake-going-into-mepc-85-warns-ucls-smith/",
+    "published": "2026-11-28T01:00:00+00:00",
+    "summary": "The IMO’s 23rd Intersessional Working Group on GHG emissions (ISWG-GHG 23) has concluded in London, with Dr Tristan Smith, Professor of Energy and Transport at UCL Shipping and Oceans Research Group, warning that ‘everything is at stake’ going into next week’s MEPC 85 meeting, where member states will attempt to reach consensus on the Net Zero Framework (NZF). In a statement issued on 27 November, UCL said that while",
+    "source": "Bunkerspot",
+    "kind": "market",
+    "nordic": false
+   },
+   {
+    "title": "Shipping Industry Statement Calling for Convergence Towards Pragmatic Alternative Global Framework",
+    "link": "https://www.hellenicshippingnews.com/shipping-industry-statement-calling-for-convergence-towards-pragmatic-alternative-global-framework/",
+    "published": "2026-11-27T22:00:59+00:00",
+    "summary": "As the International Maritime Organization prepares for MEPC 85, the industry calls on Member States to seize this opportunity to bridge differences surrounding the IMO Mid-Term Measures and converge toward an alternative global framework. The industry highlights preference for a globally aligned and effective regulatory framework over fragmented regional measures undermining a coherent approach for ...",
     "source": "Hellenic Shipping News",
+    "kind": "market",
+    "nordic": false
+   },
+   {
+    "title": "Precious Shipping lines up five-ship buying spree",
+    "link": "https://splash247.com/precious-shipping-lines-up-five-ship-buying-spree/",
+    "published": "2026-11-27T17:50:09+00:00",
+    "summary": "Thailand’s Precious Shipping is lining up the acquisition of five more vessels through a fresh series of joint ventures with Malaysia’s Emstraits Navigation and Singapore-based Lianson Fleet. The Khalid Hashim-led dry bulk owner said its wholly owned Singapore subsidiary, PSL Energy, had signed five joint venture agreements with the two companies, paving the way for …",
+    "source": "Splash247",
     "kind": "market",
     "nordic": false
    },
@@ -1337,24 +1361,6 @@
     "nordic": false
    },
    {
-    "title": "Fincantieri delivers Viking Libra cruise ship featuring hybrid propulsion",
-    "link": "https://ship.energy/energy/fincantieri-delivers-viking-libra-cruise-ship-featuring-hybrid-propulsion/",
-    "published": "2026-11-26T12:45:13+00:00",
-    "summary": "Italian shipbuilder Fincantieri has delivered Viking Libra, a cruise ship built for Viking which incorporates a hybrid propulsion system that will use liquefied hydrogen and fuel cells. Construction of the 54,300 GT cruise ship was undertaken at Fincantieri’s Ancona shipyard, where work is currently underway on a sister ship, Viking Astrea, which will also have the same hybrid propulsion system The delivery ceremony ",
-    "source": "Bunkerspot",
-    "kind": "market",
-    "nordic": false
-   },
-   {
-    "title": "BIMCO puts ship-to-ship transfer costs on charterers",
-    "link": "https://splash247.com/bimco-puts-ship-to-ship-transfer-costs-on-charterers/",
-    "published": "2026-11-26T11:54:00+00:00",
-    "summary": "Shipping organisation BIMCO has released a new standard clause for tanker charterparties that places the costs and risks of ship-to-ship cargo transfers on charterers while preserving the master’s authority over vessel safety. Published this week, the clause covers conventional and gas tankers, including cargo transfers involving onshore and offshore installations. Under the wording, charterers ordering …",
-    "source": "Splash247",
-    "kind": "market",
-    "nordic": false
-   },
-   {
     "title": "CMA Shipping",
     "link": "",
     "published": "2027-03-16T15:00:00+00:00",
@@ -1364,22 +1370,40 @@
     "nordic": false
    },
    {
-    "title": "Russia Plans to Build Railway Ferries to Supply Cut-off Kaliningrad",
-    "link": "https://maritime-executive.com/article/russia-plans-to-build-railway-ferries-to-supply-cut-off-kaliningrad",
-    "published": "2026-11-27T20:43:00+00:00",
-    "summary": "Russia is building two railway ferries in the expectation that land routes from mainland Russia to the exclave of Kaliningrad will be further restrict...",
+    "title": "Austal USA Completes First Drydocking Event, Wins LCS 30 DSRA Contract",
+    "link": "https://maritime-executive.com/article/austal-usa-completes-first-drydocking-event-wins-lcs-30-dsra-contract",
+    "published": "2026-11-28T02:35:56+00:00",
+    "summary": "The first Navy ship at Austal USA's West Coast repair facility, onsite for repairs requiring a dry dock, successfully exited Dry Dock Independence rec...",
     "source": "Maritime Executive",
     "kind": "market",
     "nordic": false
    },
    {
-    "title": "At the Helm of Change: Athens to Host Critical Maritime Industry Conversations in 2027",
-    "link": "https://www.hellenicshippingnews.com/at-the-helm-of-change-athens-to-host-critical-maritime-industry-conversations-in-2027-2/",
-    "published": "2026-11-27T18:00:57+00:00",
-    "summary": "The future of shipping is being shaped by decisions made today. From the growing complexity of environmental regulations to the rapid advancement of maritime technology, the industry faces a period of transformation that demands more than theoretical solutions. On May 25-26, 2027, Athens will provide a meeting point for the people navigating these changes at ...",
+    "title": "MEPC 85: ‘I don’t expect the framework to be adopted in the form agreed in April 2025,’ says NAPA’s Pekka Pakkanen",
+    "link": "https://ship.energy/information/mepc-85-i-dont-expect-the-framework-to-be-adopted-in-the-form-agreed-in-april-2025-says-napas-pekka-pakkanen/",
+    "published": "2026-11-27T17:40:36+00:00",
+    "summary": "Pekka Pakkanen Executive Vice President, Shipping Solutions at NAPA, has told ship.energy that the ‘best outcome’ for MEPC 85 ‘would be adoption of the Net-Zero Framework… with its fuel standard and pricing mechanism intact’ – but he conceded that: ‘Realistically, I don’t expect the framework to be adopted in the form agreed in April 2025.’ Summing up his best-case scenario for next week’s meeting in an email sent to",
+    "source": "Bunkerspot",
+    "kind": "market",
+    "nordic": false
+   },
+   {
+    "title": "Newbuilding Activity: Orderbook At All Time High",
+    "link": "https://www.hellenicshippingnews.com/newbuilding-activity-orderbook-at-all-time-high/",
+    "published": "2026-11-27T22:00:59+00:00",
+    "summary": "Newbuilding ordering activity is booming and this is starting to be reflected on the numbers. In a recent report, shipbroker Banchero Costa, revealed that “the orderbook for bulkcarriers, crude, product and chemical tankers, LNG and LPG carriers and containerships reached 172.3 mln CGT at end-October 2026 (5,488 ships), +24.0% y-o-y and the highest of all ...",
     "source": "Hellenic Shipping News",
     "kind": "market",
     "nordic": false
+   },
+   {
+    "title": "Marine Alliance snaps up German marine insurance broker Marincon",
+    "link": "https://splash247.com/marine-alliance-snaps-up-german-marine-insurance-broker-marincon/",
+    "published": "2026-11-27T13:42:53+00:00",
+    "summary": "Norwegian marine insurance group Marine Alliance has acquired Hamburg-based Marincon, adding a fourth specialist brokerage to its growing European network. The company has taken full ownership of Marincon GmbH & Co. KG, a marine and transport insurance broker established in 2004. Financial terms of the transaction were not disclosed. Marincon provides insurance services covering protection …",
+    "source": "Splash247",
+    "kind": "market",
+    "nordic": true
    },
    {
     "title": "Rio Tinto Ships First Ore From Giant Simandou Mine to Europe",
@@ -1409,49 +1433,49 @@
     "nordic": false
    },
    {
-    "title": "SeaRoad takes delivery of LNG-powered Ro-Ro",
-    "link": "https://ship.energy/energy/searoad-takes-delivery-of-lng-powered-ro-ro/",
-    "published": "2026-11-26T12:28:07+00:00",
-    "summary": "Melbourne-based SeaRoad has announced it has taken delivery of the LNG-powered Ro-Ro vessel, SeaRoad I. As previously reported by ship.energy, the 210-metre-long vessel, which is now Australia-flagged, was built at FSG Shipyard in Germany. The contract was signed in 2021 and the keel was laid in September 2023. Having completed sea trials, a flag ceremony was held in Germany on Monday (23 November) to mark the delive",
-    "source": "Bunkerspot",
-    "kind": "market",
-    "nordic": false
-   },
-   {
-    "title": "Polish offshore wind rules draw Danish shipowner backlash",
-    "link": "https://splash247.com/polish-offshore-wind-rules-draw-danish-shipowner-backlash/",
-    "published": "2026-11-26T11:19:00+00:00",
-    "summary": "Danish shipowners have raised concerns at EU level over new Polish vessel certification requirements, warning that additional inspections are making it harder for foreign operators to compete for offshore wind and marine construction contracts in the Baltic Sea. Industry association Danish Shipping has challenged rules requiring certain foreign-flagged vessels below 500 gt to undergo additional …",
-    "source": "Splash247",
-    "kind": "market",
-    "nordic": true
-   },
-   {
-    "title": "OFAC Iran-sanctioned tanker crosses US blockade",
+    "title": "US forces disable bulker day after it turned back from blockade",
     "link": "",
-    "published": "2026-11-27T09:41:27+00:00",
-    "summary": "Windward flagged up two OFAC sanctioned tankers that appeared to be openly lining up attempts to run the US blockade at the edge of the Gulf of Oman",
+    "published": "2026-11-28T06:31:07+00:00",
+    "summary": "US Central Command said its forces disabled the Pacific Archer in the Gulf of Oman after it tried to run its blockade of Iranian ports",
     "source": "Seatrade Maritime",
     "kind": "market",
     "nordic": false
    },
    {
-    "title": "Dutch Court Auctions Bulkers for Crew Wages as Fraud Allegations Loom",
-    "link": "https://maritime-executive.com/article/dutch-court-auctions-bulkers-for-crew-wages-as-fraud-allegations-loom",
-    "published": "2026-11-27T20:09:52+00:00",
-    "summary": "A Dutch court is moving forward with the sale of bulkers owned by a bankrupt shipping company, using the proceeds to settle the crews’ back-wage claim...",
+    "title": "Carnival Corporation Hosts Caribbean Tourism Leaders Aboard AIDAbella",
+    "link": "https://maritime-executive.com/article/carnival-corporation-hosts-caribbean-tourism-leaders-aboard-aidabella",
+    "published": "2026-11-28T02:35:12+00:00",
+    "summary": "Carnival Corporation (NYSE: CCL), the world's largest cruise company, shared its approach to community engagement and onboard environmental operations...",
     "source": "Maritime Executive",
     "kind": "market",
-    "nordic": true
+    "nordic": false
    },
    {
-    "title": "KCC taking concrete steps on whale exposure with insights from HUB Ocean",
-    "link": "https://www.hellenicshippingnews.com/kcc-taking-concrete-steps-on-whale-exposure-with-insights-from-hub-ocean/",
-    "published": "2026-11-27T18:00:57+00:00",
-    "summary": "In 2025, Klaveness Combination Carriers ASA (KCC) and HUB Ocean announced a collaboration to better understand how KCC’s shipping operations interact with sensitive marine ecosystems. Now, KCC is taking the next steps to turn those insights into action. The project saw HUB Ocean develop a data product that combines KCC’s AIS and operational data with ...",
+    "title": "MEPC 85: ‘I hope for the best but plan for the worst’ – Smart Green Shipping",
+    "link": "https://ship.energy/information/mepc-85-i-hope-for-the-best-but-plan-for-the-worst-smart-green-shipping/",
+    "published": "2026-11-27T15:54:05+00:00",
+    "summary": "Diane Gilpin, CEO / Founder of Smart Green Shipping, has informed ship.energy ahead of MEPC85 that: ‘I hope for the best but plan for the worst’. In an email sent today (27 November), the wind technology company leader said that while she’d be thrilled to see the full Net Zero Framework (NZF) adopted next week, she was losing faith in the United Nations process. She explained: ‘COP31 failed to deliver, MEPC 85 couldn",
+    "source": "Bunkerspot",
+    "kind": "market",
+    "nordic": false
+   },
+   {
+    "title": "How emission reduction and commercial outcomes go hand in hand",
+    "link": "https://www.hellenicshippingnews.com/how-emission-reduction-and-commercial-outcomes-go-hand-in-hand/",
+    "published": "2026-11-27T22:00:58+00:00",
+    "summary": "As maritime emissions regulation becomes increasingly complex, owners, operators and charterers face a growing challenge: understanding what carbon compliance means for their commercial decisions. With the FuelEU Maritime and the EU Emissions Trading System (EU ETS) regulations already influencing economics, and further developments at the International Maritime Organization (IMO) still under discussion, the cost of ",
     "source": "Hellenic Shipping News",
     "kind": "market",
-    "nordic": true
+    "nordic": false
+   },
+   {
+    "title": "Seamec lands fresh DSV charter offshore India",
+    "link": "https://splash247.com/seamec-lands-fresh-dsv-charter-offshore-india/",
+    "published": "2026-11-27T13:00:00+00:00",
+    "summary": "Indian offshore vessel operator Seamec has secured a charter from compatriot oil and gas company Hindustan Oil Exploration Company (HOEC) for one of its diving support vessels (DSVs). The Mumbai-based company signed a BIMCO charterparty to deploy the 1983-built Seamec III at an oilfield off India’s western coast. The vessel will undertake saturation and air …",
+    "source": "Splash247",
+    "kind": "market",
+    "nordic": false
    },
    {
     "title": "Building a Culture of Safety: Leadership, Accountability, and Workforce Commitment",
@@ -1481,47 +1505,47 @@
     "nordic": false
    },
    {
-    "title": "Sulnox secures U.S. patent for fuel oil reclamation technology",
-    "link": "https://ship.energy/energy/sulnox-secures-u-s-patent-for-fuel-oil-reclamation-technology/",
-    "published": "2026-11-26T12:23:56+00:00",
-    "summary": "Marine fuel additives company Sulnox has been granted a patent in the United States for its fuel oil reclamation technology, which is marketed as Sulnox Reclaim and manages the recovery of heavy fuel oil from ship slops. The patent protects an improved oil/water separation, or ‘demulsification’, process developed by Sulnox, incorporating its already patented Berol 6446 formulation. It provides additional US intellect",
-    "source": "Bunkerspot",
-    "kind": "market",
-    "nordic": false
-   },
-   {
-    "title": "Hanwha Ocean pulls out of 800MW offshore wind project",
-    "link": "https://splash247.com/hanwha-ocean-pulls-out-of-800mw-offshore-wind-project/",
-    "published": "2026-11-26T11:00:00+00:00",
-    "summary": "South Korean shipbuilding heavyweight Hanwha Ocean has pulled out of an 800MW offshore wind development off the country’s southwestern coast. The company confirmed in a regulatory filing on Wednesday that it had decided not to participate in the first phase of the Jeonbuk Southwest Offshore Wind Expansion project after reviewing the conditions surrounding the development. …",
-    "source": "Splash247",
-    "kind": "market",
-    "nordic": false
-   },
-   {
-    "title": "Guangdong plans Greater Bay Area world-class port cluster by 2030",
+    "title": "Container fleet correction set for 2028",
     "link": "",
-    "published": "2026-11-27T07:12:58+00:00",
-    "summary": "Annual cargo handling capacity of Guangdong is expected to hit 2.4 billion tonnes",
+    "published": "2026-11-27T23:45:34+00:00",
+    "summary": "Shipbroker Braemar believes that the fleet correction is coming, but the major influx of capacity will be in 2028, the immediate future is less certain.",
     "source": "Seatrade Maritime",
     "kind": "market",
     "nordic": false
    },
    {
-    "title": "Iran Ponders How to Break the US Naval Blockade – and Concludes it Can’t",
-    "link": "https://maritime-executive.com/article/iran-ponders-how-to-break-the-us-naval-blockade-and-concludes-it-can-t",
-    "published": "2026-11-27T19:05:22+00:00",
-    "summary": "In an extraordinary piece of journalism, considering how tightly the press is controlled in Iran, an editorial published on the WANA News Agency websi...",
+    "title": "Record Number of Entries for TT Club Innovation in Safety Awards",
+    "link": "https://maritime-executive.com/article/record-number-of-entries-for-tt-club-innovation-in-safety-awards",
+    "published": "2026-11-28T01:37:08+00:00",
+    "summary": "A record 62 entries have been submitted for the TT Club Innovation in Safety Awards, demonstrating the cargo handling and logistics industry's growing...",
     "source": "Maritime Executive",
     "kind": "market",
     "nordic": false
    },
    {
-    "title": "DP World And H.Essers Win Logistics Award For Belgium-Spain Freight Rail Service",
-    "link": "https://www.hellenicshippingnews.com/dp-world-and-h-essers-win-logistics-award-for-belgium-spain-freight-rail-service/",
-    "published": "2026-11-27T18:00:53+00:00",
-    "summary": "DP World’s Marine Services business, Multimodal Solutions (“Multimodal Solutions”) and H.Essers have jointly received the 2026 Trailblazing Logistics Service Provider Award (Baanbrekende Logistieke Dienstverlener) from the Flanders Institute for Logistics (VIL), recognising their innovative rail freight service connecting Belgium and Spain. The partnership demonstrates how logistics providers can combine cargo volume",
+    "title": "Brazil’s Log-In Logística using Spinergie to strengthen vessel reporting and regulatory compliance",
+    "link": "https://ship.energy/technology/brazils-log-in-logistica-using-spinergie-to-strengthen-vessel-reporting-and-regulatory-compliance/",
+    "published": "2026-11-27T11:25:45+00:00",
+    "summary": "The Brazilian shipping and logistics company Log-In Logística has selected Spinergie to consolidate and streamline vessel reporting and regulatory compliance across its fleet of nine container ships. Before deploying the Spinergie solution, Log-In Logística’s marine operations and performance teams were managing voyage data across multiple Excel-based workflows, which meant there were risks of data gaps between sea p",
+    "source": "Bunkerspot",
+    "kind": "market",
+    "nordic": false
+   },
+   {
+    "title": "Baltic Dry Index Falls on Friday, But Rises 4.6% This Week",
+    "link": "https://www.hellenicshippingnews.com/baltic-dry-index-falls-on-friday-but-rises-4-6-this-week/",
+    "published": "2026-11-27T22:00:57+00:00",
+    "summary": "The Baltic Dry index decreased 0.5% to 3,137 on Friday, but rose 4.6% for the week. The capesize index, which typically transports 150,000-metric-ton cargoes including iron ore and coal, fell 1.5% to 5,023, but was up 5.1% for the week. The panamax index, which usually carry 60,000 to 70,000 tons of coal or grain, went ...",
     "source": "Hellenic Shipping News",
+    "kind": "market",
+    "nordic": false
+   },
+   {
+    "title": "Netherlands opens 2GW offshore wind tender",
+    "link": "https://splash247.com/netherlands-opens-2gw-offshore-wind-tender/",
+    "published": "2026-11-27T12:00:00+00:00",
+    "summary": "The Netherlands has launched tenders for two offshore wind farms with a combined generating capacity of 2GW, backed by a maximum subsidy budget of nearly €9.5bn ($10.43bn). The Netherlands Enterprise Agency (RVO) opened applications on Thursday for development permits for the IJmuiden Ver Gamma-A and Gamma-B offshore wind sites. Each site can accommodate a 1GW …",
+    "source": "Splash247",
     "kind": "market",
     "nordic": false
    },
@@ -1553,47 +1577,47 @@
     "nordic": false
    },
    {
-    "title": "Port of Barcelona launching tender for shore power company",
-    "link": "https://ship.energy/technology/port-of-barcelona-launching-tender-for-shore-power-company/",
-    "published": "2026-11-26T11:48:50+00:00",
-    "summary": "The Board of Directors of the Port of Barcelona have approved a public tender for a concession to design, build, operate, and maintain the electrical supply service for ships using onshore power supply (OPS) systems. The tender envisions a single concessionaire, 30% owned by the Port Authority of Barcelona (APB), representing a public-private partnership, the Spanish port said in a statement issued yesterday (25 Nove",
-    "source": "Bunkerspot",
-    "kind": "market",
-    "nordic": false
-   },
-   {
-    "title": "Taylor Maritime hit by shareholder revolt over pay",
-    "link": "https://splash247.com/taylor-maritime-hit-by-shareholder-revolt-over-pay/",
-    "published": "2026-11-26T10:45:00+00:00",
-    "summary": "London-listed dry bulk owner Taylor Maritime has faced a shareholder backlash over directors’ remuneration, with more than 20% of votes cast against its annual pay report while the company winds down its shipping operations. The Ed Buttery-led outfit disclosed that 20.59% of votes at its November 25 annual general meeting opposed the directors’ remuneration report, …",
-    "source": "Splash247",
-    "kind": "market",
-    "nordic": false
-   },
-   {
-    "title": "Trump’s latest tariffs could undermine sea trade growth in 2027",
+    "title": "OFAC Iran-sanctioned tanker crosses US blockade",
     "link": "",
-    "published": "2026-11-27T06:43:57+00:00",
-    "summary": "Unctad projected a recovery in seaborne trade growth next year, but the forecast was made before the latest US tariff announcement",
+    "published": "2026-11-27T09:41:27+00:00",
+    "summary": "Windward flagged up two OFAC sanctioned tankers that appeared to be openly lining up attempts to run the US blockade at the edge of the Gulf of Oman",
     "source": "Seatrade Maritime",
     "kind": "market",
     "nordic": false
    },
    {
-    "title": "Cuba Runs SAR Op for Three Missing Seafarers After Containership Sinks",
-    "link": "https://maritime-executive.com/article/cuba-runs-sar-op-for-three-missing-seafarers-after-containership-sinks",
-    "published": "2026-11-27T17:52:13+00:00",
-    "summary": "Cuba’s Maritime Administration reported that a search and rescue operation had been launched after a small containership with a spotty record sank nor...",
+    "title": "Salvage Operation Pulls Final Section of MSC Baltic III Ashore in Canada",
+    "link": "https://maritime-executive.com/article/salvage-operation-pulls-final-section-of-msc-baltic-iii-ashore-in-canada",
+    "published": "2026-11-28T00:35:33+00:00",
+    "summary": "The Canadian Coast Guard and Resolve Marine reported on November 27 that the final section of the wrecked containership MSC Baltic III has been pulled...",
     "source": "Maritime Executive",
     "kind": "market",
     "nordic": false
    },
    {
-    "title": "Euro Area Consumer Inflation Expectations Rise for 3rd Month",
-    "link": "https://www.hellenicshippingnews.com/euro-area-consumer-inflation-expectations-rise-for-3rd-month/",
-    "published": "2026-11-27T18:00:51+00:00",
-    "summary": "Median expectations for price growth over the next 12 months in the Euro Area increased for a third consecutive month to 3.5% in October 2026, the highest since May, compared to 3.1% in September. Also, median expectations for inflation three years ahead increased to 3% from 2.9%. Median expectations for inflation five years ahead were ...",
+    "title": "Fincantieri delivers Viking Libra cruise ship featuring hybrid propulsion",
+    "link": "https://ship.energy/energy/fincantieri-delivers-viking-libra-cruise-ship-featuring-hybrid-propulsion/",
+    "published": "2026-11-26T12:45:13+00:00",
+    "summary": "Italian shipbuilder Fincantieri has delivered Viking Libra, a cruise ship built for Viking which incorporates a hybrid propulsion system that will use liquefied hydrogen and fuel cells. Construction of the 54,300 GT cruise ship was undertaken at Fincantieri’s Ancona shipyard, where work is currently underway on a sister ship, Viking Astrea, which will also have the same hybrid propulsion system The delivery ceremony ",
+    "source": "Bunkerspot",
+    "kind": "market",
+    "nordic": false
+   },
+   {
+    "title": "Are North-South container alliances on the way?",
+    "link": "https://www.hellenicshippingnews.com/are-north-south-container-alliances-on-the-way/",
+    "published": "2026-11-27T22:00:57+00:00",
+    "summary": "Speculation that Maersk and Ocean Network Express (ONE) could establish a North-South container shipping alliance raises an interesting question: are we approaching a new phase in liner industry cooperation, one in which alliances extend beyond the traditional East-West trades? Vessel-sharing agreements (VSAs) are not new to North-South routes, but the more structured and longer-lasting alliance ...",
     "source": "Hellenic Shipping News",
+    "kind": "market",
+    "nordic": true
+   },
+   {
+    "title": "Navibulgar adds handymax pair to growing China orderbook",
+    "link": "https://splash247.com/navibulgar-adds-handymax-pair-to-growing-china-orderbook/",
+    "published": "2026-11-27T11:10:25+00:00",
+    "summary": "Bulgarian dry bulk owner Navibulgar has returned to China’s Yangzijiang Shipbuilding for another pair of handymax bulk carriers, expanding its newbuilding programme to 13 vessels. The Varna-based company has signed up for two 47,000 dwt bulkers at Jiangsu New Yangzi Shipbuilding, with both scheduled for delivery in 2030. Financial terms have not been disclosed. Navibulgar’s …",
+    "source": "Splash247",
     "kind": "market",
     "nordic": false
    },
@@ -1623,39 +1647,21 @@
     "source": "LNG Prime",
     "kind": "market",
     "nordic": false
-   },
-   {
-    "title": "New LNG dual fuel PCTC begins operations with SUARDIAZ Group",
-    "link": "https://ship.energy/energy/new-lng-dual-fuel-pctc-begins-operations-with-suardiaz-group/",
-    "published": "2026-11-25T11:47:54+00:00",
-    "summary": "The 5,500-CEU pure car and truck carrier (PCTC), RS Atlantico, has arrived in Zeebrugge to begin operations on SUARDIAZ Group’s Atlantic Line. The new LNG dual fuel vessel joins three vessels currently operating on the Atlantic Line, which connects Morocco, Spain, the UK, France and Belgium and serves major automotive manufacturers. Its addition increases SUARDIAZ Shipping Lines’ capacity to transport vehicles and ot",
-    "source": "Bunkerspot",
-    "kind": "market",
-    "nordic": false
-   },
-   {
-    "title": "NextGeo wins survey work on European hydrogen pipeline",
-    "link": "https://splash247.com/nextgeo-wins-survey-work-on-european-hydrogen-pipeline/",
-    "published": "2026-11-26T10:30:00+00:00",
-    "summary": "Italian offshore survey specialist Next Geosolutions (NextGeo) has secured an €11.6m ($12.7m) contract to survey a planned subsea hydrogen pipeline linking Spain and France. BarMar, a joint venture between French gas transmission operators NaTran and Teréga and Spain’s Enagás, awarded the contract. NextGeo will carry out a survey campaign along a 366km offshore corridor between …",
-    "source": "Splash247",
-    "kind": "market",
-    "nordic": false
    }
   ]
  },
  "diagnostics": {
   "errors": [],
   "hints": [],
-  "metrics_fresh": 17,
+  "metrics_fresh": 18,
   "metrics_total": 19,
-  "observed_today": 14,
+  "observed_today": 11,
   "priced_rows": 29,
   "rates_active": 10,
   "rates_total": 14
  },
  "brief": {
-  "text": "The clearest thing in today's data is a split between crude and bunkers — the fuel ships actually burn. Brent crude, the main global oil benchmark, was $95.02 a barrel today, down $1.55 or 1.6%, yet VLSFO (very low sulphur fuel oil, the standard marine fuel) rose at every port we track: Rotterdam $692.50 a tonne, up 2.4%, Fujairah $799.00, up 2.4%, Houston $739.50, up 2.7%, and Singapore $811.50, up a slimmer 0.2%. For anyone fixing a voyage charter, where the owner pays for fuel, that combination squeezes the TCE — the time charter equivalent, the daily earnings left after voyage costs — even if headline rates look steady. The data here does not show why bunkers rose against falling crude.\n\nOn rates, the Baltic Dry Index, which measures dry bulk freight for cargoes like coal, grain and iron ore, fell 15 points today to 3,137, a 0.5% dip confirmed by Hellenic Shipping News. The dry bulk ETF BDRY was unchanged at $12.52, while the tanker ETF BWET rose 1.0% to $835.42. The component dry indices are lagged: the Panamax index was 2,273 and the Supramax 1,816 on Thursday 26 November, and the Capesize index — Capesizes being the largest bulkers, too big for the Suez or Panama canals — stood at 5,014 on Wednesday 25 November. No tanker or LNG TCE has refreshed since Sunday 22 November and Monday 23 November respectively, so today's BWET gain has no freight figure behind it in this data.\n\nRunning stories: Hormuz developed today, with gCaptain reporting tanker traffic through the strait has risen this month even as attacks increase — notable because the war-risk story has until now implied owners pulling back. LNG Prime reports Atlantic and Pacific spot LNG shipping rates down for a third straight week, relevant as the IMO's MEPC85 opens on 30 November without settled LNG carbon accounting. The Saudi-Houthi strikes, the Baltic and Mediterranean drone attacks on Russian-linked shipping, the Russian refining damage and the new US tariff round all had no fresh news today and are unchanged.\n\nWatch two things. First, whether bunker prices keep diverging from crude, since that directly erodes voyage earnings. Second, MEPC85 on Monday, which will shape LNG-fuelled newbuilding economics while LNG spot rates are already in a third week of decline.",
+  "text": "The clearest piece of news in today's data is military, not commercial: US Central Command says its forces disabled the bulk carrier Pacific Archer in the Gulf of Oman, a day after the ship turned back from what the report describes as a US blockade of Iranian ports. For anyone fixing ships — agreeing a charter between owner and cargo interest — that matters because a merchant vessel has been physically stopped in the approaches to the Arabian Gulf, which is where most crude and clean product liftings begin. Expect owners and war-risk underwriters to ask harder questions about Gulf of Oman transits before committing tonnage.\n\nOn prices, Brent crude was 95.44 USD/bbl today, up 0.17 (+0.2%), while WTI was 83.33, down 0.35 (-0.4%), leaving a Brent–WTI spread of 12.11 USD/bbl today. Bunkers — the fuel ships burn — split sharply: VLSFO (very low sulphur fuel oil) in Singapore rose 20.00 to 831.50 USD/t today (+2.5%) and Fujairah rose 5.00 to 804.00, while Rotterdam fell 5.50 to 687.00 and Houston fell 5.00 to 734.50. The data here does not show why East and West moved in opposite directions; the Fujairah firmness sits alongside the Gulf of Oman headline, but nothing in the data links them. Henry Hub gas was 3.49 USD/mmBtu today, down 4.7%. No freight benchmark has refreshed today: the Baltic Dry Index, which tracks dry bulk cargo rates, stood at 3,137 points on Friday 27 November, unchanged, and tanker TCEs — time charter equivalent, the daily earnings a voyage delivers an owner — are five sessions old, with VLCC TD3C at 1,079,794 USD/day on Sunday 22 November.\n\nRunning stories: the Hormuz attack sequence developed today with the Pacific Archer interdiction. MEPC 85, the IMO environmental meeting that opens on 30 November, drew more commentary today, including a warning that \"everything is at stake\" and industry calls for an alternative global framework — the LNG carbon accounting question remains unresolved. The US tariff round and the Saudi–Houthi strikes had no news today and are unchanged. Russian refining damage is also unchanged. Separately, Spark Commodities reports Atlantic and Pacific spot LNG shipping rates fell for a third consecutive week.\n\nWatch two things: whether further interdictions follow in the Gulf of Oman, which would feed war-risk pricing and Fujairah bunkers; and the MEPC 85 opening on Monday, which sets compliance economics for LNG-fuelled tonnage.",
   "storylines": [
    {
     "id": "hormuz-vessel-attacks",
@@ -1663,7 +1669,7 @@
     "status": "active",
     "what": "Attacks on commercial shipping in and around the Strait of Hormuz continue, following tanker incidents near Oman, a mine strike east of Hormuz and a projectile hit on an outbound tanker.",
     "why_it_matters": "Hull strikes and mines raise war-risk premiums for Arabian Gulf liftings, slow transits and shrink the pool of willing owners, reshaping crude, product and gas ton-miles.",
-    "latest": "Vortexa data cited by gCaptain shows tanker traffic through the strait has risen this month despite the increase in attacks; separately, Windward flagged two OFAC-sanctioned tankers apparently preparing to run the US blockade at the edge of the Gulf of Oman.",
+    "latest": "US Central Command disabled the bulker Pacific Archer in the Gulf of Oman, a day after it turned back from the US blockade of Iranian ports.",
     "watch": [
      "vlcc_tce",
      "suezmax_tce",
@@ -1673,12 +1679,32 @@
      "vlsfo_fuj"
     ],
     "sources": [
-     "Hormuz Tanker Traffic Rises This Month Even as Attacks Increase",
-     "OFAC Iran-sanctioned tanker crosses US blockade"
+     "US forces disable bulker day after it turned back from blockade"
     ],
     "first_seen": "2026-10-30",
-    "last_update": "2026-11-27",
-    "days_running": 29,
+    "last_update": "2026-11-28",
+    "days_running": 30,
+    "days_since_update": 0
+   },
+   {
+    "id": "us-blockade-iran-ports",
+    "title": "US blockade of Iranian ports",
+    "status": "active",
+    "what": "US Central Command is enforcing a blockade of Iranian ports and has disabled the bulk carrier Pacific Archer in the Gulf of Oman after it attempted to run the blockade.",
+    "why_it_matters": "Interdiction of merchant ships at the entrance to the Arabian Gulf affects routing, war-risk cover and owners' willingness to fix Gulf business for crude, products and dry bulk.",
+    "latest": "First reported disabling of a merchant vessel under the blockade.",
+    "watch": [
+     "vlcc_tce",
+     "suezmax_tce",
+     "brent",
+     "vlsfo_fuj"
+    ],
+    "sources": [
+     "US forces disable bulker day after it turned back from blockade"
+    ],
+    "first_seen": "2026-11-28",
+    "last_update": "2026-11-28",
+    "days_running": 1,
     "days_since_update": 0
    },
    {
@@ -1687,7 +1713,7 @@
     "status": "active",
     "what": "The IMO's Marine Environment Protection Committee opens MEPC85 on 30 November without final rules on how LNG, bio-LNG and e-LNG carbon values are measured under the Net-Zero Framework.",
     "why_it_matters": "The accounting treatment of LNG determines the compliance economics of LNG-fuelled tonnage and newbuilding decisions, including LNG carrier and dual-fuel orders now being placed.",
-    "latest": "Spot LNG shipping rates in both the Atlantic and Pacific fell for a third consecutive week, and MISC reported lower LNG earnings and expects spot LNG carrier rates to stay under pressure near term.",
+    "latest": "Intersessional working group ISWG-GHG 23 concluded in London with warnings that 'everything is at stake'; industry bodies called for convergence on an alternative global framework, and one adviser said he does not expect adoption in the form agreed in April 2025.",
     "watch": [
      "ttf",
      "henry_hub",
@@ -1696,18 +1722,19 @@
      "lng_blng3"
     ],
     "sources": [
-     "Atlantic and Pacific LNG rates down for third week in a row",
-     "MISC reports lower LNG earnings in Q3"
+     "'Everything is at stake' going into MEPC 85, warns UCL's Smith",
+     "Shipping Industry Statement Calling for Convergence Towards Pragmatic Alternative Global Framework",
+     "MEPC 85: 'I don't expect the framework to be adopted in the form agreed in April 2025,' says NAPA's Pekka Pakkanen"
     ],
     "first_seen": "2026-11-24",
-    "last_update": "2026-11-27",
-    "days_running": 4,
+    "last_update": "2026-11-28",
+    "days_running": 5,
     "days_since_update": 0
    },
    {
     "id": "us-tariff-round",
     "title": "New US tariffs on China, EU and others",
-    "status": "active",
+    "status": "watch",
     "what": "The US announced plans for a fresh round of tariffs on goods from China, the European Union and a dozen other economies, citing overcapacity, after the Supreme Court found earlier sweeping import taxes unconstitutional.",
     "why_it_matters": "Tariff rounds redirect and distort container trade flows and can disrupt box shipping volumes and routings.",
     "latest": null,
@@ -1716,12 +1743,12 @@
      "bdry"
     ],
     "sources": [
-     "Baltic Dry Index falls to 3137 down 15 points"
+     "US forces disable bulker day after it turned back from blockade"
     ],
     "first_seen": "2026-11-26",
     "last_update": "2026-11-26",
-    "days_running": 2,
-    "days_since_update": 1
+    "days_running": 3,
+    "days_since_update": 2
    },
    {
     "id": "saudi-houthi-escalation",
@@ -1737,33 +1764,12 @@
      "vlsfo_fuj"
     ],
     "sources": [
-     "Hormuz Tanker Traffic Rises This Month Even as Attacks Increase"
+     "US forces disable bulker day after it turned back from blockade"
     ],
     "first_seen": "2026-11-25",
     "last_update": "2026-11-25",
-    "days_running": 3,
-    "days_since_update": 2
-   },
-   {
-    "id": "strikes-on-russian-linked-shipping",
-    "title": "Drone strikes on Russian-linked shipping beyond the Black Sea",
-    "status": "watch",
-    "what": "The Russian RoRo Sparta II was struck by a suspected drone in the Baltic and drifted into Finnish waters, and Ukrainian drone boats attacked Russian warships at Benghazi in Libya.",
-    "why_it_matters": "Strikes in the Baltic and Mediterranean extend the war-risk zone for merchant shipping far beyond the Black Sea, affecting insurance cover, routing and port calls.",
-    "latest": null,
-    "watch": [
-     "bdi",
-     "bsi",
-     "vlsfo_rott",
-     "brent"
-    ],
-    "sources": [
-     "Baltic Dry Index falls to 3137 down 15 points"
-    ],
-    "first_seen": "2026-11-24",
-    "last_update": "2026-11-25",
     "days_running": 4,
-    "days_since_update": 2
+    "days_since_update": 3
    },
    {
     "id": "russian-refining-and-diesel",
@@ -1780,17 +1786,17 @@
      "gasoil"
     ],
     "sources": [
-     "Baltic Dry Index falls to 3137 down 15 points"
+     "US forces disable bulker day after it turned back from blockade"
     ],
     "first_seen": "2026-11-19",
     "last_update": "2026-11-19",
-    "days_running": 9,
-    "days_since_update": 8
+    "days_running": 10,
+    "days_since_update": 9
    }
   ],
   "model": "claude-opus-5",
-  "written_at": "2026-11-27T15:29:25+00:00",
-  "cost_usd": 0.1195
+  "written_at": "2026-11-28T14:27:36+00:00",
+  "cost_usd": 0.1249
  },
  "storylines": [
   {
@@ -1799,7 +1805,7 @@
    "status": "active",
    "what": "Attacks on commercial shipping in and around the Strait of Hormuz continue, following tanker incidents near Oman, a mine strike east of Hormuz and a projectile hit on an outbound tanker.",
    "why_it_matters": "Hull strikes and mines raise war-risk premiums for Arabian Gulf liftings, slow transits and shrink the pool of willing owners, reshaping crude, product and gas ton-miles.",
-   "latest": "Vortexa data cited by gCaptain shows tanker traffic through the strait has risen this month despite the increase in attacks; separately, Windward flagged two OFAC-sanctioned tankers apparently preparing to run the US blockade at the edge of the Gulf of Oman.",
+   "latest": "US Central Command disabled the bulker Pacific Archer in the Gulf of Oman, a day after it turned back from the US blockade of Iranian ports.",
    "watch": [
     "vlcc_tce",
     "suezmax_tce",
@@ -1809,12 +1815,32 @@
     "vlsfo_fuj"
    ],
    "sources": [
-    "Hormuz Tanker Traffic Rises This Month Even as Attacks Increase",
-    "OFAC Iran-sanctioned tanker crosses US blockade"
+    "US forces disable bulker day after it turned back from blockade"
    ],
    "first_seen": "2026-10-30",
-   "last_update": "2026-11-27",
-   "days_running": 29,
+   "last_update": "2026-11-28",
+   "days_running": 30,
+   "days_since_update": 0
+  },
+  {
+   "id": "us-blockade-iran-ports",
+   "title": "US blockade of Iranian ports",
+   "status": "active",
+   "what": "US Central Command is enforcing a blockade of Iranian ports and has disabled the bulk carrier Pacific Archer in the Gulf of Oman after it attempted to run the blockade.",
+   "why_it_matters": "Interdiction of merchant ships at the entrance to the Arabian Gulf affects routing, war-risk cover and owners' willingness to fix Gulf business for crude, products and dry bulk.",
+   "latest": "First reported disabling of a merchant vessel under the blockade.",
+   "watch": [
+    "vlcc_tce",
+    "suezmax_tce",
+    "brent",
+    "vlsfo_fuj"
+   ],
+   "sources": [
+    "US forces disable bulker day after it turned back from blockade"
+   ],
+   "first_seen": "2026-11-28",
+   "last_update": "2026-11-28",
+   "days_running": 1,
    "days_since_update": 0
   },
   {
@@ -1823,7 +1849,7 @@
    "status": "active",
    "what": "The IMO's Marine Environment Protection Committee opens MEPC85 on 30 November without final rules on how LNG, bio-LNG and e-LNG carbon values are measured under the Net-Zero Framework.",
    "why_it_matters": "The accounting treatment of LNG determines the compliance economics of LNG-fuelled tonnage and newbuilding decisions, including LNG carrier and dual-fuel orders now being placed.",
-   "latest": "Spot LNG shipping rates in both the Atlantic and Pacific fell for a third consecutive week, and MISC reported lower LNG earnings and expects spot LNG carrier rates to stay under pressure near term.",
+   "latest": "Intersessional working group ISWG-GHG 23 concluded in London with warnings that 'everything is at stake'; industry bodies called for convergence on an alternative global framework, and one adviser said he does not expect adoption in the form agreed in April 2025.",
    "watch": [
     "ttf",
     "henry_hub",
@@ -1832,18 +1858,19 @@
     "lng_blng3"
    ],
    "sources": [
-    "Atlantic and Pacific LNG rates down for third week in a row",
-    "MISC reports lower LNG earnings in Q3"
+    "'Everything is at stake' going into MEPC 85, warns UCL's Smith",
+    "Shipping Industry Statement Calling for Convergence Towards Pragmatic Alternative Global Framework",
+    "MEPC 85: 'I don't expect the framework to be adopted in the form agreed in April 2025,' says NAPA's Pekka Pakkanen"
    ],
    "first_seen": "2026-11-24",
-   "last_update": "2026-11-27",
-   "days_running": 4,
+   "last_update": "2026-11-28",
+   "days_running": 5,
    "days_since_update": 0
   },
   {
    "id": "us-tariff-round",
    "title": "New US tariffs on China, EU and others",
-   "status": "active",
+   "status": "watch",
    "what": "The US announced plans for a fresh round of tariffs on goods from China, the European Union and a dozen other economies, citing overcapacity, after the Supreme Court found earlier sweeping import taxes unconstitutional.",
    "why_it_matters": "Tariff rounds redirect and distort container trade flows and can disrupt box shipping volumes and routings.",
    "latest": null,
@@ -1852,12 +1879,12 @@
     "bdry"
    ],
    "sources": [
-    "Baltic Dry Index falls to 3137 down 15 points"
+    "US forces disable bulker day after it turned back from blockade"
    ],
    "first_seen": "2026-11-26",
    "last_update": "2026-11-26",
-   "days_running": 2,
-   "days_since_update": 1
+   "days_running": 3,
+   "days_since_update": 2
   },
   {
    "id": "saudi-houthi-escalation",
@@ -1873,33 +1900,12 @@
     "vlsfo_fuj"
    ],
    "sources": [
-    "Hormuz Tanker Traffic Rises This Month Even as Attacks Increase"
+    "US forces disable bulker day after it turned back from blockade"
    ],
    "first_seen": "2026-11-25",
    "last_update": "2026-11-25",
-   "days_running": 3,
-   "days_since_update": 2
-  },
-  {
-   "id": "strikes-on-russian-linked-shipping",
-   "title": "Drone strikes on Russian-linked shipping beyond the Black Sea",
-   "status": "watch",
-   "what": "The Russian RoRo Sparta II was struck by a suspected drone in the Baltic and drifted into Finnish waters, and Ukrainian drone boats attacked Russian warships at Benghazi in Libya.",
-   "why_it_matters": "Strikes in the Baltic and Mediterranean extend the war-risk zone for merchant shipping far beyond the Black Sea, affecting insurance cover, routing and port calls.",
-   "latest": null,
-   "watch": [
-    "bdi",
-    "bsi",
-    "vlsfo_rott",
-    "brent"
-   ],
-   "sources": [
-    "Baltic Dry Index falls to 3137 down 15 points"
-   ],
-   "first_seen": "2026-11-24",
-   "last_update": "2026-11-25",
    "days_running": 4,
-   "days_since_update": 2
+   "days_since_update": 3
   },
   {
    "id": "russian-refining-and-diesel",
@@ -1916,22 +1922,22 @@
     "gasoil"
    ],
    "sources": [
-    "Baltic Dry Index falls to 3137 down 15 points"
+    "US forces disable bulker day after it turned back from blockade"
    ],
    "first_seen": "2026-11-19",
    "last_update": "2026-11-19",
-   "days_running": 9,
-   "days_since_update": 8
+   "days_running": 10,
+   "days_since_update": 9
   }
  ],
  "storylines_closed": [],
  "brief_spend": {
-  "runs": 32,
-  "total_usd": 3.9311,
+  "runs": 33,
+  "total_usd": 4.056,
   "model": "claude-opus-5",
-  "last_run": "2026-11-27",
+  "last_run": "2026-11-28",
   "first_run": "2026-10-27",
-  "avg_usd": 0.1228,
+  "avg_usd": 0.1229,
   "projected_monthly_usd": 3.69
  }
 }

@@ -1117,19 +1117,6 @@
    "rank": 2
   },
   {
-   "title": "Wallenius Wilhelmsen signs USD 1bn in contracts with leading equipment manufacturer",
-   "link": "https://newsweb.oslobors.no/message/685049",
-   "published": "2026-10-29T06:00:00+00:00",
-   "source": "Oslo Børs",
-   "ticker": "WAWI",
-   "company": "Wallenius Wilhelmsen ASA",
-   "category": "Press release",
-   "kind": "company",
-   "routine": false,
-   "rank": 2,
-   "nordic": true
-  },
-  {
    "title": "Capital Tankers Corp.   Approval and publication of prospectus and transfer of listing from Euronext Growth Oslo to Euronext Oslo Børs",
    "link": "https://newsweb.oslobors.no/message/687310",
    "published": "2026-11-24T14:59:06+00:00",
@@ -1436,6 +1423,123 @@
    "nordic": false
   },
   {
+   "title": "US forces disable bulker day after it turned back from blockade",
+   "link": "",
+   "published": "2026-11-28T06:31:07+00:00",
+   "summary": "US Central Command said its forces disabled the Pacific Archer in the Gulf of Oman after it tried to run its blockade of Iranian ports",
+   "source": "Seatrade Maritime",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Elaine Chao Outlines Priorities for U.S. Maritime Future at Webb Institute",
+   "link": "https://maritime-executive.com/article/elaine-chao-outlines-priorities-for-us-maritime-future-at-webb-institute",
+   "published": "2026-11-28T02:36:25+00:00",
+   "summary": "Webb Institute welcomed the Honorable Elaine Chao, 18th U.S. Secretary of Transportation and 24th U.S. Secretary of Labor, on November 16, 2026, and c...",
+   "source": "Maritime Executive",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Austal USA Completes First Drydocking Event, Wins LCS 30 DSRA Contract",
+   "link": "https://maritime-executive.com/article/austal-usa-completes-first-drydocking-event-wins-lcs-30-dsra-contract",
+   "published": "2026-11-28T02:35:56+00:00",
+   "summary": "The first Navy ship at Austal USA's West Coast repair facility, onsite for repairs requiring a dry dock, successfully exited Dry Dock Independence rec...",
+   "source": "Maritime Executive",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Carnival Corporation Hosts Caribbean Tourism Leaders Aboard AIDAbella",
+   "link": "https://maritime-executive.com/article/carnival-corporation-hosts-caribbean-tourism-leaders-aboard-aidabella",
+   "published": "2026-11-28T02:35:12+00:00",
+   "summary": "Carnival Corporation (NYSE: CCL), the world's largest cruise company, shared its approach to community engagement and onboard environmental operations...",
+   "source": "Maritime Executive",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Record Number of Entries for TT Club Innovation in Safety Awards",
+   "link": "https://maritime-executive.com/article/record-number-of-entries-for-tt-club-innovation-in-safety-awards",
+   "published": "2026-11-28T01:37:08+00:00",
+   "summary": "A record 62 entries have been submitted for the TT Club Innovation in Safety Awards, demonstrating the cargo handling and logistics industry's growing...",
+   "source": "Maritime Executive",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "‘Everything is at stake’ going into MEPC 85, warns UCL’s Smith",
+   "link": "https://ship.energy/information/everything-is-at-stake-going-into-mepc-85-warns-ucls-smith/",
+   "published": "2026-11-28T01:00:00+00:00",
+   "summary": "The IMO’s 23rd Intersessional Working Group on GHG emissions (ISWG-GHG 23) has concluded in London, with Dr Tristan Smith, Professor of Energy and Transport at UCL Shipping and Oceans Research Group, warning that ‘everything is at stake’ going into next week’s MEPC 85 meeting, where member states will attempt to reach consensus on the Net Zero Framework (NZF). In a statement issued on 27 November, UCL said that while",
+   "source": "Bunkerspot",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Salvage Operation Pulls Final Section of MSC Baltic III Ashore in Canada",
+   "link": "https://maritime-executive.com/article/salvage-operation-pulls-final-section-of-msc-baltic-iii-ashore-in-canada",
+   "published": "2026-11-28T00:35:33+00:00",
+   "summary": "The Canadian Coast Guard and Resolve Marine reported on November 27 that the final section of the wrecked containership MSC Baltic III has been pulled...",
+   "source": "Maritime Executive",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Container fleet correction set for 2028",
+   "link": "",
+   "published": "2026-11-27T23:45:34+00:00",
+   "summary": "Shipbroker Braemar believes that the fleet correction is coming, but the major influx of capacity will be in 2028, the immediate future is less certain.",
+   "source": "Seatrade Maritime",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Shipping Industry Statement Calling for Convergence Towards Pragmatic Alternative Global Framework",
+   "link": "https://www.hellenicshippingnews.com/shipping-industry-statement-calling-for-convergence-towards-pragmatic-alternative-global-framework/",
+   "published": "2026-11-27T22:00:59+00:00",
+   "summary": "As the International Maritime Organization prepares for MEPC 85, the industry calls on Member States to seize this opportunity to bridge differences surrounding the IMO Mid-Term Measures and converge toward an alternative global framework. The industry highlights preference for a globally aligned and effective regulatory framework over fragmented regional measures undermining a coherent approach for ...",
+   "source": "Hellenic Shipping News",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Newbuilding Activity: Orderbook At All Time High",
+   "link": "https://www.hellenicshippingnews.com/newbuilding-activity-orderbook-at-all-time-high/",
+   "published": "2026-11-27T22:00:59+00:00",
+   "summary": "Newbuilding ordering activity is booming and this is starting to be reflected on the numbers. In a recent report, shipbroker Banchero Costa, revealed that “the orderbook for bulkcarriers, crude, product and chemical tankers, LNG and LPG carriers and containerships reached 172.3 mln CGT at end-October 2026 (5,488 ships), +24.0% y-o-y and the highest of all ...",
+   "source": "Hellenic Shipping News",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "How emission reduction and commercial outcomes go hand in hand",
+   "link": "https://www.hellenicshippingnews.com/how-emission-reduction-and-commercial-outcomes-go-hand-in-hand/",
+   "published": "2026-11-27T22:00:58+00:00",
+   "summary": "As maritime emissions regulation becomes increasingly complex, owners, operators and charterers face a growing challenge: understanding what carbon compliance means for their commercial decisions. With the FuelEU Maritime and the EU Emissions Trading System (EU ETS) regulations already influencing economics, and further developments at the International Maritime Organization (IMO) still under discussion, the cost of ",
+   "source": "Hellenic Shipping News",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Baltic Dry Index Falls on Friday, But Rises 4.6% This Week",
+   "link": "https://www.hellenicshippingnews.com/baltic-dry-index-falls-on-friday-but-rises-4-6-this-week/",
+   "published": "2026-11-27T22:00:57+00:00",
+   "summary": "The Baltic Dry index decreased 0.5% to 3,137 on Friday, but rose 4.6% for the week. The capesize index, which typically transports 150,000-metric-ton cargoes including iron ore and coal, fell 1.5% to 5,023, but was up 5.1% for the week. The panamax index, which usually carry 60,000 to 70,000 tons of coal or grain, went ...",
+   "source": "Hellenic Shipping News",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Are North-South container alliances on the way?",
+   "link": "https://www.hellenicshippingnews.com/are-north-south-container-alliances-on-the-way/",
+   "published": "2026-11-27T22:00:57+00:00",
+   "summary": "Speculation that Maersk and Ocean Network Express (ONE) could establish a North-South container shipping alliance raises an interesting question: are we approaching a new phase in liner industry cooperation, one in which alliances extend beyond the traditional East-West trades? Vessel-sharing agreements (VSAs) are not new to North-South routes, but the more structured and longer-lasting alliance ...",
+   "source": "Hellenic Shipping News",
+   "kind": "market",
+   "nordic": true
+  },
+  {
    "title": "US Disables Chinese-Owned Bulker Running the Iran Blockade",
    "link": "https://maritime-executive.com/article/us-disables-chinese-owned-bulker-running-the-iran-blockade",
    "published": "2026-11-27T21:23:26+00:00",
@@ -1526,6 +1630,33 @@
    "nordic": false
   },
   {
+   "title": "Precious Shipping lines up five-ship buying spree",
+   "link": "https://splash247.com/precious-shipping-lines-up-five-ship-buying-spree/",
+   "published": "2026-11-27T17:50:09+00:00",
+   "summary": "Thailand’s Precious Shipping is lining up the acquisition of five more vessels through a fresh series of joint ventures with Malaysia’s Emstraits Navigation and Singapore-based Lianson Fleet. The Khalid Hashim-led dry bulk owner said its wholly owned Singapore subsidiary, PSL Energy, had signed five joint venture agreements with the two companies, paving the way for …",
+   "source": "Splash247",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "MEPC 85: ‘I don’t expect the framework to be adopted in the form agreed in April 2025,’ says NAPA’s Pekka Pakkanen",
+   "link": "https://ship.energy/information/mepc-85-i-dont-expect-the-framework-to-be-adopted-in-the-form-agreed-in-april-2025-says-napas-pekka-pakkanen/",
+   "published": "2026-11-27T17:40:36+00:00",
+   "summary": "Pekka Pakkanen Executive Vice President, Shipping Solutions at NAPA, has told ship.energy that the ‘best outcome’ for MEPC 85 ‘would be adoption of the Net-Zero Framework… with its fuel standard and pricing mechanism intact’ – but he conceded that: ‘Realistically, I don’t expect the framework to be adopted in the form agreed in April 2025.’ Summing up his best-case scenario for next week’s meeting in an email sent to",
+   "source": "Bunkerspot",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "MEPC 85: ‘I hope for the best but plan for the worst’ – Smart Green Shipping",
+   "link": "https://ship.energy/information/mepc-85-i-hope-for-the-best-but-plan-for-the-worst-smart-green-shipping/",
+   "published": "2026-11-27T15:54:05+00:00",
+   "summary": "Diane Gilpin, CEO / Founder of Smart Green Shipping, has informed ship.energy ahead of MEPC85 that: ‘I hope for the best but plan for the worst’. In an email sent today (27 November), the wind technology company leader said that while she’d be thrilled to see the full Net Zero Framework (NZF) adopted next week, she was losing faith in the United Nations process. She explained: ‘COP31 failed to deliver, MEPC 85 couldn",
+   "source": "Bunkerspot",
+   "kind": "market",
+   "nordic": false
+  },
+  {
    "title": "Chinese Military Tests New Taiwan Landing Tactics in Coastal Drills",
    "link": "https://gcaptain.com/chinese-military-tests-new-taiwan-landing-tactics-in-coastal-drills/",
    "published": "2026-11-27T15:37:27+00:00",
@@ -1562,11 +1693,56 @@
    "nordic": false
   },
   {
+   "title": "Marine Alliance snaps up German marine insurance broker Marincon",
+   "link": "https://splash247.com/marine-alliance-snaps-up-german-marine-insurance-broker-marincon/",
+   "published": "2026-11-27T13:42:53+00:00",
+   "summary": "Norwegian marine insurance group Marine Alliance has acquired Hamburg-based Marincon, adding a fourth specialist brokerage to its growing European network. The company has taken full ownership of Marincon GmbH & Co. KG, a marine and transport insurance broker established in 2004. Financial terms of the transaction were not disclosed. Marincon provides insurance services covering protection …",
+   "source": "Splash247",
+   "kind": "market",
+   "nordic": true
+  },
+  {
    "title": "Baltic Dry Index falls to 3137 down 15 points",
    "link": "https://www.hellenicshippingnews.com/baltic-dry-index-falls-to-3137-down-15-points/",
    "published": "2026-11-27T13:00:50+00:00",
    "summary": "Today, Friday, November 27 2026, the Baltic Dry Index decreased by 15 points, reaching 3137 points. Baltic Dry Index is compiled by the London-based Baltic Exchange and covers prices for transported cargo such as coal, grain and iron ore. The index is based on a daily survey of agents all over the world. Baltic Dry ...",
    "source": "Hellenic Shipping News",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Seamec lands fresh DSV charter offshore India",
+   "link": "https://splash247.com/seamec-lands-fresh-dsv-charter-offshore-india/",
+   "published": "2026-11-27T13:00:00+00:00",
+   "summary": "Indian offshore vessel operator Seamec has secured a charter from compatriot oil and gas company Hindustan Oil Exploration Company (HOEC) for one of its diving support vessels (DSVs). The Mumbai-based company signed a BIMCO charterparty to deploy the 1983-built Seamec III at an oilfield off India’s western coast. The vessel will undertake saturation and air …",
+   "source": "Splash247",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Netherlands opens 2GW offshore wind tender",
+   "link": "https://splash247.com/netherlands-opens-2gw-offshore-wind-tender/",
+   "published": "2026-11-27T12:00:00+00:00",
+   "summary": "The Netherlands has launched tenders for two offshore wind farms with a combined generating capacity of 2GW, backed by a maximum subsidy budget of nearly €9.5bn ($10.43bn). The Netherlands Enterprise Agency (RVO) opened applications on Thursday for development permits for the IJmuiden Ver Gamma-A and Gamma-B offshore wind sites. Each site can accommodate a 1GW …",
+   "source": "Splash247",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Brazil’s Log-In Logística using Spinergie to strengthen vessel reporting and regulatory compliance",
+   "link": "https://ship.energy/technology/brazils-log-in-logistica-using-spinergie-to-strengthen-vessel-reporting-and-regulatory-compliance/",
+   "published": "2026-11-27T11:25:45+00:00",
+   "summary": "The Brazilian shipping and logistics company Log-In Logística has selected Spinergie to consolidate and streamline vessel reporting and regulatory compliance across its fleet of nine container ships. Before deploying the Spinergie solution, Log-In Logística’s marine operations and performance teams were managing voyage data across multiple Excel-based workflows, which meant there were risks of data gaps between sea p",
+   "source": "Bunkerspot",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Navibulgar adds handymax pair to growing China orderbook",
+   "link": "https://splash247.com/navibulgar-adds-handymax-pair-to-growing-china-orderbook/",
+   "published": "2026-11-27T11:10:25+00:00",
+   "summary": "Bulgarian dry bulk owner Navibulgar has returned to China’s Yangzijiang Shipbuilding for another pair of handymax bulk carriers, expanding its newbuilding programme to 13 vessels. The Varna-based company has signed up for two 47,000 dwt bulkers at Jiangsu New Yangzi Shipbuilding, with both scheduled for delivery in 2030. Financial terms have not been disclosed. Navibulgar’s …",
+   "source": "Splash247",
    "kind": "market",
    "nordic": false
   },
@@ -1585,6 +1761,15 @@
    "published": "2026-11-27T11:06:10+00:00",
    "summary": "IRH Global Trading, part of UAE-based IRH, has signed a term deal to buy liquefied natural gas (LNG) from a unit of UK-based LNG giant Shell.",
    "source": "LNG Prime",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "EDT Offshore kicks off fleet renewal with subsea newbuild",
+   "link": "https://splash247.com/edt-offshore-kicks-off-fleet-renewal-with-subsea-newbuild/",
+   "published": "2026-11-27T11:05:00+00:00",
+   "summary": "Cyprus-based EDT Offshore has ordered a subsea construction vessel at China’s ZPMC, with an option for a second unit, kicking off a newbuilding programme aimed at expanding its offshore capabilities. The Limassol-headquartered owner has signed a contract with the Shanghai-based shipbuilder for a Skipsteknisk-designed energy subsea construction vessel (ESCV), with delivery scheduled for early 2029. …",
+   "source": "Splash247",
    "kind": "market",
    "nordic": false
   },
@@ -12817,195 +13002,6 @@
    "published": "2026-10-29T16:45:23+00:00",
    "summary": "Shell and TotalEnergies reported on Thursday sharply higher third-quarter profits and raised share buybacks, as war-driven energy prices and record refining margins helped both beat expectations.",
    "source": "gCaptain",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Boluda agrees Samskip takeover following CLdN carve-out",
-   "link": "",
-   "published": "2026-10-29T13:33:21+00:00",
-   "summary": "The acquisition will create a 32-vessel network spanning 28 countries, with annual container throughput exceeding 750,000 teu.",
-   "source": "Seatrade Maritime",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "US fast-tracks $8.2bn offshore LNG port",
-   "link": "",
-   "published": "2026-10-29T13:10:25+00:00",
-   "summary": "MARAD slashes review times by 70% to license ST LNG project which will feature four floating storage units",
-   "source": "Seatrade Maritime",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Wallenius Wilhelmsen locks in $1bn contract haul",
-   "link": "https://splash247.com/wallenius-wilhelmsen-locks-in-1bn-contract-haul/",
-   "published": "2026-10-29T12:34:00+00:00",
-   "summary": "Norwegian car carrier and logistics giant Wallenius Wilhelmsen has secured two contracts worth more than $1bn with a major equipment manufacturer, adding another sizeable commitment to its shipping and logistics business. The Oslo-listed group said the agreements cover ocean transportation and logistics services over three years, with the shipping portion accounting for around $950m and …",
-   "source": "Splash247",
-   "kind": "market",
-   "nordic": true
-  },
-  {
-   "title": "SFL adds $365m newbuild trio with $333m in charter cover",
-   "link": "https://splash247.com/sfl-adds-365m-newbuild-trio-with-333m-in-charter-cover/",
-   "published": "2026-10-29T12:13:00+00:00",
-   "summary": "John Fredriksen-backed SFL Corporation has agreed to acquire three newbuildings for around $365m, securing long-term employment that will add at least $333m to its charter backlog. The New York-listed shipowner said the latest investment covers two 8,800 teu containerships scheduled for delivery in 2027 and a 93,000 cu m dual-fuel very large ammonia carrier (VLAC) …",
-   "source": "Splash247",
-   "kind": "market",
-   "nordic": true
-  },
-  {
-   "title": "Korean carrier Namsung returns to China for larger boxships",
-   "link": "https://splash247.com/korean-carrier-namsung-returns-to-china-for-larger-boxships/",
-   "published": "2026-10-29T11:50:00+00:00",
-   "summary": "South Korea’s Namsung Shipping has been linked to another containership order in China, with brokers reporting a deal for two firm 7,100 teu vessels at Dalian Shipbuilding Industry Corporation (DSIC), plus options for another pair. Shipbroking sources said the CSSC-owned yard had secured the contract, with deliveries expected between 2030 and 2031. No price or …",
-   "source": "Splash247",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "San Pedro Bay Ports reaffirm commitment to issue alternative fuel bunkering RFP by the end of 2026",
-   "link": "https://ship.energy/information/san-pedro-bay-ports-reaffirm-commitment-to-issue-alternative-fuel-bunkering-rfp-by-the-end-of-2026/",
-   "published": "2026-10-29T11:37:33+00:00",
-   "summary": "The ports of Long Beach and Los Angeles, collectively known as the San Pedro Bay Ports, have renewed their pledge to issue an alternative fuel bunkering RFP by the end of 2026, with the commitment coming as part of a fresh round of communications about the ports’ Clean Marine Fuel Feasibility Assessment. As previously reported by ship.energy, the ports’ Clean Marine Fuel Feasibility Assessment showed that 19 shipping",
-   "source": "Bunkerspot",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Trafigura signs Germany-backed $1.5 billion loan agreement to secure gas supply",
-   "link": "https://ship.energy/information/trafigura-signs-germany-backed-1-5-billion-loan-agreement-to-secure-gas-supply/",
-   "published": "2026-10-29T11:37:31+00:00",
-   "summary": "Trafigura has entered into a $1.5 billion five-year loan agreement which will support a contract for the commodity trader to supply more than 150TWh of natural gas to Securing Energy for Europe (SEFE) over the next five years. In a statement sent to ship.energy today (29 October), Trafigura said that the loan is supported, in part, by a guarantee under the Untied Loan Guarantee (UFK) of the government of the Federal ",
-   "source": "Bunkerspot",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Fratelli Cosulich announces delivery of third methanol-ready bunker tanker",
-   "link": "https://ship.energy/information/fratelli-cosulich-announces-delivery-of-third-methanol-ready-bunker-tanker/",
-   "published": "2026-10-29T11:35:29+00:00",
-   "summary": "Fratelli Cosulich Marine Energy has announced the delivery of the 8,585 DWT methanol-ready IMO Type II bunker tanker Carlotta Cosulich. The vessel, the third of four sister ships, was delivered at Taizhou Maple Leaf Shipyard in China. Its technical features include a MarineLINE cargo tank coating, single point mooring capability and a five-tonne crane. The first two vessels in the series, Anna Cosulich and Lucia Cosu",
-   "source": "Bunkerspot",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "US tightens entry rules for ships calling at Somali ports",
-   "link": "https://splash247.com/us-tightens-entry-rules-for-ships-calling-at-somali-ports/",
-   "published": "2026-10-29T11:28:00+00:00",
-   "summary": "The US Coast Guard has imposed additional security conditions on commercial vessels arriving in American waters after calling at Somali ports, adding the East African country to its list of jurisdictions considered to have inadequate port security measures. The restrictions took effect this week, following a determination that Somalia was not maintaining effective antiterrorism measures …",
-   "source": "Splash247",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Jiahua Energy lines up $165m gas carrier at Jiangnan",
-   "link": "https://splash247.com/jiahua-energy-lines-up-165m-gas-carrier-at-jiangnan/",
-   "published": "2026-10-29T11:00:00+00:00",
-   "summary": "Chinese chemicals group Jiahua Energy is stepping up its shipowning ambitions with plans to invest up to $165m in a 102,000 cu m liquefied hydrocarbon carrier at Jiangnan Shipyard. The Shanghai-listed company has secured board approval for the project, with Jiangnan Shipyard and China Shipbuilding Trading named as the counterparties. The vessel is scheduled for …",
-   "source": "Splash247",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "FuelTech debuts next-gen gas valve train technology for LNG vessel propulsion",
-   "link": "https://ship.energy/energy/fueltech-debuts-next-gen-gas-valve-train-technology-for-lng-vessel-propulsion/",
-   "published": "2026-10-29T10:52:07+00:00",
-   "summary": "Denmark’s FuelTech has today (29 October) announced the launch of GVT Mk V, the latest generation of its Gas Valve Train technology for LNG propulsion, which has been developed for Everllence’s ME-GI 10.7 engine platform. With more than 900 GVT units delivered and over 800 vessels equipped worldwide, the new design builds on over 10 years of commercial and operational experience with LNG fuel systems. One of the key ",
-   "source": "Bunkerspot",
-   "kind": "market",
-   "nordic": true
-  },
-  {
-   "title": "Cheniere’s net income and revenue up in Q3",
-   "link": "https://lngprime.com/americas/chenieres-net-income-and-revenue-up-in-q3/199212/",
-   "published": "2026-10-29T10:49:48+00:00",
-   "summary": "US LNG exporting giant Cheniere reported an 11.5 percent year-on-year increase in its third-quarter net income to $1.17 billion, while quarterly revenue rose 39 percent year-on-year to $6.17 billion.",
-   "source": "LNG Prime",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Baker Hughes expects LNG equipment orders to reach $5 billion this year",
-   "link": "https://lngprime.com/americas/baker-hughes-expects-lng-equipment-orders-to-reach-5-billion-this-year/199208/",
-   "published": "2026-10-29T10:28:40+00:00",
-   "summary": "US energy services firm Baker Hughes expects LNG equipment orders to reach $5 billion in 2026, according to CEO Lorenzo Simonelli.",
-   "source": "LNG Prime",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Woodside inks long-term Louisiana LNG supply deal with QatarEnergy",
-   "link": "https://lngprime.com/americas/woodside-inks-long-term-louisiana-lng-supply-deal-with-qatarenergy/199195/",
-   "published": "2026-10-29T09:28:24+00:00",
-   "summary": "Australian LNG player Woodside has entered into a long-term liquefied natural gas sale and purchase agreement with state-owned LNG giant QatarEnergy to supply volumes from its Louisiana LNG project in the US.",
-   "source": "LNG Prime",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "ST LNG gets MARAD approval",
-   "link": "https://lngprime.com/americas/st-lng-gets-marad-approval/199191/",
-   "published": "2026-10-29T09:16:37+00:00",
-   "summary": "ST LNG has secured a license from the US Maritime Administration (MARAD) for its proposed floating liquefaction project with a capacity of up to 8.4 mtpa offshore Matagorda, Texas.",
-   "source": "LNG Prime",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Tanker on fire and largely submerged in Hormuz",
-   "link": "",
-   "published": "2026-10-29T08:28:58+00:00",
-   "summary": "Report made by Master of tanker passing the wrecked vessel hit by an unknown projectile",
-   "source": "Seatrade Maritime",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Strike Damage Confirmed at Giant Saudi Refinery Complex",
-   "link": "https://maritime-executive.com/article/strike-damage-confirmed-at-giant-saudi-refinery-complex",
-   "published": "2026-10-29T03:25:35+00:00",
-   "summary": "Commercially-available satellite imaging reveals that the Houthi missile strike on the giant oil export hub of Ras Tanura hit a critical component of...",
-   "source": "Maritime Executive",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Nigeria: Building on a Decade of Port Reform",
-   "link": "https://maritime-executive.com/article/nigeria-building-on-a-decade-of-port-reform",
-   "published": "2026-10-28T23:42:40+00:00",
-   "summary": "A decade of sustained collaboration between government and the private sector has delivered tangible improvements in Nigeria’s ports. The next phase w...",
-   "source": "Maritime Executive",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Aarhus Tests Denmark’s First Shore Power for Containerships",
-   "link": "https://maritime-executive.com/article/aarhus-tests-denmark-s-first-shore-power-for-containerships",
-   "published": "2026-10-28T23:41:28+00:00",
-   "summary": "The Port of Aarhus in Denmark marked a milestone as it completed tests on the country’s first shore power for containerships with a trial docking. Off...",
-   "source": "Maritime Executive",
-   "kind": "market",
-   "nordic": true
-  },
-  {
-   "title": "Galveston Port Director Rees Appointed TPA President",
-   "link": "https://maritime-executive.com/article/galveston-port-director-rees-appointed-tpa-president",
-   "published": "2026-10-28T23:38:05+00:00",
-   "summary": "[By: Port of GalvestonRodger Rees, Galveston Wharves port director and CEO, has been elected president of the Texas Ports Association (TPA) for a 2-ye...",
-   "source": "Maritime Executive",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "ASRY Completes Construction & Delivery of Two Self-Propelled Bunker Vessels",
-   "link": "https://maritime-executive.com/article/asry-completes-construction-delivery-of-two-self-propelled-bunker-vessels",
-   "published": "2026-10-28T23:33:28+00:00",
-   "summary": "The Arab Shipbuilding and Repair Yard Company (ASRY) held an official ceremony to mark the successful completion, construction and delivery of two sel...",
-   "source": "Maritime Executive",
    "kind": "market",
    "nordic": false
   }
