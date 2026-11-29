@@ -1,13 +1,13 @@
 {
- "updated": "2026-11-28T14:30:31+00:00",
+ "updated": "2026-11-29T14:32:31+00:00",
  "stories": [
   {
    "id": "hormuz-vessel-attacks",
    "title": "Attacks and escalation around Hormuz",
-   "status": "active",
+   "status": "watch",
    "what": "Attacks on commercial shipping in and around the Strait of Hormuz continue, following tanker incidents near Oman, a mine strike east of Hormuz and a projectile hit on an outbound tanker.",
    "why_it_matters": "Hull strikes and mines raise war-risk premiums for Arabian Gulf liftings, slow transits and shrink the pool of willing owners, reshaping crude, product and gas ton-miles.",
-   "latest": "US Central Command disabled the bulker Pacific Archer in the Gulf of Oman, a day after it turned back from the US blockade of Iranian ports.",
+   "latest": null,
    "watch": [
     "vlcc_tce",
     "suezmax_tce",
@@ -17,12 +17,12 @@
     "vlsfo_fuj"
    ],
    "sources": [
-    "US forces disable bulker day after it turned back from blockade"
+    "US Disables Ship Trying To Leave Iran, As Tehran Vows To Confront Blockade"
    ],
    "first_seen": "2026-10-30",
    "last_update": "2026-11-28",
-   "days_running": 30,
-   "days_since_update": 0
+   "days_running": 31,
+   "days_since_update": 1
   },
   {
    "id": "us-blockade-iran-ports",
@@ -30,7 +30,7 @@
    "status": "active",
    "what": "US Central Command is enforcing a blockade of Iranian ports and has disabled the bulk carrier Pacific Archer in the Gulf of Oman after it attempted to run the blockade.",
    "why_it_matters": "Interdiction of merchant ships at the entrance to the Arabian Gulf affects routing, war-risk cover and owners' willingness to fix Gulf business for crude, products and dry bulk.",
-   "latest": "First reported disabling of a merchant vessel under the blockade.",
+   "latest": "Reuters reports the US military confirmed it disabled the ship, while an adviser to Iran's supreme leader said Tehran would keep confronting the blockade.",
    "watch": [
     "vlcc_tce",
     "suezmax_tce",
@@ -38,20 +38,21 @@
     "vlsfo_fuj"
    ],
    "sources": [
+    "US Disables Ship Trying To Leave Iran, As Tehran Vows To Confront Blockade",
     "US forces disable bulker day after it turned back from blockade"
    ],
    "first_seen": "2026-11-28",
-   "last_update": "2026-11-28",
-   "days_running": 1,
+   "last_update": "2026-11-29",
+   "days_running": 2,
    "days_since_update": 0
   },
   {
    "id": "imo-netzero-framework",
    "title": "IMO net-zero rules for LNG and alternative fuels",
    "status": "active",
-   "what": "The IMO's Marine Environment Protection Committee opens MEPC85 on 30 November without final rules on how LNG, bio-LNG and e-LNG carbon values are measured under the Net-Zero Framework.",
-   "why_it_matters": "The accounting treatment of LNG determines the compliance economics of LNG-fuelled tonnage and newbuilding decisions, including LNG carrier and dual-fuel orders now being placed.",
-   "latest": "Intersessional working group ISWG-GHG 23 concluded in London with warnings that 'everything is at stake'; industry bodies called for convergence on an alternative global framework, and one adviser said he does not expect adoption in the form agreed in April 2025.",
+   "what": "The IMO's Marine Environment Protection Committee opens MEPC 85 on 30 November without final rules on how LNG, bio-LNG and e-LNG carbon values are measured under the Net-Zero Framework.",
+   "why_it_matters": "The accounting treatment of LNG and the fate of the fuel standard and pricing mechanism determine compliance economics for LNG-fuelled tonnage and current newbuilding decisions.",
+   "latest": "Ahead of the meeting, UCL's Tristan Smith warned 'everything is at stake', NAPA's Pekka Pakkanen said he does not expect adoption in the April 2025 form, and industry bodies called for convergence on an alternative global framework.",
    "watch": [
     "ttf",
     "henry_hub",
@@ -61,12 +62,13 @@
    ],
    "sources": [
     "'Everything is at stake' going into MEPC 85, warns UCL's Smith",
+    "MEPC 85: 'I don't expect the framework to be adopted in the form agreed in April 2025,' says NAPA's Pekka Pakkanen",
     "Shipping Industry Statement Calling for Convergence Towards Pragmatic Alternative Global Framework",
-    "MEPC 85: 'I don't expect the framework to be adopted in the form agreed in April 2025,' says NAPA's Pekka Pakkanen"
+    "MEPC 85: 'I hope for the best but plan for the worst' – Smart Green Shipping"
    ],
    "first_seen": "2026-11-24",
-   "last_update": "2026-11-28",
-   "days_running": 5,
+   "last_update": "2026-11-29",
+   "days_running": 6,
    "days_since_update": 0
   },
   {
@@ -81,12 +83,12 @@
     "bdry"
    ],
    "sources": [
-    "US forces disable bulker day after it turned back from blockade"
+    "MPC Container Ships ASA Reports Q3 2026 Results"
    ],
    "first_seen": "2026-11-26",
    "last_update": "2026-11-26",
-   "days_running": 3,
-   "days_since_update": 2
+   "days_running": 4,
+   "days_since_update": 3
   },
   {
    "id": "saudi-houthi-escalation",
@@ -102,20 +104,20 @@
     "vlsfo_fuj"
    ],
    "sources": [
-    "US forces disable bulker day after it turned back from blockade"
+    "US Disables Ship Trying To Leave Iran, As Tehran Vows To Confront Blockade"
    ],
    "first_seen": "2026-11-25",
    "last_update": "2026-11-25",
-   "days_running": 4,
-   "days_since_update": 3
+   "days_running": 5,
+   "days_since_update": 4
   },
   {
    "id": "russian-refining-and-diesel",
    "title": "Russian refining damage and diesel export limits",
    "status": "watch",
-   "what": "Ukrainian drone attacks have cut Russian refineries' combined crude processing by 45% since late October, on top of a Russian ban on most diesel exports extended to end-January.",
-   "why_it_matters": "Lost Russian refining and export restrictions reshape clean product ton-miles, pulling diesel from longer-haul sources and changing MR and LR employment.",
-   "latest": null,
+   "what": "Ukrainian drone attacks have cut Russian refineries' combined crude processing by 45% since late October, on top of a Russian ban on most diesel exports extended to end-January. Ukraine also sank a Russian warship at a Libyan naval base.",
+   "why_it_matters": "Lost Russian refining and export restrictions reshape clean product ton-miles, pulling diesel from longer-haul sources and changing MR and LR employment; naval strikes widen the maritime risk area.",
+   "latest": "President Zelenskiy said the operation that sank a Russian warship at a Libyan naval base was carried out without prior coordination with European allies.",
    "watch": [
     "mr_tc2_tce",
     "mr_tc14_tce",
@@ -124,12 +126,12 @@
     "gasoil"
    ],
    "sources": [
-    "US forces disable bulker day after it turned back from blockade"
+    "Ukraine's Attack On Russian Ship Was Not Coordinated With Partners"
    ],
    "first_seen": "2026-11-19",
-   "last_update": "2026-11-19",
-   "days_running": 10,
-   "days_since_update": 9
+   "last_update": "2026-11-29",
+   "days_running": 11,
+   "days_since_update": 0
   }
  ]
 }

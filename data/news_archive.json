@@ -1105,18 +1105,6 @@
    "nordic": true
   },
   {
-   "title": "Dorian LPG Ltd. Declares Irregular Cash Dividend of $1.25 Per Share",
-   "summary": "STAMFORD, Conn., October 30, 2026 -- Dorian LPG Ltd. (NYSE: LPG) (the \"Company\" or \"Dorian LPG\"),",
-   "link": "https://www.sec.gov/Archives/edgar/data/1596993/000159699326000049/lpg-20261030x8k.htm",
-   "published": "2026-10-30T12:00:00+00:00",
-   "source": "SEC EDGAR",
-   "ticker": "LPG",
-   "company": "Dorian LPG",
-   "category": "8-K",
-   "kind": "company",
-   "rank": 2
-  },
-  {
    "title": "Capital Tankers Corp.   Approval and publication of prospectus and transfer of listing from Euronext Growth Oslo to Euronext Oslo Børs",
    "link": "https://newsweb.oslobors.no/message/687310",
    "published": "2026-11-24T14:59:06+00:00",
@@ -1423,11 +1411,65 @@
    "nordic": false
   },
   {
+   "title": "US Disables Ship Trying To Leave Iran, As Tehran Vows To Confront Blockade",
+   "link": "https://gcaptain.com/us-disables-ship-trying-to-leave-iran-as-tehran-vows-to-confront-blockade/",
+   "published": "2026-11-29T01:16:14+00:00",
+   "summary": "DUBAI, Nov 28 (Reuters) – The US military said on Friday it disabled a commercial ship that attempted to run the US blockade of Iran, while an adviser to Iran’s supreme leader said Tehran would keep...",
+   "source": "gCaptain",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Viettel, Singtel Building Subsea Cable for Data-Hungry Vietnam",
+   "link": "https://gcaptain.com/viettel-singtel-building-subsea-cable-for-data-hungry-vietnam/",
+   "published": "2026-11-29T00:58:27+00:00",
+   "summary": "By Nguyen Xuan Quynh Nov 28, 2026 (Bloomberg) –A consortium led by Viettel Group and Singapore Telecommunications is beginning construction on a submarine cable system in Ho Chi Minh City as...",
+   "source": "gCaptain",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Multraship Christens Enforcer, Welcoming New Vessel to Dutch Partnership",
+   "link": "https://maritime-executive.com/article/multraship-christens-enforcer-welcoming-new-vessel-to-dutch-partnership",
+   "published": "2026-11-28T23:34:19+00:00",
+   "summary": "The whttp://ww.damen.com-built vessel will provide additional operational capacity for the Netherlands Coastguard as its responsibilities in the North...",
+   "source": "Maritime Executive",
+   "kind": "market",
+   "nordic": false
+  },
+  {
    "title": "Ukraine’s Attack On Russian Ship Was Not Coordinated With Partners",
    "link": "https://gcaptain.com/ukraines-attack-on-russian-ship-was-not-coordinated-with-partners/",
    "published": "2026-11-28T18:58:11+00:00",
    "summary": "KYIV, Nov 28 (Reuters) – President Volodymyr Zelenskiy said that Ukraine’s operation that sank a Russian warship at a Libyan naval base had been carried out without prior coordination with European allies. Zelenskiy said...",
    "source": "gCaptain",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "AIS Awarded Offshore Wind Contract by LS Marine Solution",
+   "link": "https://maritime-executive.com/article/ais-awarded-offshore-wind-contract-by-ls-marine-solution",
+   "published": "2026-11-28T18:54:00+00:00",
+   "summary": "AIS has successfully secured a significant contract with LS Marine Solution for the supply of NjordGuard cable protection systems (CPS) and bellmouths...",
+   "source": "Maritime Executive",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Everllence and COSCO SHIPPING Advance Fleet Digitalisation",
+   "link": "https://maritime-executive.com/article/everllence-and-cosco-shipping-advance-fleet-digitalisation",
+   "published": "2026-11-28T17:20:37+00:00",
+   "summary": "On November 23, 2026, Everllence signed a Memorandum of Understanding (MoU) with China COSCO SHIPPING Corporation Limited (COSCO SHIPPING). The agreem...",
+   "source": "Maritime Executive",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Tackling Fraudulent Registries Together",
+   "link": "https://maritime-executive.com/article/tackling-fraudulent-registries-together",
+   "published": "2026-11-28T16:13:00+00:00",
+   "summary": "Strong national systems and international information sharing are crucial to tackling fraudulent registries and fraudulent ship registration practices...",
+   "source": "Maritime Executive",
    "kind": "market",
    "nordic": false
   },
@@ -1882,28 +1924,10 @@
    "nordic": false
   },
   {
-   "title": "AIS Awarded Offshore Wind Contract by LS Marine Solution",
-   "link": "https://maritime-executive.com/article/ais-awarded-offshore-wind-contract-by-ls-marine-solution",
-   "published": "2026-11-27T04:54:00+00:00",
-   "summary": "AIS has successfully secured a significant contract with LS Marine Solution for the supply of NjordGuard cable protection systems (CPS) and bellmouths...",
-   "source": "Maritime Executive",
-   "kind": "market",
-   "nordic": false
-  },
-  {
    "title": "NorthStandard Celebrates 10th Anniversary of Shanghai Office",
    "link": "https://maritime-executive.com/article/northstandard-celebrates-10th-anniversary-of-shanghai-office",
    "published": "2026-11-27T02:13:00+00:00",
    "summary": "NorthStandard is marking the 10th anniversary of its Shanghai office, a milestone in nearly four decades of relationships with the Chinese shipping co...",
-   "source": "Maritime Executive",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Tackling Fraudulent Registries Together",
-   "link": "https://maritime-executive.com/article/tackling-fraudulent-registries-together",
-   "published": "2026-11-27T02:13:00+00:00",
-   "summary": "Strong national systems and international information sharing are crucial to tackling fraudulent registries and fraudulent ship registration practices...",
    "source": "Maritime Executive",
    "kind": "market",
    "nordic": false
@@ -12660,285 +12684,6 @@
    "published": "2026-10-30T15:16:54+00:00",
    "summary": "A tanker transiting the Strait of Hormuz was attacked by a small boat that attached two explosive devices to its hull, triggering an engine room fire and temporarily disabling the...",
    "source": "gCaptain",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Cellmate’s suicide attempt raises concern for seafarer Albokhari",
-   "link": "",
-   "published": "2026-10-30T13:50:05+00:00",
-   "summary": "The psychological trauma of being sentenced to 30 years in a Turkish jail has increased after Ali Albokhari witnessed a suicide attempt by his cellmate, who wanted to hang himself",
-   "source": "Seatrade Maritime",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "MARAD approves licence for ST LNG’s deepwater LNG port in Texas",
-   "link": "https://ship.energy/information/marad-approves-licence-for-st-lngs-deepwater-lng-port-in-texas/",
-   "published": "2026-10-30T12:59:40+00:00",
-   "summary": "U.S. Transportation Secretary Sean P. Duffy has announced that the Maritime Administration (MARAD) has approved a deepwater port licence application for ST LNG LLC’s $8.2 billion project that will be built 10 miles offshore from Matagorda, Texas. In a statement issued on Wednesday (28 October), the U.S. Department of Transportation (DOT) said that, at full capacity, the deepwater port will include 20 platforms, four ",
-   "source": "Bunkerspot",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "ARACON: Humans will remain bunkering’s decision makers amid growing interest in AI’s role as a decision-support tool",
-   "link": "https://ship.energy/information/aracon-humans-will-remain-bunkerings-decision-makers-amid-growing-interest-in-ais-role-as-a-decision-support-tool/",
-   "published": "2026-10-30T12:03:07+00:00",
-   "summary": "There is growing interest in the role of AI and digital systems as decision-support tools in bunkering, but widespread adoption will take time and require more trust, amid consensus that commercial and operational decisions will remain in human hands. These sentiments were among the key takeaways from the ARACON session ‘A different mindset: stress-testing and reframing commercial and operational processes’, organise",
-   "source": "Bunkerspot",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Repsol posts €5 billion net income for first nine months of 2026",
-   "link": "https://ship.energy/energy/repsol-posts-e5-billion-net-income-for-first-nine-months-of-2026/",
-   "published": "2026-10-30T11:58:07+00:00",
-   "summary": "Spain-headquartered energy group Repsol has reported a net income of €5.006 billion from January through September, including a positive inventory effect of €943 million resulting from the impact of higher crude oil prices on the book value of inventories. In a statement issued today (30 October), the company said that this compares with €1.177 billion in the same period last year, which was ‘affected by lower crude ",
-   "source": "Bunkerspot",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Dr Fabian Kley appointed Everllence CFO",
-   "link": "https://ship.energy/information/dr-fabian-kley-appointed-everllence-cfo/",
-   "published": "2026-10-30T11:57:12+00:00",
-   "summary": "The Everllence Supervisory Board has named Dr Fabian Kley as a member of the company’s Executive Board and announced his appointment as Chief Financial Officer (CFO). Dr. Kley will assume responsibility for Finance, which he has already led operationally since March 2026 as Finance Director and an authorised representative of the Executive Board. Dr Kley has been with Everllence since 2019. After holding various lead",
-   "source": "Bunkerspot",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Atlantic and Pacific LNG rates continue to rise",
-   "link": "https://lngprime.com/asia/atlantic-and-pacific-lng-rates-continue-to-rise/199268/",
-   "published": "2026-10-30T11:25:39+00:00",
-   "summary": "Atlantic and Pacific spot liquefied natural gas (LNG) shipping rates continued their upward trend this week, according to Spark Commodities.",
-   "source": "LNG Prime",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Russian LNG production up 15.2 percent in January-September",
-   "link": "https://lngprime.com/asia/russian-lng-production-up-15-2-percent-in-january-september/199311/",
-   "published": "2026-10-30T11:24:35+00:00",
-   "summary": "Russian liquefied natural gas (LNG) production rose 15.2 percent in January-September this year, according to the Russian statistics agency Rosstat.",
-   "source": "LNG Prime",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Swedish owner Veritas books up to six chemical tankers in China",
-   "link": "https://splash247.com/swedish-owner-veritas-books-up-to-six-chemical-tankers-in-china/",
-   "published": "2026-10-30T10:30:00+00:00",
-   "summary": "Swedish shipowner Veritas Tankers has placed an order for up to six 13,000 dwt stainless steel chemical tankers at China’s Nantong Rainbow Offshore & Engineering Equipment, in a deal potentially worth $248m. The yard’s Shenzhen-listed parent, Jiangsu Rainbow Heavy Industries, confirmed the contract with an unnamed European owner in a stock exchange filing, putting the …",
-   "source": "Splash247",
-   "kind": "market",
-   "nordic": true
-  },
-  {
-   "title": "Marintec Innovation: Driving the Energy Transition",
-   "link": "",
-   "published": "2026-10-30T10:23:55+00:00",
-   "summary": "Industry leaders will gather in Shanghai in December to examine how digitalisation, alternative fuels and nuclear propulsion can shape shipping’s transition to net zero.",
-   "source": "Seatrade Maritime",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "NextDecade progresses commissioning of first Rio Grande LNG train",
-   "link": "https://lngprime.com/americas/nextdecade-progresses-commissioning-of-first-rio-grande-lng-train/199287/",
-   "published": "2026-10-30T10:08:54+00:00",
-   "summary": "US LNG developer NextDecade is moving forward with commissioning activities at the first liquefaction train of its Rio Grande LNG terminal in Texas, and it continues to expect first gas into the LNG facility before year-end 2026.",
-   "source": "LNG Prime",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Evalend drops newcastlemax option at Dajin Heavy",
-   "link": "https://splash247.com/evalend-drops-newcastlemax-option-at-dajin-heavy/",
-   "published": "2026-10-30T10:00:00+00:00",
-   "summary": "Greek shipowner Evalend Shipping has been linked to the decision not to exercise an option for a fourth 211,000 dwt newcastlemax bulker at China’s Dajin Heavy Industry, removing a potential CNY525m ($78m) vessel from the yard’s order pipeline. Dajin disclosed that the option under a three-plus-one shipbuilding agreement signed in July had expired and that …",
-   "source": "Splash247",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "China Merchants tanker arm targets Yangtze fleet renewal",
-   "link": "https://splash247.com/china-merchants-tanker-arm-targets-yangtze-fleet-renewal/",
-   "published": "2026-10-30T09:30:00+00:00",
-   "summary": "China Merchants-controlled Nanjing Tanker is planning to invest up to RMB191.72m ($28.7m) in ten 4,000 dwt crude oil barges as it moves to upgrade its fleet serving refineries along the Yangtze River. The Shanghai-listed owner has approved the investment through wholly owned subsidiary Nanjing Yangtze River Oil Transport Logistics, with Hunan Jinhang Shipbuilding selected to …",
-   "source": "Splash247",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "ICS elects first woman President in 115 history",
-   "link": "",
-   "published": "2026-10-30T08:56:05+00:00",
-   "summary": "Natalia Margioli takes the helm of the Institute of Chartered Shipbrokers, succeeding Punit Oza as Jeffrey Blum steps in as Vice President",
-   "source": "Seatrade Maritime",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Dockworkers unite across 113 ports in global anti-war protest",
-   "link": "https://splash247.com/dockworkers-unite-across-113-ports-in-global-anti-war-protest/",
-   "published": "2026-10-30T08:45:01+00:00",
-   "summary": "One of the largest coordinated port labour mobilisations in history is underway today, with more than 25 unions staging strikes and demonstrations at 113 ports across 22 countries and territories. The worldwide action, organised under the banner “Dockworkers do not work for war”, has expanded dramatically from a smaller mobilisation involving 20 ports across seven …",
-   "source": "Splash247",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Oil majors count the cost of runaway tanker rates",
-   "link": "https://splash247.com/oil-majors-count-the-cost-of-runaway-tanker-rates/",
-   "published": "2026-10-30T08:26:28+00:00",
-   "summary": "Soaring tanker freight rates are taking an increasingly heavy toll on the world’s oil majors, with the latest quarterly results revealing billions of dollars in additional shipping-related liabilities, squeezed refining margins and losses on trading positions. Shell has disclosed a $5.4bn non-cash increase in its shipping lease liabilities during the third quarter, reflecting the extraordinary …",
-   "source": "Splash247",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Maritime CEO Forum: When to leave the party",
-   "link": "https://splash247.com/maritime-ceo-forum-when-to-leave-the-party/",
-   "published": "2026-10-30T08:07:29+00:00",
-   "summary": "Shipping investors are enjoying extraordinary returns but face increasingly difficult decisions over when to cash out, with industry leaders warning that geopolitical disruption is masking underlying market risks and encouraging potentially dangerous investment decisions. Speaking at the Money and Ships session of this week’s Maritime CEO Forum at the Yacht Club de Monaco, Christoph Toepfer, …",
-   "source": "Splash247",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Four things to watch in shipping and energy if Middle East conflict resumes",
-   "link": "",
-   "published": "2026-10-30T08:05:42+00:00",
-   "summary": "Crude oil flows have been recovering from the Middle East, however the story for LNG and product exports has been less positive",
-   "source": "Seatrade Maritime",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "China Merchants Nanjing Tanker expands fleet with 14 newbuilds",
-   "link": "",
-   "published": "2026-10-30T07:58:05+00:00",
-   "summary": "The dual newbuilding packages form a key component of its ongoing fleet renewal programme",
-   "source": "Seatrade Maritime",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "US weekly LNG exports rise to 37 shipments",
-   "link": "https://lngprime.com/americas/us-weekly-lng-exports-rise-to-37-shipments/199237/",
-   "published": "2026-10-30T07:19:13+00:00",
-   "summary": "US liquefied natural gas (LNG) plants sent 37 cargoes during the week ending October 21, up two cargoes from the previous week, according to the Energy Information Administration.",
-   "source": "LNG Prime",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Tanker catches fire in Hormuz after explosives attached to hull",
-   "link": "",
-   "published": "2026-10-30T03:45:26+00:00",
-   "summary": "Attack on tanker in Hormuz marks a new modus operandi by Iran against commercial shipping as multiple incidents reported",
-   "source": "Seatrade Maritime",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Pushback Against Russian Diesel Gains Traction With U.S. Energy Importers",
-   "link": "https://maritime-executive.com/article/pushback-against-russian-diesel-gains-traction-with-u-s-energy-importers",
-   "published": "2026-10-30T01:00:16+00:00",
-   "summary": "President Donald Trump's deal with Russian President Vladimir Putin on supplying extra diesel to the U.S. market has run into political opposition, an...",
-   "source": "Maritime Executive",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Morocco Signs New Concession with APM Terminals as Port Expansion Proceeds",
-   "link": "https://maritime-executive.com/article/morocco-signs-new-concession-with-apm-terminals-as-port-expansion-proceeds",
-   "published": "2026-10-29T23:32:00+00:00",
-   "summary": "Morocco is pushing forward with efforts to increase its container capacity as it looks to expand its role as a leading transshipment port serving Euro...",
-   "source": "Maritime Executive",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "CMA CGM Launches Inland Electric Barge to Support Nike in Vietnam",
-   "link": "https://maritime-executive.com/article/cma-cgm-launches-inland-electric-barge-to-support-nike-in-vietnam",
-   "published": "2026-10-29T22:31:14+00:00",
-   "summary": "CMA CGM, working with Nike and port operator Gemadept, launched a new electric inland waterway transport solution in Vietnam, designed to support Nike...",
-   "source": "Maritime Executive",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "“Welcome to a Dying Industry”",
-   "link": "https://www.marinelink.com/news/welcome-a-dying-industry-544014",
-   "published": "2026-10-29T22:30:00+00:00",
-   "summary": "“Welcome to a dying industry” is the advice that Rik van Hemmen, as a young professional starting with Martin & Ottaway, received from a group of grizzled veterans at an industry event in New York City. But van Hemmen is the furthest from a conventional thinker…",
-   "source": "MarineLink",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Investors Reward Huntington Ingalls as Navy Revenue Booms",
-   "link": "https://maritime-executive.com/article/investors-reward-huntington-ingalls-as-navy-revenue-booms",
-   "published": "2026-10-29T22:26:19+00:00",
-   "summary": "Huntington Ingalls Industries' stock price jumped 13 percent on Thursday after the release of the firm's third quarter results, which contained very p...",
-   "source": "Maritime Executive",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Gulf Congestion Rises, Fujairah Takes 28%",
-   "link": "https://www.hellenicshippingnews.com/gulf-congestion-rises-fujairah-takes-28/",
-   "published": "2026-10-29T22:00:59+00:00",
-   "summary": "Fujairah records the largest concentration of waiting bulk vessels. More than six months into the Middle East shipping crisis, vessel waiting remains elevated across the Arabian Gulf and Gulf of Oman. As of 28 October, 265 dry bulk vessels were recorded waiting across 29 selected ports, led by Fujairah with 74 vessels (28%) and Sohar ...",
-   "source": "Hellenic Shipping News",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Ship Recycling Market: Steady as She Goes",
-   "link": "https://www.hellenicshippingnews.com/ship-recycling-market-steady-as-she-goes/",
-   "published": "2026-10-29T22:00:59+00:00",
-   "summary": "The ship recycling market has remained broadly stable over the past few days. In its latest weekly report, Best Oasis (www.best-oasis.com), a leading cash buyer of ships said that “the Indian ship recycling market continues to remain stable, supported by healthy local steel consumption and steady demand for recycled steel. The availability of vessels for ...",
-   "source": "Hellenic Shipping News",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Dry Bulk Shipping: Escalating attacks on ships heighten uncertainty",
-   "link": "https://www.hellenicshippingnews.com/dry-bulk-shipping-escalating-attacks-on-ships-heighten-uncertainty/",
-   "published": "2026-10-29T22:00:58+00:00",
-   "summary": "“Geopolitical disruptions continue to cloud the dry bulk market outlook. The effective closure of the Strait of Hormuz remains the largest source of uncertainty, while attacks on ships and port infrastructure in the Black Sea have added another layer of risk,” says Filipe Gouveia, Shipping Analysis Manager at BIMCO. Typically, around 4% of dry bulk ...",
-   "source": "Hellenic Shipping News",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Shifts in cement trade help support the Supramax market",
-   "link": "https://www.hellenicshippingnews.com/shifts-in-cement-trade-help-support-the-supramax-market/",
-   "published": "2026-10-29T22:00:57+00:00",
-   "summary": "China’s property slump has turned Asia’s cement trade inside out. The cargo has not grown much, but it now travels much further, and Supramaxes are doing most of the extra work. From buyer to seller Not long ago, China was where Vietnam sent its clinker. In 2020 some 36 Mt went there, mostly on short ...",
-   "source": "Hellenic Shipping News",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Same Trade Lane, Different Footprint: Carrier Emissions Intensity Differs by Up to 35% on Major Container Routes",
-   "link": "https://www.hellenicshippingnews.com/same-trade-lane-different-footprint-carrier-emissions-intensity-differs-by-up-to-35-on-major-container-routes/",
-   "published": "2026-10-29T22:00:57+00:00",
-   "summary": "On the same trade, the choice of carrier can change a voyage’s Well-to-Wake (WtW) emissions intensity by as much as 35%, according to Decoding Maritime Emissions, Q3 2026: Stable Intensity, Diverging Voyage Performance, VesselBot’s latest quarterly report. Across the carriers compared on four major fronthaul trades, the gap between the most and least efficient ranged ...",
-   "source": "Hellenic Shipping News",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "MARAD: Training Ships Should Be Available for Federal Missions",
-   "link": "https://maritime-executive.com/article/marad-campus-use-of-training-ships-shouldn-t-conflict-with-federal-mission",
-   "published": "2026-10-29T20:59:00+00:00",
-   "summary": "The National Security Multi-Mission Vessel (NSMV) TS Empire State VII will be returning to her berth at SUNY Maritime sooner than expected, thanks to...",
-   "source": "Maritime Executive",
    "kind": "market",
    "nordic": false
   }
