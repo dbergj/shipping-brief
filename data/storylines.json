@@ -1,13 +1,13 @@
 {
- "updated": "2026-11-29T14:32:31+00:00",
+ "updated": "2026-11-30T17:22:41+00:00",
  "stories": [
   {
    "id": "hormuz-vessel-attacks",
    "title": "Attacks and escalation around Hormuz",
-   "status": "watch",
-   "what": "Attacks on commercial shipping in and around the Strait of Hormuz continue, following tanker incidents near Oman, a mine strike east of Hormuz and a projectile hit on an outbound tanker.",
+   "status": "active",
+   "what": "Attacks on commercial shipping in and around the Strait of Hormuz continue. Today three tankers and a tug were hit in the strait, and the US destroyed an unmanned surface vessel that was laying mines there.",
    "why_it_matters": "Hull strikes and mines raise war-risk premiums for Arabian Gulf liftings, slow transits and shrink the pool of willing owners, reshaping crude, product and gas ton-miles.",
-   "latest": null,
+   "latest": "Four vessels hit in the strait today; US strike on a mine-laying unmanned surface vessel. Tanker ETF BWET up 1.7% to 854.25 and VLSFO Fujairah up 5.00 to 804.00 USD/t today, though the data does not confirm a causal link.",
    "watch": [
     "vlcc_tce",
     "suezmax_tce",
@@ -17,20 +17,21 @@
     "vlsfo_fuj"
    ],
    "sources": [
-    "US Disables Ship Trying To Leave Iran, As Tehran Vows To Confront Blockade"
+    "Four vessels hit in Hormuz as Houthis threaten Saudi ports",
+    "U.S. Strikes Unmanned Vessel Laying Mines in the Strait of Hormuz"
    ],
    "first_seen": "2026-10-30",
-   "last_update": "2026-11-28",
-   "days_running": 31,
-   "days_since_update": 1
+   "last_update": "2026-11-30",
+   "days_running": 32,
+   "days_since_update": 0
   },
   {
    "id": "us-blockade-iran-ports",
    "title": "US blockade of Iranian ports",
-   "status": "active",
+   "status": "watch",
    "what": "US Central Command is enforcing a blockade of Iranian ports and has disabled the bulk carrier Pacific Archer in the Gulf of Oman after it attempted to run the blockade.",
    "why_it_matters": "Interdiction of merchant ships at the entrance to the Arabian Gulf affects routing, war-risk cover and owners' willingness to fix Gulf business for crude, products and dry bulk.",
-   "latest": "Reuters reports the US military confirmed it disabled the ship, while an adviser to Iran's supreme leader said Tehran would keep confronting the blockade.",
+   "latest": null,
    "watch": [
     "vlcc_tce",
     "suezmax_tce",
@@ -38,21 +39,20 @@
     "vlsfo_fuj"
    ],
    "sources": [
-    "US Disables Ship Trying To Leave Iran, As Tehran Vows To Confront Blockade",
-    "US forces disable bulker day after it turned back from blockade"
+    "U.S. Strikes Unmanned Vessel Laying Mines in the Strait of Hormuz"
    ],
    "first_seen": "2026-11-28",
    "last_update": "2026-11-29",
-   "days_running": 2,
-   "days_since_update": 0
+   "days_running": 3,
+   "days_since_update": 1
   },
   {
    "id": "imo-netzero-framework",
    "title": "IMO net-zero rules for LNG and alternative fuels",
    "status": "active",
-   "what": "The IMO's Marine Environment Protection Committee opens MEPC 85 on 30 November without final rules on how LNG, bio-LNG and e-LNG carbon values are measured under the Net-Zero Framework.",
+   "what": "MEPC 85 opened in London on 30 November for a pivotal week of negotiations on global shipping carbon rules, with the Net-Zero Framework still unadopted.",
    "why_it_matters": "The accounting treatment of LNG and the fate of the fuel standard and pricing mechanism determine compliance economics for LNG-fuelled tonnage and current newbuilding decisions.",
-   "latest": "Ahead of the meeting, UCL's Tristan Smith warned 'everything is at stake', NAPA's Pekka Pakkanen said he does not expect adoption in the April 2025 form, and industry bodies called for convergence on an alternative global framework.",
+   "latest": "Day one quashed hopes of an 'as is' or amended Net Zero Framework reaching a vote this week; the adjourned extraordinary session is not expected to resume.",
    "watch": [
     "ttf",
     "henry_hub",
@@ -61,14 +61,12 @@
     "lng_blng3"
    ],
    "sources": [
-    "'Everything is at stake' going into MEPC 85, warns UCL's Smith",
-    "MEPC 85: 'I don't expect the framework to be adopted in the form agreed in April 2025,' says NAPA's Pekka Pakkanen",
-    "Shipping Industry Statement Calling for Convergence Towards Pragmatic Alternative Global Framework",
-    "MEPC 85: 'I hope for the best but plan for the worst' – Smart Green Shipping"
+    "MEPC 85: No prospect of adjourned IMO MEPC Extraordinary Session resuming this week",
+    "IMO Faces Pivotal Week on Global Shipping Carbon Rules"
    ],
    "first_seen": "2026-11-24",
-   "last_update": "2026-11-29",
-   "days_running": 6,
+   "last_update": "2026-11-30",
+   "days_running": 7,
    "days_since_update": 0
   },
   {
@@ -83,20 +81,20 @@
     "bdry"
    ],
    "sources": [
-    "MPC Container Ships ASA Reports Q3 2026 Results"
+    "Yang Ming sets sights on 24,000 teu club"
    ],
    "first_seen": "2026-11-26",
    "last_update": "2026-11-26",
-   "days_running": 4,
-   "days_since_update": 3
+   "days_running": 5,
+   "days_since_update": 4
   },
   {
    "id": "saudi-houthi-escalation",
    "title": "Saudi-Houthi strikes hit energy and port infrastructure",
-   "status": "watch",
-   "what": "Riyadh, the Houthi-controlled port of Hodeidah and the Saudi terminal at Ras Tanura were hit in an exchange of fire earlier this week.",
+   "status": "active",
+   "what": "An exchange of strikes between Saudi Arabia and the Houthis continues after hits on Riyadh, Hodeidah and the Saudi terminal at Ras Tanura earlier this week.",
    "why_it_matters": "Strikes on a major crude loading terminal and a Red Sea port threaten liftings, raise war-risk premiums and can reroute crude and product tonnage away from the region.",
-   "latest": null,
+   "latest": "Houthis are threatening Saudi ports as the exchange of strikes escalates, reported alongside four vessels being hit in Hormuz.",
    "watch": [
     "brent",
     "vlcc_tce",
@@ -104,20 +102,20 @@
     "vlsfo_fuj"
    ],
    "sources": [
-    "US Disables Ship Trying To Leave Iran, As Tehran Vows To Confront Blockade"
+    "Four vessels hit in Hormuz as Houthis threaten Saudi ports"
    ],
    "first_seen": "2026-11-25",
-   "last_update": "2026-11-25",
-   "days_running": 5,
-   "days_since_update": 4
+   "last_update": "2026-11-30",
+   "days_running": 6,
+   "days_since_update": 0
   },
   {
    "id": "russian-refining-and-diesel",
    "title": "Russian refining damage and diesel export limits",
    "status": "watch",
-   "what": "Ukrainian drone attacks have cut Russian refineries' combined crude processing by 45% since late October, on top of a Russian ban on most diesel exports extended to end-January. Ukraine also sank a Russian warship at a Libyan naval base.",
+   "what": "Ukrainian drone attacks have cut Russian refineries' combined crude processing by 45% since late October, on top of a Russian ban on most diesel exports extended to end-January.",
    "why_it_matters": "Lost Russian refining and export restrictions reshape clean product ton-miles, pulling diesel from longer-haul sources and changing MR and LR employment; naval strikes widen the maritime risk area.",
-   "latest": "President Zelenskiy said the operation that sank a Russian warship at a Libyan naval base was carried out without prior coordination with European allies.",
+   "latest": null,
    "watch": [
     "mr_tc2_tce",
     "mr_tc14_tce",
@@ -126,12 +124,12 @@
     "gasoil"
    ],
    "sources": [
-    "Ukraine's Attack On Russian Ship Was Not Coordinated With Partners"
+    "Tanker Damaged in 2025 by Ukraine Grounds During Storm Off Bulgaria"
    ],
    "first_seen": "2026-11-19",
    "last_update": "2026-11-29",
-   "days_running": 11,
-   "days_since_update": 0
+   "days_running": 12,
+   "days_since_update": 1
   }
  ]
 }
