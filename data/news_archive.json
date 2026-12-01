@@ -117,6 +117,18 @@
    "rank": 2
   },
   {
+   "title": "Nordic American Tankers filed a 6-K (periodic report)",
+   "summary": "",
+   "link": "https://www.sec.gov/Archives/edgar/data/1000177/000091957426008294/p15169616_6-k.htm",
+   "published": "2026-11-30T12:00:00+00:00",
+   "source": "SEC EDGAR",
+   "ticker": "NAT",
+   "company": "Nordic American Tankers",
+   "category": "6-K",
+   "kind": "company",
+   "rank": 2
+  },
+  {
    "title": "Key information relating to the cash dividend to be paid by Capital Tankers Corp.",
    "link": "https://newsweb.oslobors.no/message/687733",
    "published": "2026-11-30T07:01:05+00:00",
@@ -1475,6 +1487,204 @@
    "nordic": false
   },
   {
+   "title": "Wärtsilä 25 Engine Selected for Four New Royal Wagenborg EasyMax 2.0 Ships",
+   "link": "https://maritime-executive.com/article/wartsila-25-engine-selected-for-four-new-royal-wagenborg-easymax-20-ships",
+   "published": "2026-12-01T01:35:55+00:00",
+   "summary": "Technology group Wärtsilä will supply its Wärtsilä 25 engine for four new 14,000 DWT general cargo vessels being built for Netherlands-based shipowner...",
+   "source": "Maritime Executive",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Maersk’s APM Terminals Invests in JV to Expand China’s Nansha Port",
+   "link": "https://maritime-executive.com/article/maersk-s-apm-terminals-invests-in-jv-to-expand-china-s-nansha-port",
+   "published": "2026-12-01T00:27:49+00:00",
+   "summary": "Guangzhou Port Group and A. P. Moller – Maersk Group have reached a joint venture agreement for the Nansha International General Terminal project in G...",
+   "source": "Maritime Executive",
+   "kind": "market",
+   "nordic": true
+  },
+  {
+   "title": "NYK Launches Tender to Acquire NS United Kaiun in Dry Bulk Consolidation",
+   "link": "https://maritime-executive.com/article/nyk-launches-tender-to-acquire-ns-united-kaiun-in-dry-bulk-consolidation",
+   "published": "2026-12-01T00:20:36+00:00",
+   "summary": "Japan’s NYK Line is launching its previously announced tender for the publicly held shares of dry bulk operator NS United Kaiun Kaisha in a move to co...",
+   "source": "Maritime Executive",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Damen & TUFFSEA Join to Bring Damen-Designed HDPE Workboats to U.S. Market",
+   "link": "https://maritime-executive.com/article/damen-tuffsea-join-to-bring-damen-designed-hdpe-workboats-to-u-s-market",
+   "published": "2026-11-30T23:52:35+00:00",
+   "summary": "Damen Shipyards Group and TUFFSEA have announced a partnership to bring Damen-designed HDPE workboats to the US market. Combining Damen’s established...",
+   "source": "Maritime Executive",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Damen Naval Awards Ghenova Contract for Colombian PES Frigate Programme",
+   "link": "https://maritime-executive.com/article/damen-naval-awards-ghenova-contract-for-colombian-pes-frigate-programme",
+   "published": "2026-11-30T23:02:58+00:00",
+   "summary": "Damen Naval has awarded a contract to Ghenova Colombia S.A.S. for Integrated Logistics Support (ILS) engineering services for the Colombian Navy's Pla...",
+   "source": "Maritime Executive",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "ARC Group Awarded $42m Stevedoring Contract at Port of Gdansk",
+   "link": "https://www.marinelink.com/news/arc-group-awarded-m-stevedoring-contract-544620",
+   "published": "2026-11-30T22:38:22+00:00",
+   "summary": "American Roll-On Roll-Off Carrier Group Inc. (ARC Group) has been awarded a 5-year $42.25M contract for Stevedoring and Related Terminal Services (S&RTS) with U.S. Transportation Command (USTRANSCOM) at the Port of Gdansk, Poland. The new contract term began on November 28…",
+   "source": "MarineLink",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Strong crude tanker rates meet a growing shipyard orderbook",
+   "link": "https://www.hellenicshippingnews.com/strong-crude-tanker-rates-meet-a-growing-shipyard-orderbook/",
+   "published": "2026-11-30T22:00:59+00:00",
+   "summary": "Disruptions in the Middle East have driven crude tanker earnings to historic highs, but expanding vessel supply is emerging as a key constraint on the market outlook. The Platts Global VLCC index for non-scrubber-fitted, non-eco vessels rose 3,350.5% from $34,228/day at the start of 2026 to a record $1,181,046/day on Oct. 9. It has since ...",
+   "source": "Hellenic Shipping News",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Dry Bulk Shipping: Net Fleet Growth To Reach 4% in 2026",
+   "link": "https://www.hellenicshippingnews.com/dry-bulk-shipping-net-fleet-growth-to-reach-4-in-2026/",
+   "published": "2026-11-30T22:00:59+00:00",
+   "summary": "The dry bulk fleet is expected to post significant growth during 2026. In a recent report, shipbroker Banchero Costa said that “the dry bulk spot market was mixed in Oct 2026. Between 25 Sep and 30 Oct, the Capesize 5TC fell by 28.7% to 37,420 USD/day, after a low of 29,464 USD/day on 16 Oct, ...",
+   "source": "Hellenic Shipping News",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Hormuz Highlights the Strategic Value of Fuel Diversification",
+   "link": "https://www.hellenicshippingnews.com/hormuz-highlights-the-strategic-value-of-fuel-diversification/",
+   "published": "2026-11-30T22:00:58+00:00",
+   "summary": "On 28 February 2026, the international community was confronted with a scenario that for years had ranked among the greatest geopolitical fears of global energy markets: a serious military escalation in the Middle East, directly involving Iran, the United States and Israel. The conflict quickly expanded beyond Iran’s immediate geographical boundaries. Following attacks against U.S. ...",
+   "source": "Hellenic Shipping News",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Baltic Dry Index Eases, Still Posts Monthly Gain",
+   "link": "https://www.hellenicshippingnews.com/baltic-dry-index-eases-still-posts-monthly-gain/",
+   "published": "2026-11-30T22:00:57+00:00",
+   "summary": "The Baltic Exchange’s dry bulk freight index, which tracks rates for ships carrying dry bulk commodities, retreated for a second session on Monday, falling about 1.9% to a near one-week low of 3,079 points. The capesize index, which typically transports 150,000-ton cargoes, including iron ore and coal, declined by 3.5% to 4,846 points; and the ...",
+   "source": "Hellenic Shipping News",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "China’s LNG-ready vessel arrivals have quadrupled: Container ships lead the shift",
+   "link": "https://www.hellenicshippingnews.com/chinas-lng-ready-vessel-arrivals-have-quadrupled-container-ships-lead-the-shift/",
+   "published": "2026-11-30T22:00:57+00:00",
+   "summary": "When people think about LNG in shipping, LNG carriers may come to mind first. China’s port call data tells a broader story. Monthly arrivals of LNG-ready vessels at Chinese ports rose from about 250 in late 2021 to around 1,000 or more in 2026, roughly a fourfold increase. Yet container vessels, not LNG tankers, form ...",
+   "source": "Hellenic Shipping News",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Historic Great Lakes Freighter ‘Michipicoten’ Under Tow to Scrapyard After 2024 Hull Failure",
+   "link": "https://gcaptain.com/historic-great-lakes-freighter-michipicoten-under-tow-to-scrapyard-after-2024-hull-failure/",
+   "published": "2026-11-30T21:29:16+00:00",
+   "summary": "The historic Great Lakes freighter Michipicoten is making its final voyage, more than two years after a catastrophic hull failure nearly sent the ship to the bottom of Lake Superior....",
+   "source": "gCaptain",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Geneva Dry: Star Bulk’s Milena Pappas on dry bulk’s saving grace",
+   "link": "https://splash247.com/geneva-dry-star-bulks-milena-pappas-on-dry-bulks-saving-grace/",
+   "published": "2026-11-30T21:00:00+00:00",
+   "summary": "Milena Pappas discusses the dangers of dry bulk becoming a magnet for shipping’s newfound wealth, the merits of secondhand tonnage and the value of revisiting past market predictions. For Milena Pappas, commercial director of Star Bulk and head of Oceanbulk Maritime, one of the great attractions of returning to Geneva Dry each year is the …",
+   "source": "Splash247",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "MEPC 85: EU regs driving carbon pricing and e-methanol offtake, not the IMO, says ET Fuels co-founder",
+   "link": "https://ship.energy/information/mepc-85-eu-regs-driving-carbon-pricing-and-e-methanol-offtake-not-the-imo-says-et-fuels-co-founder/",
+   "published": "2026-11-30T20:03:29+00:00",
+   "summary": "ET Fuels’ co-founder and CCO Felix Leworthy says that his company’s expectation of an MEPC 85 Net Zero Framework outcome this week is ‘another delay or watered down text’, but shipowners shouldn’t take that as a reprieve. ‘FuelEU Maritime and the EU ETS are already pricing carbon in European trades, and the e-methanol offtakes being signed today are being driven by those rules, not the IMO,’ he tells ship.energy ETFu",
+   "source": "Bunkerspot",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Cheniere Greenlights Major Sabine Pass LNG Export Expansion",
+   "link": "https://gcaptain.com/cheniere-greenlights-major-sabine-pass-lng-export-expansion/",
+   "published": "2026-11-30T19:23:09+00:00",
+   "summary": "Cheniere Energy announced Monday that it has reached a positive final investment decision (FID) on the first phase of its Sabine Pass LNG expansion project in Louisiana, marking another major...",
+   "source": "gCaptain",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Trans Mountain to Ship Fully Loaded Tankers by Summer",
+   "link": "https://gcaptain.com/trans-mountain-to-ship-fully-loaded-tankers-by-summer/",
+   "published": "2026-11-30T19:09:13+00:00",
+   "summary": "Oil tankers off of Canada’s west coast will be able to carry 50% more crude by the end of next summer, according to Trans Mountain Corp.’s chief executive officer, increasing volumes available for sale to Asian markets.",
+   "source": "gCaptain",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Pirates Abandon Containership in Gulf of Aden, All Crew Safe",
+   "link": "https://gcaptain.com/pirates-abandon-containership-in-gulf-of-aden-all-crew-safe/",
+   "published": "2026-11-30T18:25:51+00:00",
+   "summary": "The crew of a containership has regained control of their vessel after six armed pirates boarded and briefly hijacked the ship in the Gulf of Aden over the weekend, underscoring...",
+   "source": "gCaptain",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "MEPC 85: DNV hopes for ‘enough common ground’ to move towards GHG framework consensus",
+   "link": "https://ship.energy/energy/mepc-85-dnv-hopes-for-enough-common-ground-to-move-towards-ghg-framework-consensus/",
+   "published": "2026-11-30T18:06:28+00:00",
+   "summary": "Jason Stefanatos, Global Decarbonisation Director at DNV, tells ship.energy that a best-case outcome of this week’s meeting of the Marine Environment Protection Committee (MEPC 85) would be ‘a clear and broadly supported global [GHG] framework’, which would give confidence signals to shipowners, fuel suppliers and other stakeholder to make long-term investments in decarbonisation. While Stefanatos is looking for ‘fur",
+   "source": "Bunkerspot",
+   "kind": "market",
+   "nordic": true
+  },
+  {
+   "title": "TUFFSEA, Damen Partner to Advance HDPE Boat Manufacturing",
+   "link": "https://www.marinelink.com/news/tuffsea-damen-partner-advance-hdpe-boat-544619",
+   "published": "2026-11-30T17:45:25+00:00",
+   "summary": "TUFFSEA, a manufacturer of high-density polyethylene (HDPE) workboats and marine vessels, announced a partnership that brings Damen-designed HDPE boats to the United States. Under the agreement, the two companies will work together to advance…",
+   "source": "MarineLink",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Cheniere to Build First Phase of Sabine Pass LNG Plant Expansion",
+   "link": "https://www.marinelink.com/news/cheniere-build-first-phase-sabine-pass-544618",
+   "published": "2026-11-30T17:42:10+00:00",
+   "summary": "LNG developer Cheniere said on Monday it will build the first phase of its Sabine Pass Liquefaction Expansion Project in Louisiana, less than two weeks after receiving a federal permit for the expansion.Cheniere said phase one is expected to…",
+   "source": "MarineLink",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Oil Prices Rise, But Remain Set for First Monthly Loss Since June",
+   "link": "https://www.marinelink.com/news/oil-prices-rise-remain-set-first-monthly-544616",
+   "published": "2026-11-30T17:32:43+00:00",
+   "summary": "Oil prices rose on Monday, but were set for their first monthly loss since June as Middle East producers pushed on with crude exports despite attacks on tankers in the Strait of Hormuz and strikes on Saudi energy facilities and ports.Brent crude futures were up 66 cents…",
+   "source": "MarineLink",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Bunker Holding remains committed to lower and zero emissions fuels, whatever the outcome of MEPC 85",
+   "link": "https://ship.energy/information/bunker-holding-remains-committed-to-lower-and-zero-emissions-fuels-whatever-the-outcome-of-mepc-85/",
+   "published": "2026-11-30T17:25:20+00:00",
+   "summary": "Global marine fuel supplier Bunker Holding has informed ship.energy that it remains committed to the transition to lower and zero emissions fuels, whatever the outcome of MEPC85. In an email statement to ship.energy sent today (30 November), Mikkel Kannegaard, Group Chief Operating Officer of Bunker Holding, said: ‘We support the IMO’s efforts to establish a globally aligned framework to accelerate shipping’s transit",
+   "source": "Bunkerspot",
+   "kind": "market",
+   "nordic": false
+  },
+  {
    "title": "Tanker Damaged in 2025 by Ukraine Grounds During Storm Off Bulgaria",
    "link": "https://maritime-executive.com/article/tanker-damaged-in-2025-by-ukraine-grounds-during-storm-off-bulgaria",
    "published": "2026-11-30T17:18:02+00:00",
@@ -1482,6 +1692,15 @@
    "source": "Maritime Executive",
    "kind": "market",
    "nordic": true
+  },
+  {
+   "title": "Shipping Coalition Calls for Alternative Global Climate Framework as IMO Talks Open",
+   "link": "https://gcaptain.com/shipping-coalition-calls-for-alternative-global-climate-framework-as-imo-talks-open/",
+   "published": "2026-11-30T16:57:37+00:00",
+   "summary": "A coalition of 107 shipping organizations is urging governments to break the deadlock over international shipping’s decarbonization rules, calling for a pragmatic alternative global framework as the International Maritime Organization...",
+   "source": "gCaptain",
+   "kind": "market",
+   "nordic": false
   },
   {
    "title": "Soya Group takes minority share in BetterSea",
@@ -1498,6 +1717,15 @@
    "published": "2026-11-30T16:47:11+00:00",
    "summary": "Three tankers and a tug were attacked in the Strait of Hormuz as an exchange of strikes between Saudi Arabia and the Houthis escalated.",
    "source": "Seatrade Maritime",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "U.S. Strike Reveals Iran Is Still Trying to Mine Strait of Hormuz",
+   "link": "https://gcaptain.com/u-s-strike-reveals-iran-is-still-trying-to-mine-strait-of-hormuz/",
+   "published": "2026-11-30T16:42:32+00:00",
+   "summary": "U.S. forces destroyed an Iranian unmanned surface vessel attempting to lay naval mines in the Strait of Hormuz on Sunday, offering fresh evidence that Tehran continues to actively seek to...",
+   "source": "gCaptain",
    "kind": "market",
    "nordic": false
   },
@@ -1568,7 +1796,7 @@
    "title": "Shipping's next chapter: Can the maritime industry help regenerate the ocean, not just protect it?",
    "link": "",
    "published": "2026-11-30T14:52:07+00:00",
-   "summary": "Jamilia El Mir from Wave joins Seatrade Maritime Podcast to show how quieter vessel design protects sea life and boosts industry returns on investment",
+   "summary": "Jamila El Mir from Wave joins the Seatrade Maritime News Podcast to show how quieter vessel design protects sea life and boosts industry returns on investment",
    "source": "Seatrade Maritime",
    "kind": "market",
    "nordic": false
@@ -12936,78 +13164,6 @@
    "link": "https://gcaptain.com/shipping-strikes-in-hormuz-leave-both-sides-with-economic-pain/",
    "published": "2026-11-01T03:45:55+00:00",
    "summary": "By Gerry Doyle Oct 31, 2026 (Bloomberg) –As US President Donald Trump threatens renewed attacks against Iran, Tehran’s intermittent strikes on commercial vessels have left the two sides locked in a painful...",
-   "source": "gCaptain",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Taiwan Says China Harassing Shipping With East Coast Patrol",
-   "link": "https://gcaptain.com/taiwan-says-china-harassing-shipping-with-east-coast-patrol/",
-   "published": "2026-11-01T02:36:33+00:00",
-   "summary": "TAIPEI, Nov 1 (Reuters) – China’s Coast Guard is harassing shipping with its latest patrol off Taiwan’s east coast and trying to exert a fictional jurisdiction, the Taiwanese Coast Guard said, adding it had sent its own ships to keep...",
-   "source": "gCaptain",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Russia Extends Ban On Most Diesel Exports Through January",
-   "link": "https://gcaptain.com/russia-extends-ban-on-most-diesel-exports-through-january/",
-   "published": "2026-11-01T00:20:05+00:00",
-   "summary": "By Bloomberg News Oct 31, 2026 (Bloomberg) –Russia’s government has extended a general ban on diesel exports by producers until the end of January while still allowing some volumes to flow...",
-   "source": "gCaptain",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Panama Canal Revises Transit Booking System and Updates NetZero Requirement",
-   "link": "https://maritime-executive.com/article/panama-canal-revises-transit-booking-system-and-updates-netzero-requirement",
-   "published": "2026-10-31T20:36:34+00:00",
-   "summary": "The Panama Canal has updated the criteria for reallocating transit slots that are canceled or become available during booking periods 1A and 2 at the...",
-   "source": "Maritime Executive",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Natalia Margioli Takes the Helm at the Institute of Chartered Shipbrokers",
-   "link": "https://maritime-executive.com/article/natalia-margioli-takes-the-helm-at-the-institute-of-chartered-shipbrokers",
-   "published": "2026-10-31T20:31:25+00:00",
-   "summary": "The Institute of Chartered Shipbrokers (ICS), the professional body for the commercial shipping industry worldwide, has officially welcomed its new se...",
-   "source": "Maritime Executive",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Regular bioethanol bunkering begins at the Port of Santos",
-   "link": "https://maritime-executive.com/article/regular-bioethanol-bunkering-begins-at-the-port-of-santos",
-   "published": "2026-10-31T20:27:22+00:00",
-   "summary": "New phase follows the pioneering operation carried out in July, through a partnership between Copersucar, CMA CGM, Bunker One, AGEO Terminais, Santos...",
-   "source": "Maritime Executive",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "WinGD Grows Korea Engine Production Capacity",
-   "link": "https://maritime-executive.com/article/wingd-grows-korea-engine-production-capacity",
-   "published": "2026-10-31T20:27:10+00:00",
-   "summary": "Swiss marine power company WinGD has signed its first-ever license agreement with engine builder HD Hyundai Marine Engine (formerly STX Heavy Industr...",
-   "source": "Maritime Executive",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Bureau Veritas Launches Cruise Center of Excellence in Miami",
-   "link": "https://maritime-executive.com/article/bureau-veritas-launches-cruise-center-of-excellence-in-miami",
-   "published": "2026-10-31T19:31:05+00:00",
-   "summary": "Launched during the Cruise Lines International Association (CLIA) Cruise Forward Summit 2026, the Center will connect industry stakeholders with BV’s...",
-   "source": "Maritime Executive",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Iran’s IRGC Navy Says Four Tankers Catch Fire In Strait Of Hormuz",
-   "link": "https://gcaptain.com/irans-irgc-navy-says-four-tankers-catch-fire-in-strait-of-hormuz/",
-   "published": "2026-10-31T18:01:30+00:00",
-   "summary": "DUBAI, Oct 30 (Reuters) – Iran’s Revolutionary Guards Navy said on Friday that four oil tankers had caught fire and exploded in the Strait of Hormuz, while attempting to use what it described as unauthorised routes,...",
    "source": "gCaptain",
    "kind": "market",
    "nordic": false
