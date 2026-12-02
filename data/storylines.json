@@ -1,13 +1,13 @@
 {
- "updated": "2026-11-30T17:22:41+00:00",
+ "updated": "2026-12-02T00:15:27+00:00",
  "stories": [
   {
    "id": "hormuz-vessel-attacks",
    "title": "Attacks and escalation around Hormuz",
    "status": "active",
-   "what": "Attacks on commercial shipping in and around the Strait of Hormuz continue. Today three tankers and a tug were hit in the strait, and the US destroyed an unmanned surface vessel that was laying mines there.",
+   "what": "Attacks on commercial shipping in and around the Strait of Hormuz continue, after three tankers and a tug were hit and the US destroyed an unmanned mine-laying vessel there.",
    "why_it_matters": "Hull strikes and mines raise war-risk premiums for Arabian Gulf liftings, slow transits and shrink the pool of willing owners, reshaping crude, product and gas ton-miles.",
-   "latest": "Four vessels hit in the strait today; US strike on a mine-laying unmanned surface vessel. Tanker ETF BWET up 1.7% to 854.25 and VLSFO Fujairah up 5.00 to 804.00 USD/t today, though the data does not confirm a causal link.",
+   "latest": null,
    "watch": [
     "vlcc_tce",
     "suezmax_tce",
@@ -16,14 +16,11 @@
     "brent",
     "vlsfo_fuj"
    ],
-   "sources": [
-    "Four vessels hit in Hormuz as Houthis threaten Saudi ports",
-    "U.S. Strikes Unmanned Vessel Laying Mines in the Strait of Hormuz"
-   ],
+   "sources": [],
    "first_seen": "2026-10-30",
    "last_update": "2026-11-30",
-   "days_running": 32,
-   "days_since_update": 0
+   "days_running": 34,
+   "days_since_update": 2
   },
   {
    "id": "us-blockade-iran-ports",
@@ -38,13 +35,11 @@
     "brent",
     "vlsfo_fuj"
    ],
-   "sources": [
-    "U.S. Strikes Unmanned Vessel Laying Mines in the Strait of Hormuz"
-   ],
+   "sources": [],
    "first_seen": "2026-11-28",
    "last_update": "2026-11-29",
-   "days_running": 3,
-   "days_since_update": 1
+   "days_running": 5,
+   "days_since_update": 3
   },
   {
    "id": "imo-netzero-framework",
@@ -52,7 +47,7 @@
    "status": "active",
    "what": "MEPC 85 opened in London on 30 November for a pivotal week of negotiations on global shipping carbon rules, with the Net-Zero Framework still unadopted.",
    "why_it_matters": "The accounting treatment of LNG and the fate of the fuel standard and pricing mechanism determine compliance economics for LNG-fuelled tonnage and current newbuilding decisions.",
-   "latest": "Day one quashed hopes of an 'as is' or amended Net Zero Framework reaching a vote this week; the adjourned extraordinary session is not expected to resume.",
+   "latest": "Trade press reports IMO members are slow walking decarbonization to shipowners' frustration; separately DNV said 66 LNG dual-fuel vessels were ordered in November, and Norway's Azane ordered three ammonia bunkering barges.",
    "watch": [
     "ttf",
     "henry_hub",
@@ -61,61 +56,64 @@
     "lng_blng3"
    ],
    "sources": [
-    "MEPC 85: No prospect of adjourned IMO MEPC Extraordinary Session resuming this week",
-    "IMO Faces Pivotal Week on Global Shipping Carbon Rules"
+    "IMO Members Slow Walks Decarbonization to Frustration of Shipowners",
+    "DNV says 66 LNG-powered vessels booked in November",
+    "Norwegian ammonia bunkering network takes shape with triple order"
    ],
    "first_seen": "2026-11-24",
-   "last_update": "2026-11-30",
-   "days_running": 7,
+   "last_update": "2026-12-02",
+   "days_running": 9,
    "days_since_update": 0
   },
   {
-   "id": "us-tariff-round",
-   "title": "New US tariffs on China, EU and others",
-   "status": "watch",
-   "what": "The US announced plans for a fresh round of tariffs on goods from China, the European Union and a dozen other economies, citing overcapacity, after the Supreme Court found earlier sweeping import taxes unconstitutional.",
-   "why_it_matters": "Tariff rounds redirect and distort container trade flows and can disrupt box shipping volumes and routings.",
-   "latest": null,
+   "id": "russia-shadow-fleet-boardings",
+   "title": "Western boardings of Russia's shadow tanker fleet",
+   "status": "active",
+   "what": "The EU has conducted its first boarding and inspection of a suspected stateless shadow-fleet tanker in the Indian Ocean under Operation ATALANTA, and Western allies are considering stepping up at-sea boardings.",
+   "why_it_matters": "At-sea interdiction of the shadow fleet affects tanker availability, insurance and routing on Russian-linked crude and product trades, and could pull tonnage back into the mainstream market.",
+   "latest": "First-ever ATALANTA boarding reported, plus a ministerial note that allies will consider more boardings and inspections.",
    "watch": [
-    "bdi",
-    "bdry"
+    "vlcc_tce",
+    "suezmax_tce",
+    "mr_tc2_tce",
+    "brent"
    ],
    "sources": [
-    "Yang Ming sets sights on 24,000 teu club"
+    "EU Conducts Its First Boarding of Stateless Tanker in the Indian Ocean",
+    "EU Takes Russian Shadow Fleet Crackdown to Indian Ocean With First Tanker Boarding",
+    "Western Allies Consider More Ship Boardings to Disrupt Russian Shadow Fleet"
    ],
-   "first_seen": "2026-11-26",
-   "last_update": "2026-11-26",
-   "days_running": 5,
-   "days_since_update": 4
+   "first_seen": "2026-12-02",
+   "last_update": "2026-12-02",
+   "days_running": 1,
+   "days_since_update": 0
   },
   {
    "id": "saudi-houthi-escalation",
    "title": "Saudi-Houthi strikes hit energy and port infrastructure",
-   "status": "active",
+   "status": "watch",
    "what": "An exchange of strikes between Saudi Arabia and the Houthis continues after hits on Riyadh, Hodeidah and the Saudi terminal at Ras Tanura earlier this week.",
    "why_it_matters": "Strikes on a major crude loading terminal and a Red Sea port threaten liftings, raise war-risk premiums and can reroute crude and product tonnage away from the region.",
-   "latest": "Houthis are threatening Saudi ports as the exchange of strikes escalates, reported alongside four vessels being hit in Hormuz.",
+   "latest": null,
    "watch": [
     "brent",
     "vlcc_tce",
     "suezmax_tce",
     "vlsfo_fuj"
    ],
-   "sources": [
-    "Four vessels hit in Hormuz as Houthis threaten Saudi ports"
-   ],
+   "sources": [],
    "first_seen": "2026-11-25",
    "last_update": "2026-11-30",
-   "days_running": 6,
-   "days_since_update": 0
+   "days_running": 8,
+   "days_since_update": 2
   },
   {
    "id": "russian-refining-and-diesel",
    "title": "Russian refining damage and diesel export limits",
-   "status": "watch",
-   "what": "Ukrainian drone attacks have cut Russian refineries' combined crude processing by 45% since late October, on top of a Russian ban on most diesel exports extended to end-January.",
-   "why_it_matters": "Lost Russian refining and export restrictions reshape clean product ton-miles, pulling diesel from longer-haul sources and changing MR and LR employment; naval strikes widen the maritime risk area.",
-   "latest": null,
+   "status": "active",
+   "what": "Ukrainian drone attacks have cut Russian refineries' crude processing sharply since late October, on top of a Russian ban on most diesel exports extended to end-January.",
+   "why_it_matters": "Lost Russian refining and export restrictions reshape clean product ton-miles and change MR and LR employment, while cargoes struggle to find discharge options.",
+   "latest": "The Agioi Fanendes, carrying Russian diesel and drifting off the US East Coast since 9 November, has moved away after a three-week standoff; its destination is unclear.",
    "watch": [
     "mr_tc2_tce",
     "mr_tc14_tce",
@@ -124,12 +122,13 @@
     "gasoil"
    ],
    "sources": [
-    "Tanker Damaged in 2025 by Ukraine Grounds During Storm Off Bulgaria"
+    "Russian Diesel Tanker Turns Away From U.S. After Three-Week Standoff",
+    "Russian Diesel Tanker Drifts Away From US East Coast"
    ],
    "first_seen": "2026-11-19",
-   "last_update": "2026-11-29",
-   "days_running": 12,
-   "days_since_update": 1
+   "last_update": "2026-12-02",
+   "days_running": 14,
+   "days_since_update": 0
   }
  ]
 }
