@@ -1,13 +1,58 @@
 {
- "updated": "2026-12-03T05:32:02+00:00",
+ "updated": "2026-12-04T06:20:36+00:00",
  "stories": [
+  {
+   "id": "imo-netzero-framework",
+   "title": "IMO net-zero rules and the shipping carbon tax",
+   "status": "active",
+   "what": "MEPC 85 is meeting in London on global shipping carbon rules, with the Net-Zero Framework still unadopted. Reports today say the proposed global carbon tax on shipping looks increasingly fragile, with little sign the regulator is preparing to adopt new rules.",
+   "why_it_matters": "The fate of the fuel standard and pricing mechanism determines compliance costs for LNG-fuelled and dual-fuel tonnage and shapes current newbuilding decisions.",
+   "latest": "Talks reported as stalling; engine maker Everllence publicly warned that another delay must be avoided.",
+   "watch": [
+    "ttf",
+    "henry_hub",
+    "lng_blng1",
+    "lng_blng2",
+    "lng_blng3"
+   ],
+   "sources": [
+    "Global Shipping Carbon Tax in Jeopardy as London Talks Stall",
+    "MEPC 85: ‘Another delay must be avoided,’ says Everllence"
+   ],
+   "first_seen": "2026-11-24",
+   "last_update": "2026-12-04",
+   "days_running": 11,
+   "days_since_update": 0
+  },
+  {
+   "id": "russia-shadow-fleet-boardings",
+   "title": "Russia's shadow fleet, boardings and flag expansion",
+   "status": "active",
+   "what": "EU naval forces boarded and then released a suspected stateless shadow-fleet tanker under Operation ATALANTA. Russia has now simplified registration of Russian-flagged ships by presidential decree, citing unfriendly actions by other countries, as it seeks to expand tanker capacity.",
+   "why_it_matters": "Interdiction, flagging and insurance rules affect tanker availability, war-risk and P&I cover and routing on Russian-linked crude and product trades.",
+   "latest": "Putin decree easing Russian ship registration; the European Commission clarified that vessel-specific sanctions do not bar insurers from paying third-party damage claims.",
+   "watch": [
+    "vlcc_tce",
+    "suezmax_tce",
+    "mr_tc2_tce",
+    "brent"
+   ],
+   "sources": [
+    "Russia Eases Ship Registration Rules to Bolster Tanker Fleet Expansion",
+    "Brussels spells out insurance rules for blacklisted vessels"
+   ],
+   "first_seen": "2026-12-02",
+   "last_update": "2026-12-04",
+   "days_running": 3,
+   "days_since_update": 0
+  },
   {
    "id": "hormuz-vessel-attacks",
    "title": "Attacks and escalation around Hormuz",
    "status": "active",
-   "what": "Attacks on commercial shipping in and around the Strait of Hormuz continue. Today an LNG carrier was struck by an unidentified projectile while transiting outbound, reported as the second attack on a tanker in the strait.",
-   "why_it_matters": "Hull strikes and mines raise war-risk premiums for Arabian Gulf liftings, slow transits and shrink the pool of willing owners, reshaping crude, product and gas ton-miles.",
-   "latest": "An LNG carrier was hit by a projectile exiting the strait; UKMTO received a report of the incident.",
+   "what": "Attacks on commercial shipping in and around the Strait of Hormuz continue, including an LNG carrier struck by an unidentified projectile while transiting outbound.",
+   "why_it_matters": "Hull strikes raise war-risk premiums for Arabian Gulf liftings, slow transits and shrink the pool of willing owners, reshaping crude, product and gas ton-miles.",
+   "latest": null,
    "watch": [
     "vlcc_tce",
     "suezmax_tce",
@@ -16,21 +61,18 @@
     "brent",
     "vlsfo_fuj"
    ],
-   "sources": [
-    "LNG Carrier Struck by Projectile in Strait of Hormuz",
-    "UKMTO reports another LNG carrier incident"
-   ],
+   "sources": [],
    "first_seen": "2026-10-30",
    "last_update": "2026-12-03",
-   "days_running": 35,
-   "days_since_update": 0
+   "days_running": 36,
+   "days_since_update": 1
   },
   {
    "id": "us-blockade-iran-ports",
    "title": "US blockade of Iranian ports",
    "status": "watch",
-   "what": "US Central Command is enforcing a blockade of Iranian ports and has disabled the bulk carrier Pacific Archer in the Gulf of Oman after it attempted to run the blockade.",
-   "why_it_matters": "Interdiction of merchant ships at the entrance to the Arabian Gulf affects routing, war-risk cover and owners' willingness to fix Gulf business for crude, products and dry bulk.",
+   "what": "US Central Command is enforcing a blockade of Iranian ports and disabled the bulk carrier Pacific Archer in the Gulf of Oman after it attempted to run the blockade.",
+   "why_it_matters": "Interdiction of merchant ships at the entrance to the Arabian Gulf affects routing, war-risk cover and owners' willingness to fix Gulf business.",
    "latest": null,
    "watch": [
     "vlcc_tce",
@@ -41,58 +83,15 @@
    "sources": [],
    "first_seen": "2026-11-28",
    "last_update": "2026-11-29",
-   "days_running": 6,
-   "days_since_update": 4
-  },
-  {
-   "id": "imo-netzero-framework",
-   "title": "IMO net-zero rules for LNG and alternative fuels",
-   "status": "active",
-   "what": "MEPC 85 is meeting in London on global shipping carbon rules, with the Net-Zero Framework still unadopted. Pacific Island states have signalled they may pursue international legal action if members fail to meet climate obligations.",
-   "why_it_matters": "The accounting treatment of LNG and the fate of the fuel standard and pricing mechanism determine compliance economics for LNG-fuelled tonnage and current newbuilding decisions.",
-   "latest": "Tuvalu and other Pacific Island countries said on 2 December they are considering turning to international courts over IMO members' climate obligations.",
-   "watch": [
-    "ttf",
-    "henry_hub",
-    "lng_blng1",
-    "lng_blng2",
-    "lng_blng3"
-   ],
-   "sources": [
-    "MEPC 85: Pacific Island states signals possible judicial action if IMO Member States fail to meet climate obligations"
-   ],
-   "first_seen": "2026-11-24",
-   "last_update": "2026-12-03",
-   "days_running": 10,
-   "days_since_update": 0
-  },
-  {
-   "id": "russia-shadow-fleet-boardings",
-   "title": "Western boardings of Russia's shadow tanker fleet",
-   "status": "active",
-   "what": "EU naval forces boarded a suspected stateless shadow-fleet tanker in the Arabian Sea/Indian Ocean under Operation ATALANTA, and have now released the vessel after confirming it was operating without nationality.",
-   "why_it_matters": "At-sea interdiction of the shadow fleet affects tanker availability, insurance and routing on Russian-linked crude and product trades, and could pull tonnage back into the mainstream market.",
-   "latest": "The sanctioned tanker was released following the landmark boarding, with the EU confirming it had no nationality.",
-   "watch": [
-    "vlcc_tce",
-    "suezmax_tce",
-    "mr_tc2_tce",
-    "brent"
-   ],
-   "sources": [
-    "EU Releases Stateless Shadow Fleet Tanker Following Landmark Indian Ocean Boarding"
-   ],
-   "first_seen": "2026-12-02",
-   "last_update": "2026-12-03",
-   "days_running": 2,
-   "days_since_update": 0
+   "days_running": 7,
+   "days_since_update": 5
   },
   {
    "id": "saudi-houthi-escalation",
    "title": "Saudi-Houthi strikes hit energy and port infrastructure",
    "status": "watch",
-   "what": "An exchange of strikes between Saudi Arabia and the Houthis continues after hits on Riyadh, Hodeidah and the Saudi terminal at Ras Tanura earlier.",
-   "why_it_matters": "Strikes on a major crude loading terminal and a Red Sea port threaten liftings, raise war-risk premiums and can reroute crude and product tonnage away from the region.",
+   "what": "An exchange of strikes between Saudi Arabia and the Houthis continues after hits on Riyadh, Hodeidah and the Saudi terminal at Ras Tanura.",
+   "why_it_matters": "Strikes on a major crude loading terminal and a Red Sea port threaten liftings, raise war-risk premiums and can reroute tonnage away from the region.",
    "latest": null,
    "watch": [
     "brent",
@@ -103,16 +102,16 @@
    "sources": [],
    "first_seen": "2026-11-25",
    "last_update": "2026-11-30",
-   "days_running": 9,
-   "days_since_update": 3
+   "days_running": 10,
+   "days_since_update": 4
   },
   {
    "id": "russian-refining-and-diesel",
    "title": "Russian refining damage and diesel export limits",
    "status": "active",
-   "what": "Ukrainian drone attacks have cut Russian refineries' crude processing sharply since late October, on top of a Russian ban on most diesel exports extended to end-January.",
-   "why_it_matters": "Lost Russian refining and export restrictions reshape clean product ton-miles and change MR and LR employment, while cargoes struggle to find discharge options.",
-   "latest": null,
+   "what": "Ukrainian drone attacks have cut Russian refinery crude processing sharply since late October, on top of a Russian ban on most diesel exports extended to end-January.",
+   "why_it_matters": "Lost Russian refining and export restrictions reshape clean product ton-miles and MR and LR employment.",
+   "latest": "Trade press reports MR2 product tanker rates falling steeply from October peaks, with TC14 Houston–Amsterdam down sharply, and suggests the market is finding a floor.",
    "watch": [
     "mr_tc2_tce",
     "mr_tc14_tce",
@@ -120,11 +119,13 @@
     "refining_margin",
     "gasoil"
    ],
-   "sources": [],
+   "sources": [
+    "MR2 markets are finding their floor"
+   ],
    "first_seen": "2026-11-19",
-   "last_update": "2026-12-02",
-   "days_running": 15,
-   "days_since_update": 1
+   "last_update": "2026-12-04",
+   "days_running": 16,
+   "days_since_update": 0
   }
  ]
 }
