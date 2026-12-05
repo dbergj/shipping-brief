@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-04T06:20:36+00:00",
+ "updated": "2026-12-05T14:41:48+00:00",
  "stories": [
   {
    "id": "imo-netzero-framework",
    "title": "IMO net-zero rules and the shipping carbon tax",
    "status": "active",
-   "what": "MEPC 85 is meeting in London on global shipping carbon rules, with the Net-Zero Framework still unadopted. Reports today say the proposed global carbon tax on shipping looks increasingly fragile, with little sign the regulator is preparing to adopt new rules.",
-   "why_it_matters": "The fate of the fuel standard and pricing mechanism determines compliance costs for LNG-fuelled and dual-fuel tonnage and shapes current newbuilding decisions.",
-   "latest": "Talks reported as stalling; engine maker Everllence publicly warned that another delay must be avoided.",
+   "what": "MEPC 85 closed in London without adopting the Net-Zero Framework, the global fuel standard and carbon pricing mechanism for shipping, with a route left open for adoption in 2027. The US is reported to have demanded the EU scrap its own emissions regulations as a condition for progress.",
+   "why_it_matters": "Unresolved compliance costs hang over long-dated charters and newbuilding orders, and a regional patchwork would mean different costs on different trades for the same ship.",
+   "latest": "MEPC 85 ended with no adoption; ICS 'disappointed', SSI points to a 2027 adoption route, UCL warns of a regional 'patchwork', and climate groups say the deal is being watered down.",
    "watch": [
     "ttf",
     "henry_hub",
@@ -16,43 +16,23 @@
     "lng_blng3"
    ],
    "sources": [
-    "Global Shipping Carbon Tax in Jeopardy as London Talks Stall",
-    "MEPC 85: ‘Another delay must be avoided,’ says Everllence"
+    "ICS Welcomes Progress Towards Global GHG Reduction Agreement for International Shipping",
+    "MEPC 85: UCL warns of increased risk of an energy transition driven by a ‘patchwork’ of regional regulations",
+    "MEPC 85 timeline offers ‘one more realistic chance to agree a framework’, says Sustainable Shipping Initiative",
+    "US demands EU scrap emissions regulations to advance Net Zero Framework"
    ],
    "first_seen": "2026-11-24",
-   "last_update": "2026-12-04",
-   "days_running": 11,
-   "days_since_update": 0
-  },
-  {
-   "id": "russia-shadow-fleet-boardings",
-   "title": "Russia's shadow fleet, boardings and flag expansion",
-   "status": "active",
-   "what": "EU naval forces boarded and then released a suspected stateless shadow-fleet tanker under Operation ATALANTA. Russia has now simplified registration of Russian-flagged ships by presidential decree, citing unfriendly actions by other countries, as it seeks to expand tanker capacity.",
-   "why_it_matters": "Interdiction, flagging and insurance rules affect tanker availability, war-risk and P&I cover and routing on Russian-linked crude and product trades.",
-   "latest": "Putin decree easing Russian ship registration; the European Commission clarified that vessel-specific sanctions do not bar insurers from paying third-party damage claims.",
-   "watch": [
-    "vlcc_tce",
-    "suezmax_tce",
-    "mr_tc2_tce",
-    "brent"
-   ],
-   "sources": [
-    "Russia Eases Ship Registration Rules to Bolster Tanker Fleet Expansion",
-    "Brussels spells out insurance rules for blacklisted vessels"
-   ],
-   "first_seen": "2026-12-02",
-   "last_update": "2026-12-04",
-   "days_running": 3,
+   "last_update": "2026-12-05",
+   "days_running": 12,
    "days_since_update": 0
   },
   {
    "id": "hormuz-vessel-attacks",
    "title": "Attacks and escalation around Hormuz",
    "status": "active",
-   "what": "Attacks on commercial shipping in and around the Strait of Hormuz continue, including an LNG carrier struck by an unidentified projectile while transiting outbound.",
+   "what": "Attacks on commercial shipping in and around the Strait of Hormuz continue, including an LNG carrier struck by an unidentified projectile while transiting outbound. Disruption to Qatari LNG shipments is now reshaping global gas trade flows, with US exports taking share.",
    "why_it_matters": "Hull strikes raise war-risk premiums for Arabian Gulf liftings, slow transits and shrink the pool of willing owners, reshaping crude, product and gas ton-miles.",
-   "latest": null,
+   "latest": "Banchero Costa reports Qatar's LNG market share collapsing amid Hormuz disruptions while US exports surge; separately, Atlantic and Pacific spot LNG shipping rates fell for a fourth consecutive week.",
    "watch": [
     "vlcc_tce",
     "suezmax_tce",
@@ -61,10 +41,56 @@
     "brent",
     "vlsfo_fuj"
    ],
-   "sources": [],
+   "sources": [
+    "US LNG Exports Surge as Qatar’s Market Share Collapses Amid Hormuz Disruptions",
+    "Atlantic and Pacific LNG rates continue to drop"
+   ],
    "first_seen": "2026-10-30",
-   "last_update": "2026-12-03",
-   "days_running": 36,
+   "last_update": "2026-12-05",
+   "days_running": 37,
+   "days_since_update": 0
+  },
+  {
+   "id": "russia-shadow-fleet-boardings",
+   "title": "Russia's shadow fleet, boardings and flag expansion",
+   "status": "watch",
+   "what": "EU naval forces boarded and then released a suspected stateless shadow-fleet tanker under Operation ATALANTA. Russia has simplified registration of Russian-flagged ships by presidential decree as it seeks to expand tanker capacity.",
+   "why_it_matters": "Interdiction, flagging and insurance rules affect tanker availability, war-risk and P&I cover and routing on Russian-linked crude and product trades.",
+   "latest": null,
+   "watch": [
+    "vlcc_tce",
+    "suezmax_tce",
+    "mr_tc2_tce",
+    "brent"
+   ],
+   "sources": [
+    "Russia simplifies registration of Russian-flagged ships by presidential decree"
+   ],
+   "first_seen": "2026-12-02",
+   "last_update": "2026-12-04",
+   "days_running": 4,
+   "days_since_update": 1
+  },
+  {
+   "id": "russian-refining-and-diesel",
+   "title": "Russian refining damage and diesel export limits",
+   "status": "watch",
+   "what": "Ukrainian drone attacks have cut Russian refinery crude processing sharply since late October, on top of a Russian ban on most diesel exports extended to end-January.",
+   "why_it_matters": "Lost Russian refining and export restrictions reshape clean product ton-miles and MR and LR tanker employment.",
+   "latest": null,
+   "watch": [
+    "mr_tc2_tce",
+    "mr_tc14_tce",
+    "lr2_tce",
+    "refining_margin",
+    "gasoil"
+   ],
+   "sources": [
+    "Russian refinery crude processing cut by Ukrainian drone attacks"
+   ],
+   "first_seen": "2026-11-19",
+   "last_update": "2026-12-04",
+   "days_running": 17,
    "days_since_update": 1
   },
   {
@@ -80,11 +106,13 @@
     "brent",
     "vlsfo_fuj"
    ],
-   "sources": [],
+   "sources": [
+    "US Central Command disables bulk carrier Pacific Archer running Iran port blockade"
+   ],
    "first_seen": "2026-11-28",
    "last_update": "2026-11-29",
-   "days_running": 7,
-   "days_since_update": 5
+   "days_running": 8,
+   "days_since_update": 6
   },
   {
    "id": "saudi-houthi-escalation",
@@ -99,33 +127,13 @@
     "suezmax_tce",
     "vlsfo_fuj"
    ],
-   "sources": [],
+   "sources": [
+    "Saudi-Houthi strikes hit Riyadh, Hodeidah and Ras Tanura terminal"
+   ],
    "first_seen": "2026-11-25",
    "last_update": "2026-11-30",
-   "days_running": 10,
-   "days_since_update": 4
-  },
-  {
-   "id": "russian-refining-and-diesel",
-   "title": "Russian refining damage and diesel export limits",
-   "status": "active",
-   "what": "Ukrainian drone attacks have cut Russian refinery crude processing sharply since late October, on top of a Russian ban on most diesel exports extended to end-January.",
-   "why_it_matters": "Lost Russian refining and export restrictions reshape clean product ton-miles and MR and LR employment.",
-   "latest": "Trade press reports MR2 product tanker rates falling steeply from October peaks, with TC14 Houston–Amsterdam down sharply, and suggests the market is finding a floor.",
-   "watch": [
-    "mr_tc2_tce",
-    "mr_tc14_tce",
-    "lr2_tce",
-    "refining_margin",
-    "gasoil"
-   ],
-   "sources": [
-    "MR2 markets are finding their floor"
-   ],
-   "first_seen": "2026-11-19",
-   "last_update": "2026-12-04",
-   "days_running": 16,
-   "days_since_update": 0
+   "days_running": 11,
+   "days_since_update": 5
   }
  ]
 }

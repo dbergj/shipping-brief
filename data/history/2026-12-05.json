@@ -1,0 +1,24 @@
+{
+ "date": "2026-12-05",
+ "values": {
+  "brent": 91.63,
+  "wti": 83.07,
+  "ttf": 78.52,
+  "henry_hub": 3.553,
+  "coal_api2": 133.9,
+  "gasoil": 3.456,
+  "gasoline": 2.4588,
+  "bdry": 13.83,
+  "bwet": 826.0,
+  "bci": 5155.0,
+  "bpi": 2484.0,
+  "bsi": 1858.0,
+  "bdi": 3298,
+  "vlsfo_sing": 838.0,
+  "vlsfo_rott": 655.0,
+  "vlsfo_fuj": 799.5,
+  "vlsfo_hou": 733.5,
+  "refining_margin": 53.52,
+  "brent_wti_spread": 8.56
+ }
+}
