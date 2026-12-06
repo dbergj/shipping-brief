@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-05T21:03:48+00:00",
- "tone": "0 of 8 tracked prices rose and 8 fell. Biggest mover: Heating oil / gasoil -3.9% to 3.46 USD/gal (as at Sat 05 Dec 23:49 GMT).",
+ "generated_at": "2026-12-06T14:38:33+00:00",
+ "tone": "0 of 7 tracked prices rose and 7 fell. Biggest mover: Heating oil / gasoil -3.9% to 3.46 USD/gal (as at Sat 05 Dec).",
  "metrics": [
   {
    "id": "brent",
@@ -12,17 +12,17 @@
    "fallback": "CNBC live quote, then the daily oil report, then EIA/FRED",
    "value": 91.63,
    "change": null,
-   "as_of": "2026-12-05T05:00:00+00:00",
+   "as_of": "2026-12-05T00:00:00+00:00",
    "source": "ICE Brent Crude (Feb'27) via CNBC",
    "instrument": "ICE Brent Crude (Feb'27)",
    "stale": false,
    "refreshed": true,
-   "collected_at": "2026-12-05T21:03:48+00:00",
-   "as_of_label": "Sat 05 Dec 05:00 GMT",
+   "collected_at": "2026-12-06T14:38:33+00:00",
+   "as_of_label": "Sat 05 Dec",
    "max_sessions": 1,
-   "age_days": 0.67,
+   "age_days": 1.61,
    "age_sessions": 0,
-   "observed_today": true,
+   "observed_today": false,
    "freshness": "current",
    "lagged": false
   },
@@ -36,17 +36,17 @@
    "fallback": "CNBC live quote, then the daily oil report, then EIA/FRED",
    "value": 83.07,
    "change": -1.29,
-   "as_of": "2026-12-05T23:49:10+00:00",
+   "as_of": "2026-12-05T00:00:00+00:00",
    "source": "WTI Crude (Jan'27) via CNBC",
    "instrument": "WTI Crude (Jan'27)",
    "stale": false,
    "refreshed": true,
-   "collected_at": "2026-12-05T21:03:48+00:00",
-   "as_of_label": "Sat 05 Dec 23:49 GMT",
+   "collected_at": "2026-12-06T14:38:33+00:00",
+   "as_of_label": "Sat 05 Dec",
    "max_sessions": 1,
-   "age_days": -0.11,
+   "age_days": 1.61,
    "age_sessions": 0,
-   "observed_today": true,
+   "observed_today": false,
    "freshness": "current",
    "lagged": false
   },
@@ -65,10 +65,10 @@
    "source_url": "https://www.hellenicshippingnews.com/european-gas-slides-to-near-2-month-lows-on-rising-lng-flood/",
    "stale": false,
    "refreshed": true,
-   "collected_at": "2026-12-05T21:03:48+00:00",
+   "collected_at": "2026-12-06T14:38:33+00:00",
    "as_of_label": "Fri 04 Dec 22:00 GMT",
    "max_sessions": 1,
-   "age_days": 0.96,
+   "age_days": 1.69,
    "age_sessions": 0,
    "observed_today": false,
    "freshness": "current",
@@ -84,17 +84,17 @@
    "fallback": "CNBC live quote, then EIA/FRED",
    "value": 3.553,
    "change": -0.106,
-   "as_of": "2026-12-05T23:49:11+00:00",
+   "as_of": "2026-12-05T00:00:00+00:00",
    "source": "Natural Gas (Jan'27) via CNBC",
    "instrument": "Natural Gas (Jan'27)",
    "stale": false,
    "refreshed": true,
-   "collected_at": "2026-12-05T21:03:48+00:00",
-   "as_of_label": "Sat 05 Dec 23:49 GMT",
+   "collected_at": "2026-12-06T14:38:33+00:00",
+   "as_of_label": "Sat 05 Dec",
    "max_sessions": 1,
-   "age_days": -0.11,
+   "age_days": 1.61,
    "age_sessions": 0,
-   "observed_today": true,
+   "observed_today": false,
    "freshness": "current",
    "lagged": false
   },
@@ -107,19 +107,18 @@
    "kpi": false,
    "fallback": "CNBC lists ICE API2 but returns it undated; nothing else free publishes it.",
    "value": 133.9,
-   "change": -4.35,
+   "change": null,
    "as_of": "2026-12-04T00:00:00+00:00",
    "source": "ICE API2 Rotterdam Coal via CNBC",
-   "instrument": "ICE API2 Rotterdam Coal",
-   "stale": false,
-   "refreshed": true,
-   "collected_at": "2026-12-05T21:03:48+00:00",
+   "stale": true,
+   "refreshed": false,
+   "collected_at": "2026-12-06T14:38:33+00:00",
    "as_of_label": "Fri 04 Dec",
    "max_sessions": 2,
-   "age_days": 1.88,
+   "age_days": 2.61,
    "age_sessions": 0,
    "observed_today": false,
-   "freshness": "current",
+   "freshness": "stale",
    "lagged": false
   },
   {
@@ -132,17 +131,17 @@
    "fallback": "CNBC live quote (ULSD heating oil front-month)",
    "value": 3.456,
    "change": -0.1341,
-   "as_of": "2026-12-05T23:49:10+00:00",
+   "as_of": "2026-12-05T00:00:00+00:00",
    "source": "ULSD Heating Oil (Jan'27) via CNBC",
    "instrument": "ULSD Heating Oil (Jan'27)",
    "stale": false,
    "refreshed": true,
-   "collected_at": "2026-12-05T21:03:48+00:00",
-   "as_of_label": "Sat 05 Dec 23:49 GMT",
+   "collected_at": "2026-12-06T14:38:33+00:00",
+   "as_of_label": "Sat 05 Dec",
    "max_sessions": 1,
-   "age_days": -0.11,
+   "age_days": 1.61,
    "age_sessions": 0,
-   "observed_today": true,
+   "observed_today": false,
    "freshness": "current",
    "lagged": false
   },
@@ -156,17 +155,17 @@
    "fallback": "CNBC live quote (RBOB front-month)",
    "value": 2.4588,
    "change": -0.054,
-   "as_of": "2026-12-05T23:49:11+00:00",
+   "as_of": "2026-12-05T00:00:00+00:00",
    "source": "RBOB Gas (Jan'27) via CNBC",
    "instrument": "RBOB Gas (Jan'27)",
    "stale": false,
    "refreshed": true,
-   "collected_at": "2026-12-05T21:03:48+00:00",
-   "as_of_label": "Sat 05 Dec 23:49 GMT",
+   "collected_at": "2026-12-06T14:38:33+00:00",
+   "as_of_label": "Sat 05 Dec",
    "max_sessions": 1,
-   "age_days": -0.11,
+   "age_days": 1.61,
    "age_sessions": 0,
-   "observed_today": true,
+   "observed_today": false,
    "freshness": "current",
    "lagged": false
   },
@@ -180,17 +179,17 @@
    "fallback": "CNBC live quote",
    "value": 13.97,
    "change": -0.29,
-   "as_of": "2026-12-05T18:24:11+00:00",
+   "as_of": "2026-12-05T00:00:00+00:00",
    "source": "Breakwave Dry Bulk Shipping ETF via CNBC",
    "instrument": "Breakwave Dry Bulk Shipping ETF",
    "stale": false,
    "refreshed": true,
-   "collected_at": "2026-12-05T21:03:48+00:00",
-   "as_of_label": "Sat 05 Dec 18:24 GMT",
+   "collected_at": "2026-12-06T14:38:33+00:00",
+   "as_of_label": "Sat 05 Dec",
    "max_sessions": 2,
-   "age_days": 0.11,
+   "age_days": 1.61,
    "age_sessions": 0,
-   "observed_today": true,
+   "observed_today": false,
    "freshness": "current",
    "lagged": false
   },
@@ -204,17 +203,17 @@
    "fallback": "CNBC live quote",
    "value": 825.91,
    "change": -3.09,
-   "as_of": "2026-12-05T18:15:21+00:00",
+   "as_of": "2026-12-05T00:00:00+00:00",
    "source": "Breakwave Tanker Shipping ETF via CNBC",
    "instrument": "Breakwave Tanker Shipping ETF",
    "stale": false,
    "refreshed": true,
-   "collected_at": "2026-12-05T21:03:48+00:00",
-   "as_of_label": "Sat 05 Dec 18:15 GMT",
+   "collected_at": "2026-12-06T14:38:33+00:00",
+   "as_of_label": "Sat 05 Dec",
    "max_sessions": 2,
-   "age_days": 0.12,
+   "age_days": 1.61,
    "age_sessions": 0,
-   "observed_today": true,
+   "observed_today": false,
    "freshness": "current",
    "lagged": false
   },
@@ -232,10 +231,10 @@
    "source_url": "https://www.hellenicshippingnews.com/baltic-dry-index-hits-over-2-month-high/",
    "stale": false,
    "refreshed": true,
-   "collected_at": "2026-12-05T21:03:48+00:00",
+   "collected_at": "2026-12-06T14:38:33+00:00",
    "as_of_label": "Thu 03 Dec 22:00 GMT",
    "max_sessions": 2,
-   "age_days": 1.96,
+   "age_days": 2.69,
    "age_sessions": 1,
    "observed_today": false,
    "freshness": "current",
@@ -255,10 +254,10 @@
    "source_url": "https://www.hellenicshippingnews.com/baltic-dry-index-rises-for-3rd-session/",
    "stale": false,
    "refreshed": true,
-   "collected_at": "2026-12-05T21:03:48+00:00",
+   "collected_at": "2026-12-06T14:38:33+00:00",
    "as_of_label": "Fri 04 Dec 22:00 GMT",
    "max_sessions": 2,
-   "age_days": 0.96,
+   "age_days": 1.69,
    "age_sessions": 0,
    "observed_today": false,
    "freshness": "current",
@@ -278,10 +277,10 @@
    "source_url": "https://www.hellenicshippingnews.com/baltic-dry-index-rises-for-3rd-session/",
    "stale": false,
    "refreshed": true,
-   "collected_at": "2026-12-05T21:03:48+00:00",
+   "collected_at": "2026-12-06T14:38:33+00:00",
    "as_of_label": "Fri 04 Dec 22:00 GMT",
    "max_sessions": 2,
-   "age_days": 0.96,
+   "age_days": 1.69,
    "age_sessions": 0,
    "observed_today": false,
    "freshness": "current",
@@ -301,10 +300,10 @@
    "source_url": "https://www.hellenicshippingnews.com/baltic-dry-index-rises-for-3rd-session/",
    "stale": false,
    "refreshed": true,
-   "collected_at": "2026-12-05T21:03:48+00:00",
+   "collected_at": "2026-12-06T14:38:33+00:00",
    "as_of_label": "Fri 04 Dec 22:00 GMT",
    "max_sessions": 2,
-   "age_days": 0.96,
+   "age_days": 1.69,
    "age_sessions": 0,
    "observed_today": false,
    "freshness": "current",
@@ -319,12 +318,12 @@
    "kpi": true,
    "value": 838.0,
    "change": -25.0,
-   "as_of": "2026-12-05T21:04:13+00:00",
+   "as_of": "2026-12-06T14:39:07+00:00",
    "source": "shipandbunker.com",
    "stale": false,
    "refreshed": true,
-   "collected_at": "2026-12-05T21:03:48+00:00",
-   "as_of_label": "Sat 05 Dec 21:04 GMT",
+   "collected_at": "2026-12-06T14:38:33+00:00",
+   "as_of_label": "Sun 06 Dec 14:39 GMT",
    "max_sessions": 1,
    "age_days": 0.0,
    "age_sessions": 0,
@@ -345,12 +344,12 @@
    "source": "shipandbunker.com",
    "stale": true,
    "refreshed": false,
-   "collected_at": "2026-12-05T21:03:48+00:00",
+   "collected_at": "2026-12-06T14:38:33+00:00",
    "as_of_label": "Sat 05 Dec 14:39 GMT",
    "max_sessions": 1,
-   "age_days": 0.27,
+   "age_days": 1.0,
    "age_sessions": 0,
-   "observed_today": true,
+   "observed_today": false,
    "freshness": "stale",
    "lagged": false
   },
@@ -367,12 +366,12 @@
    "source": "shipandbunker.com",
    "stale": true,
    "refreshed": false,
-   "collected_at": "2026-12-05T21:03:48+00:00",
+   "collected_at": "2026-12-06T14:38:33+00:00",
    "as_of_label": "Sat 05 Dec 14:39 GMT",
    "max_sessions": 1,
-   "age_days": 0.27,
+   "age_days": 1.0,
    "age_sessions": 0,
-   "observed_today": true,
+   "observed_today": false,
    "freshness": "stale",
    "lagged": false
   },
@@ -389,12 +388,12 @@
    "source": "shipandbunker.com",
    "stale": true,
    "refreshed": false,
-   "collected_at": "2026-12-05T21:03:48+00:00",
+   "collected_at": "2026-12-06T14:38:33+00:00",
    "as_of_label": "Sat 05 Dec 14:39 GMT",
    "max_sessions": 1,
-   "age_days": 0.27,
+   "age_days": 1.0,
    "age_sessions": 0,
-   "observed_today": true,
+   "observed_today": false,
    "freshness": "stale",
    "lagged": false
   },
@@ -407,22 +406,22 @@
    "kpi": false,
    "value": 53.52,
    "change": null,
-   "as_of": "2026-12-05T05:00:00+00:00",
+   "as_of": "2026-12-05T00:00:00+00:00",
    "source": "derived: gasoil − brent",
    "stale": false,
-   "age_days": 0.67,
+   "age_days": 1.61,
    "derived_from": [
     "gasoil",
     "brent"
    ],
-   "collected_at": "2026-12-05T21:03:48+00:00",
-   "as_of_label": "Sat 05 Dec 05:00 GMT",
+   "collected_at": "2026-12-06T14:38:33+00:00",
+   "as_of_label": "Sat 05 Dec",
    "max_sessions": 1,
    "age_sessions": 0,
-   "observed_today": true,
+   "observed_today": false,
    "freshness": "current",
    "lagged": false,
-   "derived_freshness_from": "brent"
+   "derived_freshness_from": "gasoil"
   },
   {
    "id": "brent_wti_spread",
@@ -433,19 +432,19 @@
    "kpi": false,
    "value": 8.56,
    "change": null,
-   "as_of": "2026-12-05T05:00:00+00:00",
+   "as_of": "2026-12-05T00:00:00+00:00",
    "source": "derived: brent − wti",
    "stale": false,
-   "age_days": 0.67,
+   "age_days": 1.61,
    "derived_from": [
     "brent",
     "wti"
    ],
-   "collected_at": "2026-12-05T21:03:48+00:00",
-   "as_of_label": "Sat 05 Dec 05:00 GMT",
+   "collected_at": "2026-12-06T14:38:33+00:00",
+   "as_of_label": "Sat 05 Dec",
    "max_sessions": 1,
    "age_sessions": 0,
-   "observed_today": true,
+   "observed_today": false,
    "freshness": "current",
    "lagged": false,
    "derived_freshness_from": "brent"
@@ -464,10 +463,10 @@
    "source": "Baltic Exchange via Reuters/Hellenic",
    "status": "ok",
    "source_url": "https://www.hellenicshippingnews.com/vlccs-gaining-momentum-once-again/",
-   "collected_at": "2026-12-05T21:03:48+00:00",
+   "collected_at": "2026-12-06T14:38:33+00:00",
    "as_of_label": "Sun 29 Nov 22:00 GMT",
    "max_sessions": 9,
-   "age_days": 5.96,
+   "age_days": 6.69,
    "age_sessions": 5,
    "observed_today": false,
    "freshness": "current",
@@ -486,10 +485,10 @@
    "source": "Baltic Exchange via Reuters/Hellenic",
    "status": "ok",
    "source_url": "https://www.hellenicshippingnews.com/vlccs-gaining-momentum-once-again/",
-   "collected_at": "2026-12-05T21:03:48+00:00",
+   "collected_at": "2026-12-06T14:38:33+00:00",
    "as_of_label": "Sun 29 Nov 22:00 GMT",
    "max_sessions": 9,
-   "age_days": 5.96,
+   "age_days": 6.69,
    "age_sessions": 5,
    "observed_today": false,
    "freshness": "current",
@@ -508,10 +507,10 @@
    "source": "Baltic Exchange via Reuters/Hellenic",
    "status": "ok",
    "source_url": "https://www.hellenicshippingnews.com/vlccs-gaining-momentum-once-again/",
-   "collected_at": "2026-12-05T21:03:48+00:00",
+   "collected_at": "2026-12-06T14:38:33+00:00",
    "as_of_label": "Sun 29 Nov 22:00 GMT",
    "max_sessions": 9,
-   "age_days": 5.96,
+   "age_days": 6.69,
    "age_sessions": 5,
    "observed_today": false,
    "freshness": "current",
@@ -530,10 +529,10 @@
    "source": "Baltic Exchange via Reuters/Hellenic",
    "status": "ok",
    "source_url": "https://www.hellenicshippingnews.com/vlccs-gaining-momentum-once-again/",
-   "collected_at": "2026-12-05T21:03:48+00:00",
+   "collected_at": "2026-12-06T14:38:33+00:00",
    "as_of_label": "Sun 29 Nov 22:00 GMT",
    "max_sessions": 9,
-   "age_days": 5.96,
+   "age_days": 6.69,
    "age_sessions": 5,
    "observed_today": false,
    "freshness": "current",
@@ -552,10 +551,10 @@
    "source": "Baltic Exchange via Reuters/Hellenic",
    "status": "ok",
    "source_url": "https://www.hellenicshippingnews.com/vlccs-gaining-momentum-once-again/",
-   "collected_at": "2026-12-05T21:03:48+00:00",
+   "collected_at": "2026-12-06T14:38:33+00:00",
    "as_of_label": "Sun 29 Nov 22:00 GMT",
    "max_sessions": 9,
-   "age_days": 5.96,
+   "age_days": 6.69,
    "age_sessions": 5,
    "observed_today": false,
    "freshness": "current",
@@ -574,10 +573,10 @@
    "source": "Baltic Exchange via Reuters/Hellenic",
    "status": "ok",
    "source_url": "https://www.hellenicshippingnews.com/vlccs-gaining-momentum-once-again/",
-   "collected_at": "2026-12-05T21:03:48+00:00",
+   "collected_at": "2026-12-06T14:38:33+00:00",
    "as_of_label": "Sun 29 Nov 22:00 GMT",
    "max_sessions": 9,
-   "age_days": 5.96,
+   "age_days": 6.69,
    "age_sessions": 5,
    "observed_today": false,
    "freshness": "current",
@@ -596,7 +595,7 @@
    "source": null,
    "status": "unavailable",
    "why_unavailable": "Not quoted in the latest published market report. The Baltic assessment itself is a paid product; this row fills whenever the figure appears in the public commentary.",
-   "collected_at": "2026-12-05T21:03:48+00:00",
+   "collected_at": "2026-12-06T14:38:33+00:00",
    "as_of_label": null,
    "max_sessions": 2,
    "age_days": null,
@@ -618,7 +617,7 @@
    "source": null,
    "status": "unavailable",
    "why_unavailable": "Not quoted in the latest published market report. The Baltic assessment itself is a paid product; this row fills whenever the figure appears in the public commentary.",
-   "collected_at": "2026-12-05T21:03:48+00:00",
+   "collected_at": "2026-12-06T14:38:33+00:00",
    "as_of_label": null,
    "max_sessions": 2,
    "age_days": null,
@@ -640,7 +639,7 @@
    "source": null,
    "status": "unavailable",
    "why_unavailable": "Not quoted in the latest published market report. The Baltic assessment itself is a paid product; this row fills whenever the figure appears in the public commentary.",
-   "collected_at": "2026-12-05T21:03:48+00:00",
+   "collected_at": "2026-12-06T14:38:33+00:00",
    "as_of_label": null,
    "max_sessions": 2,
    "age_days": null,
@@ -662,7 +661,7 @@
    "source": null,
    "status": "unavailable",
    "why_unavailable": "Not quoted in the latest published market report. The Baltic assessment itself is a paid product; this row fills whenever the figure appears in the public commentary.",
-   "collected_at": "2026-12-05T21:03:48+00:00",
+   "collected_at": "2026-12-06T14:38:33+00:00",
    "as_of_label": null,
    "max_sessions": 2,
    "age_days": null,
@@ -684,10 +683,10 @@
    "source": "Baltic Exchange via Reuters/Hellenic",
    "status": "ok",
    "source_url": "https://www.hellenicshippingnews.com/lng-shipping-softened-last-week-2/",
-   "collected_at": "2026-12-05T21:03:48+00:00",
+   "collected_at": "2026-12-06T14:38:33+00:00",
    "as_of_label": "Mon 30 Nov 11:00 GMT",
    "max_sessions": 9,
-   "age_days": 5.42,
+   "age_days": 6.15,
    "age_sessions": 4,
    "observed_today": false,
    "freshness": "current",
@@ -706,10 +705,10 @@
    "source": "Baltic Exchange via Reuters/Hellenic",
    "status": "ok",
    "source_url": "https://www.hellenicshippingnews.com/lng-shipping-softened-last-week-2/",
-   "collected_at": "2026-12-05T21:03:48+00:00",
+   "collected_at": "2026-12-06T14:38:33+00:00",
    "as_of_label": "Mon 30 Nov 11:00 GMT",
    "max_sessions": 9,
-   "age_days": 5.42,
+   "age_days": 6.15,
    "age_sessions": 4,
    "observed_today": false,
    "freshness": "current",
@@ -728,10 +727,10 @@
    "source": "Baltic Exchange via Reuters/Hellenic",
    "status": "ok",
    "source_url": "https://www.hellenicshippingnews.com/lng-shipping-softened-last-week-2/",
-   "collected_at": "2026-12-05T21:03:48+00:00",
+   "collected_at": "2026-12-06T14:38:33+00:00",
    "as_of_label": "Mon 30 Nov 11:00 GMT",
    "max_sessions": 9,
-   "age_days": 5.42,
+   "age_days": 6.15,
    "age_sessions": 4,
    "observed_today": false,
    "freshness": "current",
@@ -750,10 +749,10 @@
    "source": "Baltic Exchange via Reuters/Hellenic",
    "status": "ok",
    "source_url": "https://www.hellenicshippingnews.com/lng-shipping-softened-last-week-2/",
-   "collected_at": "2026-12-05T21:03:48+00:00",
+   "collected_at": "2026-12-06T14:38:33+00:00",
    "as_of_label": "Mon 30 Nov 11:00 GMT",
    "max_sessions": 9,
-   "age_days": 5.42,
+   "age_days": 6.15,
    "age_sessions": 4,
    "observed_today": false,
    "freshness": "current",
@@ -848,19 +847,6 @@
     "source": "Oslo Børs",
     "ticker": "HSHP",
     "company": "Himalaya Shipping Ltd",
-    "category": "Half-year report",
-    "kind": "company",
-    "routine": false,
-    "rank": 1,
-    "nordic": true
-   },
-   {
-    "title": "STST: Invitation to Q3 2026 Earnings Call",
-    "link": "https://newsweb.oslobors.no/message/685836",
-    "published": "2026-11-06T06:00:00+00:00",
-    "source": "Oslo Børs",
-    "ticker": "STST",
-    "company": "Stainless Tankers ASA",
     "category": "Half-year report",
     "kind": "company",
     "routine": false,
@@ -1277,6 +1263,19 @@
     "category": "6-K",
     "kind": "company",
     "rank": 2
+   },
+   {
+    "title": "Golar LNG Limited Q3 2026 6K",
+    "link": "https://newsweb.oslobors.no/message/687063",
+    "published": "2026-11-20T10:15:45+00:00",
+    "source": "Oslo Børs",
+    "ticker": "GLNG",
+    "company": "Golar LNG Limited",
+    "category": "Regulated information",
+    "kind": "company",
+    "routine": false,
+    "rank": 2,
+    "nordic": true
    }
   ],
   "market": [
@@ -1290,22 +1289,31 @@
     "nordic": false
    },
    {
-    "title": "Tanker Struck By Unidentified Projectile Off UAE",
-    "link": "https://gcaptain.com/tanker-struck-by-unidentified-projectile-off-uae/",
-    "published": "2026-12-05T18:04:57+00:00",
-    "summary": "DUBAI, Dec 5 (Reuters) – An unidentified projectile struck a tanker 18 nautical miles east of Fujairah in the United Arab Emirates, causing a fire that has since been extinguished, the United...",
+    "title": "Your 2028 newbuilds will start their loan life without a known IMO carbon price",
+    "link": "https://splash247.com/your-2028-newbuilds-will-start-their-loan-life-without-a-known-imo-carbon-price/",
+    "published": "2026-12-06T12:41:32+00:00",
+    "summary": "The IMO’s new timetable pushes compliance to 2030 and reopens the price. For lenders that is not a delay. It changes what a credit committee can know. Argyris Zafeiropoulos from Athens-based Resilience & Compliance Advisory explains. On Friday the IMO’s Marine Environment Protection Committee closed without adopting the Net-Zero Framework. Delegates head into 2027 with …",
+    "source": "Splash247",
+    "kind": "market",
+    "nordic": false
+   },
+   {
+    "title": "Bored Crew On Stranded Odyssey Play Waiting Game Off Singapore",
+    "link": "https://gcaptain.com/bored-crew-on-stranded-odyssey-play-waiting-game-off-singapore/",
+    "published": "2026-12-05T21:20:00+00:00",
+    "summary": "By Tassia Sipahutar and Weilun Soon Dec 5, 2026 (Bloomberg) –Heavy netting covers the empty swimming pool, there’s no-one manning the bars and the corridors are starting to smell moldy. Life...",
     "source": "gCaptain",
     "kind": "market",
     "nordic": false
    },
    {
-    "title": "40 Percent More Cruise Calls at Ports of Stockholm in 2027",
-    "link": "https://maritime-executive.com/article/40-percent-more-cruise-calls-at-ports-of-stockholm-in-2027",
-    "published": "2026-12-05T02:57:29+00:00",
-    "summary": "Cruise traffic at Ports of Stockholm continues to grow strongly. In 2027, the ports are expected to welcome 216 cruise calls, an increase of 40 percen...",
+    "title": "CMP Opens the Container Terminal of the Future in Copenhagen",
+    "link": "https://maritime-executive.com/article/cmp-opens-the-container-terminal-of-the-future-in-copenhagen",
+    "published": "2026-12-05T16:31:36+00:00",
+    "summary": "Today, Copenhagen Malmö Port (CMP) brings its new container terminal in Ydre Nordhavn into operation. The modern, future-proof terminal strengthens Co...",
     "source": "Maritime Executive",
     "kind": "market",
-    "nordic": false
+    "nordic": true
    },
    {
     "title": "ICS Welcomes Progress Towards Global GHG Reduction Agreement for International Shipping",
@@ -1344,15 +1352,6 @@
     "nordic": false
    },
    {
-    "title": "Splash Crew latest: Freezing seafarers, $3.35 hourly wages and a captain turned entrepreneur",
-    "link": "https://splash247.com/splash-crew-latest-freezing-seafarers-3-35-hourly-wages-and-a-captain-turned-entrepreneur/",
-    "published": "2026-12-04T09:25:55+00:00",
-    "summary": "A desperate appeal sent directly to Splash Crew by seafarers stranded aboard an offshore vessel in Turkey provides a particularly grim illustration of the human cost of shipping’s growing abandonment crisis. Crewmembers aboard the GSP Falcon have spent more than six months without electricity, heating or hot water, with cabin temperatures dropping to 7°C. Some …",
-    "source": "Splash247",
-    "kind": "market",
-    "nordic": false
-   },
-   {
     "title": "CMA Shipping",
     "link": "",
     "published": "2027-03-16T15:00:00+00:00",
@@ -1362,22 +1361,31 @@
     "nordic": false
    },
    {
-    "title": "Shipwreck Off Cuba Coast Kicks Off ‘Treasure’ Hunt",
-    "link": "https://gcaptain.com/shipwreck-off-cuba-coast-kicks-off-treasure-hunt/",
-    "published": "2026-12-05T17:55:08+00:00",
-    "summary": "By Dave Sherwood PLAYA HERRADURA, Cuba, Dec 4 (Reuters) – Thousands of Cubans flocked this week to a stretch of beach west of Havana strewn with everything from chocolate gold coins to...",
+    "title": "Splash Crew latest: Freezing seafarers, $3.35 hourly wages and a captain turned entrepreneur",
+    "link": "https://splash247.com/splash-crew-latest-freezing-seafarers-3-35-hourly-wages-and-a-captain-turned-entrepreneur/",
+    "published": "2026-12-04T09:25:55+00:00",
+    "summary": "A desperate appeal sent directly to Splash Crew by seafarers stranded aboard an offshore vessel in Turkey provides a particularly grim illustration of the human cost of shipping’s growing abandonment crisis. Crewmembers aboard the GSP Falcon have spent more than six months without electricity, heating or hot water, with cabin temperatures dropping to 7°C. Some …",
+    "source": "Splash247",
+    "kind": "market",
+    "nordic": false
+   },
+   {
+    "title": "Hormuz Disruption To Delay Qatar’s North Field Expansion",
+    "link": "https://gcaptain.com/hormuz-disruption-to-delay-qatars-north-field-expansion/",
+    "published": "2026-12-05T20:44:57+00:00",
+    "summary": "Dec 5 (Reuters) – The construction of a part of QatarEnergy’s North Field gas expansion project will be delayed because shipping disruptions in the Strait of Hormuz, Energy Minister Saad al-Kaabi said on Saturday....",
     "source": "gCaptain",
     "kind": "market",
     "nordic": false
    },
    {
-    "title": "ClassNK Grants AiP for Ice Class IC 40,000 DWT Bulk Carrier",
-    "link": "https://maritime-executive.com/article/classnk-grants-aip-for-ice-class-ic-40-000-dwt-bulk-carrier-compliant-with-eedi-phase-3",
-    "published": "2026-12-05T02:56:14+00:00",
-    "summary": "ClassNK has granted an Approval in Principle (AiP) for the design of a 40,000 DWT bulk carrier developed by Imabari Shipbuilding Co., Ltd. (‘Imabari S...",
+    "title": "Multiple 175D Engines Bound for Royal Danish Navy",
+    "link": "https://maritime-executive.com/article/multiple-175d-engines-bound-for-royal-danish-navy",
+    "published": "2026-12-05T15:57:46+00:00",
+    "summary": "Everllence recently won the order to supply multiple 175D high-speed GenSets to four newbuilding support-vessels for the Royal Danish Navy. The develo...",
     "source": "Maritime Executive",
     "kind": "market",
-    "nordic": false
+    "nordic": true
    },
    {
     "title": "US LNG Exports Surge as Qatar’s Market Share Collapses Amid Hormuz Disruptions",
@@ -1416,15 +1424,6 @@
     "nordic": false
    },
    {
-    "title": "Germany moves to let developers hand back offshore wind sites",
-    "link": "https://splash247.com/germany-moves-to-let-developers-hand-back-offshore-wind-sites/",
-    "published": "2026-12-04T09:00:00+00:00",
-    "summary": "The German government has approved proposed changes to its offshore wind legislation that would allow developers to relinquish previously awarded sites and pave the way for a new series of auctions. The legislative package, put forward by economy and energy minister Katherina Reiche, aims to prevent stalled developments from leaving offshore grid infrastructure unused and …",
-    "source": "Splash247",
-    "kind": "market",
-    "nordic": false
-   },
-   {
     "title": "US demands EU scrap emissions regulations to advance Net Zero Framework",
     "link": "",
     "published": "2026-12-04T13:20:15+00:00",
@@ -1434,19 +1433,28 @@
     "nordic": false
    },
    {
-    "title": "China Fires Water Cannon At Philippine Vessel In South China Sea",
-    "link": "https://gcaptain.com/china-fires-water-cannon-at-philippine-vessel-in-south-china-sea/",
-    "published": "2026-12-05T17:34:10+00:00",
-    "summary": "By Bloomberg News Dec 5, 2026 (Bloomberg) –China’s coast guard said it used a water cannon against a Philippine coast guard ship in the South China Sea on Saturday after it...",
+    "title": "Germany moves to let developers hand back offshore wind sites",
+    "link": "https://splash247.com/germany-moves-to-let-developers-hand-back-offshore-wind-sites/",
+    "published": "2026-12-04T09:00:00+00:00",
+    "summary": "The German government has approved proposed changes to its offshore wind legislation that would allow developers to relinquish previously awarded sites and pave the way for a new series of auctions. The legislative package, put forward by economy and energy minister Katherina Reiche, aims to prevent stalled developments from leaving offshore grid infrastructure unused and …",
+    "source": "Splash247",
+    "kind": "market",
+    "nordic": false
+   },
+   {
+    "title": "Tanker Struck By Unidentified Projectile Off UAE",
+    "link": "https://gcaptain.com/tanker-struck-by-unidentified-projectile-off-uae/",
+    "published": "2026-12-05T18:04:57+00:00",
+    "summary": "DUBAI, Dec 5 (Reuters) – An unidentified projectile struck a tanker 18 nautical miles east of Fujairah in the United Arab Emirates, causing a fire that has since been extinguished, the United...",
     "source": "gCaptain",
     "kind": "market",
     "nordic": false
    },
    {
-    "title": "Startup Cruise Line Corazul Cancels Operations in Brazil After Two Cruises",
-    "link": "https://maritime-executive.com/article/startup-cruise-line-corazul-cancels-operations-in-brazil-after-two-cruises",
-    "published": "2026-12-05T02:23:41+00:00",
-    "summary": "A start-up company that had promised to bring Spanish style to cruising with a dedicated operation has canceled its first season after only two cruise...",
+    "title": "Corvus Energy Delivers Battery Upgrade for Ferry Texelstroom",
+    "link": "https://maritime-executive.com/article/corvus-energy-delivers-battery-upgrade-for-ferry-texelstroom",
+    "published": "2026-12-05T15:46:44+00:00",
+    "summary": "Corvus Energy, global market leader in marine energy storage systems (ESS), has delivered a battery upgrade for the hybrid ferry Texelstroom, operated...",
     "source": "Maritime Executive",
     "kind": "market",
     "nordic": false
@@ -1488,15 +1496,6 @@
     "nordic": false
    },
    {
-    "title": "IMO climate talks go backwards as petrostates tighten their grip",
-    "link": "https://splash247.com/imo-climate-talks-go-backwards-as-petrostates-tighten-their-grip/",
-    "published": "2026-12-04T07:30:53+00:00",
-    "summary": "Two weeks of fractious negotiations at the International Maritime Organization’s (IMO) headquarters in London have left shipping’s decarbonisation ambitions in tatters, with the industry facing another year of regulatory uncertainty and the prospect of a watered-down global climate framework. The same coalition of oil-producing nations, led by Saudi Arabia, the US and Russia, that frustrated …",
-    "source": "Splash247",
-    "kind": "market",
-    "nordic": false
-   },
-   {
     "title": "Alternative-fuel ship orders nosedive due to regulatory uncertainty",
     "link": "",
     "published": "2026-12-04T12:32:51+00:00",
@@ -1506,22 +1505,31 @@
     "nordic": false
    },
    {
-    "title": "LNG Producers Bet on Floating Export Plants in Rush to Market",
-    "link": "https://gcaptain.com/lng-producers-bet-on-floating-export-plants-in-rush-to-market/",
-    "published": "2026-12-04T20:46:33+00:00",
-    "summary": "Liquefied natural gas developers are increasingly building export plants at sea, as they rush to bring fuel to a global market that’s seen prices soar following supply shocks.",
+    "title": "IMO climate talks go backwards as petrostates tighten their grip",
+    "link": "https://splash247.com/imo-climate-talks-go-backwards-as-petrostates-tighten-their-grip/",
+    "published": "2026-12-04T07:30:53+00:00",
+    "summary": "Two weeks of fractious negotiations at the International Maritime Organization’s (IMO) headquarters in London have left shipping’s decarbonisation ambitions in tatters, with the industry facing another year of regulatory uncertainty and the prospect of a watered-down global climate framework. The same coalition of oil-producing nations, led by Saudi Arabia, the US and Russia, that frustrated …",
+    "source": "Splash247",
+    "kind": "market",
+    "nordic": false
+   },
+   {
+    "title": "Shipwreck Off Cuba Coast Kicks Off ‘Treasure’ Hunt",
+    "link": "https://gcaptain.com/shipwreck-off-cuba-coast-kicks-off-treasure-hunt/",
+    "published": "2026-12-05T17:55:08+00:00",
+    "summary": "By Dave Sherwood PLAYA HERRADURA, Cuba, Dec 4 (Reuters) – Thousands of Cubans flocked this week to a stretch of beach west of Havana strewn with everything from chocolate gold coins to...",
     "source": "gCaptain",
     "kind": "market",
     "nordic": false
    },
    {
-    "title": "Shipwrecks Discovered in the Gulf of Finland Could Be Deadly WWII Convoy",
-    "link": "https://maritime-executive.com/article/shipwrecks-discovered-in-the-gulf-of-finland-could-be-deadly-wwii-convoy",
-    "published": "2026-12-05T00:48:12+00:00",
-    "summary": "Marine archaeologists in Estonia will be seeking to establish whether 10 shipwrecks discovered in the Gulf of Finland by hydrographers could have been...",
+    "title": "TT-Line Chooses Everllence Propulsion Packages for Next-Generation Ferries",
+    "link": "https://maritime-executive.com/article/tt-line-chooses-everllence-propulsion-packages-for-next-generation-ferries",
+    "published": "2026-12-05T15:00:50+00:00",
+    "summary": "China Merchants Jinling Shipyard in Nanjing has ordered Everllence propulsion packages in connection with the construction of 2 × 5,400 lane-metre RoP...",
     "source": "Maritime Executive",
     "kind": "market",
-    "nordic": true
+    "nordic": false
    },
    {
     "title": "Spot rates from Far East to Europe increase as forecasted with new data signaling peak has not been reached",
@@ -1560,15 +1568,6 @@
     "nordic": false
    },
    {
-    "title": "UN chief warns shipping insecurity risks fuelling further global conflict",
-    "link": "https://splash247.com/un-chief-warns-shipping-insecurity-risks-fuelling-further-global-conflict/",
-    "published": "2026-12-04T07:15:33+00:00",
-    "summary": "The growing threats to merchant shipping took centre stage at the United Nations Security Council yesterday, with UN secretary-general António Guterres warning that disruption to maritime trade risks sowing the seeds of further conflict around the world. The high-level debate, convened by Liberia and chaired by its president, Joseph Nyuma Boakai, focused on protecting civilian …",
-    "source": "Splash247",
-    "kind": "market",
-    "nordic": false
-   },
-   {
     "title": "Cosco Shipping Ports plans investment in Chancay port upgrading",
     "link": "",
     "published": "2026-12-04T10:06:11+00:00",
@@ -1578,19 +1577,28 @@
     "nordic": false
    },
    {
-    "title": "Climate Advocates Warn IMO Is Watering Down Landmark Shipping Emissions Deal",
-    "link": "https://gcaptain.com/climate-advocates-warn-imo-is-watering-down-landmark-shipping-emissions-deal/",
-    "published": "2026-12-04T20:45:15+00:00",
-    "summary": "The International Maritime Organization’s latest attempt to salvage a global shipping emissions agreement has drawn sharp criticism from environmental groups and climate-vulnerable Pacific Island nations, with some warning that the...",
+    "title": "UN chief warns shipping insecurity risks fuelling further global conflict",
+    "link": "https://splash247.com/un-chief-warns-shipping-insecurity-risks-fuelling-further-global-conflict/",
+    "published": "2026-12-04T07:15:33+00:00",
+    "summary": "The growing threats to merchant shipping took centre stage at the United Nations Security Council yesterday, with UN secretary-general António Guterres warning that disruption to maritime trade risks sowing the seeds of further conflict around the world. The high-level debate, convened by Liberia and chaired by its president, Joseph Nyuma Boakai, focused on protecting civilian …",
+    "source": "Splash247",
+    "kind": "market",
+    "nordic": false
+   },
+   {
+    "title": "China Fires Water Cannon At Philippine Vessel In South China Sea",
+    "link": "https://gcaptain.com/china-fires-water-cannon-at-philippine-vessel-in-south-china-sea/",
+    "published": "2026-12-05T17:34:10+00:00",
+    "summary": "By Bloomberg News Dec 5, 2026 (Bloomberg) –China’s coast guard said it used a water cannon against a Philippine coast guard ship in the South China Sea on Saturday after it...",
     "source": "gCaptain",
     "kind": "market",
     "nordic": false
    },
    {
-    "title": "Eurostat Highlights Flat Growth in Seaborne Freight Across EU Ports",
-    "link": "https://maritime-executive.com/article/eurostat-highlights-flat-growth-in-seaborne-freight-across-eu-ports",
-    "published": "2026-12-05T00:26:18+00:00",
-    "summary": "European Union (EU) ports are feeling the pressure of mounting challenges created by changes in the global supply chains and the merchant shipping ind...",
+    "title": "40 Percent More Cruise Calls at Ports of Stockholm in 2027",
+    "link": "https://maritime-executive.com/article/40-percent-more-cruise-calls-at-ports-of-stockholm-in-2027",
+    "published": "2026-12-05T02:57:29+00:00",
+    "summary": "Cruise traffic at Ports of Stockholm continues to grow strongly. In 2027, the ports are expected to welcome 216 cruise calls, an increase of 40 percen...",
     "source": "Maritime Executive",
     "kind": "market",
     "nordic": false
@@ -1630,63 +1638,31 @@
     "source": "LNG Prime",
     "kind": "market",
     "nordic": false
-   },
-   {
-    "title": "Splash Wrap: Another year of uncertainty beckons",
-    "link": "https://splash247.com/splash-wrap-another-year-of-uncertainty-beckons/",
-    "published": "2026-12-04T07:00:10+00:00",
-    "summary": "Shipping looks set to enter 2027 with precious little clarity over either its trading routes or its future fuels. Acrimony at the International Maritime Organization’s (IMO) headquarters in London this week saw accusations of an “oil mafia” holding up shipping’s decarbonisation legislation, with the adoption of the Net-Zero Framework delayed yet again. The wars in …",
-    "source": "Splash247",
-    "kind": "market",
-    "nordic": false
    }
   ]
  },
  "diagnostics": {
-  "errors": [],
+  "errors": [
+   "oslo: Oslo NewsWeb returned no messages"
+  ],
   "hints": [],
-  "metrics_fresh": 16,
+  "metrics_fresh": 15,
   "metrics_total": 19,
-  "observed_today": 13,
+  "observed_today": 1,
   "priced_rows": 29,
   "rates_active": 10,
   "rates_total": 14
  },
  "brief": {
-  "text": "The headline event in today's data is regulatory, not price-driven: MEPC 85, the International Maritime Organization's environment committee, has closed in London without adopting the Net Zero Framework, the global fuel-standard-and-carbon-pricing package for shipping. The International Chamber of Shipping says members \"could not finalise a new global framework\"; the Sustainable Shipping Initiative says the session closed with a route to adoption in 2027; UCL warns of an energy transition driven instead by a \"patchwork\" of regional regulations, and Seatrade reports the US demanded the EU scrap its own emissions rules. For anyone fixing ships, this means compliance cost on long-dated charters and newbuild decisions stays unresolved into 2027, and regional rules may differ by trade.\n\nOn prices, bunker fuel fell across the board today: VLSFO (very low sulphur fuel oil, the main ship fuel) was down to 838.00 USD/t in Singapore (-2.9%), 799.50 in Fujairah (-3.0%), 733.50 in Houston (-3.6%) and 655.00 in Rotterdam (-2.0%). Lower fuel costs lift the TCE, or time charter equivalent — the daily earnings an owner nets after voyage costs. Crude was mixed: Brent 91.63 USD/bbl, up just 0.1%, while WTI fell 1.5% to 83.07, leaving the Brent-WTI spread at 8.56 USD/bbl. Gasoil dropped 3.7% to 3.46 USD/gal and gasoline 2.1%; the diesel crack against Brent stood at 53.52 USD/bbl today. The dry bulk ETF BDRY fell 3.0% to 13.83. The data here does not show why these products weakened. No freight benchmark has refreshed today: the Baltic Dry Index was 3,298 on Friday 4 December, unchanged, with Panamax 2,484 (+1.9%) and Supramax 1,858 (+0.7%) that day, and the Capesize index — Capesizes are the largest dry bulk ships, mainly iron ore and coal — was 5,155 on Thursday 3 December. Tanker TCEs date from Sunday 29 November.\n\nRunning stories: the IMO carbon framework story moved decisively today, as above. Hormuz developed only indirectly — Banchero Costa reports Qatari LNG shipments disrupted and US exports gaining share, while spot LNG shipping rates fell for a fourth consecutive week. Russia's shadow fleet, the US blockade of Iranian ports, Saudi-Houthi strikes and Russian refinery damage had no news today and are unchanged.\n\nWatch two things: whether Monday's Baltic prints confirm or contradict today's 3.0% fall in BDRY, and whether LNG freight rates extend their fourth weekly decline given the Qatari disruption.",
+  "text": "The only price in today's data that is actually today's is bunker fuel in Singapore: VLSFO — very low sulphur fuel oil, the main grade ships burn — is quoted at $838 a tonne, down $25 or 2.9% this morning. For anyone fixing ships, bunkers are the largest single voyage cost, so a drop of that size slightly improves the earnings a shipowner keeps on a voyage charter and shifts the arithmetic on where to stem fuel. No benchmark freight index or crude price has refreshed since Friday or Saturday, so treat everything below as background rather than news.\n\nOn prices, Brent crude stood at $91.63 a barrel on Saturday 5 December and WTI at $83.07, down $1.29 or 1.5% that session, with the Brent–WTI spread at $8.56 on the same day. Refined products were weaker on Saturday too: gasoil $3.46 a gallon (-3.7%) and RBOB gasoline $2.46 (-2.1%), while the diesel crack — the refining margin on diesel over Brent — was $53.52 a barrel on Saturday. Nothing in today's data explains why crude and products fell; the data here does not show why. On dry bulk, the Baltic Dry Index, which tracks the cost of shipping bulk cargoes like iron ore and grain, was 3,298 points on Friday 4 December, with Panamax (mid-sized bulker) at 2,484 and Supramax at 1,858; the Capesize index, covering the largest bulkers, was 5,155 on Thursday 3 December. The dry bulk ETF BDRY was $13.97 on Saturday, down 2.0%, and the tanker ETF BWET $825.91, down 0.4%.\n\nRunning stories did develop. Hormuz remains the live one: a tanker was struck by an unidentified projectile 18 nautical miles east of Fujairah, and QatarEnergy's minister said part of the North Field gas expansion will be delayed by shipping disruption. Separately, LNG spot rates are reported to have fallen for a fourth straight week. The IMO net-zero story stays active in commentary — warnings of a regional \"patchwork\" of rules and of 2028 newbuilds financed without a known carbon price. The Russian shadow-fleet, Russian refining, Iran blockade and Saudi-Houthi stories had no fresh news today and are unchanged.\n\nWatch two things. First, whether Baltic indices and tanker TCEs — time charter equivalent, daily earnings after voyage costs — refresh on Monday, since the most recent tanker figures date from 29 November. Second, war-risk and bunker pricing at Fujairah after the latest strike.",
   "storylines": [
-   {
-    "id": "imo-netzero-framework",
-    "title": "IMO net-zero rules and the shipping carbon tax",
-    "status": "active",
-    "what": "MEPC 85 closed in London without adopting the Net-Zero Framework, the global fuel standard and carbon pricing mechanism for shipping, with a route left open for adoption in 2027. The US is reported to have demanded the EU scrap its own emissions regulations as a condition for progress.",
-    "why_it_matters": "Unresolved compliance costs hang over long-dated charters and newbuilding orders, and a regional patchwork would mean different costs on different trades for the same ship.",
-    "latest": "MEPC 85 ended with no adoption; ICS 'disappointed', SSI points to a 2027 adoption route, UCL warns of a regional 'patchwork', and climate groups say the deal is being watered down.",
-    "watch": [
-     "ttf",
-     "henry_hub",
-     "lng_blng1",
-     "lng_blng2",
-     "lng_blng3"
-    ],
-    "sources": [
-     "ICS Welcomes Progress Towards Global GHG Reduction Agreement for International Shipping",
-     "MEPC 85: UCL warns of increased risk of an energy transition driven by a ‘patchwork’ of regional regulations",
-     "MEPC 85 timeline offers ‘one more realistic chance to agree a framework’, says Sustainable Shipping Initiative",
-     "US demands EU scrap emissions regulations to advance Net Zero Framework"
-    ],
-    "first_seen": "2026-11-24",
-    "last_update": "2026-12-05",
-    "days_running": 12,
-    "days_since_update": 0
-   },
    {
     "id": "hormuz-vessel-attacks",
     "title": "Attacks and escalation around Hormuz",
     "status": "active",
-    "what": "Attacks on commercial shipping in and around the Strait of Hormuz continue, including an LNG carrier struck by an unidentified projectile while transiting outbound. Disruption to Qatari LNG shipments is now reshaping global gas trade flows, with US exports taking share.",
+    "what": "Attacks on commercial shipping in and around the Strait of Hormuz continue. A tanker was struck by an unidentified projectile 18 nautical miles east of Fujairah, causing a fire that was extinguished, and disruption to Qatari LNG shipments is reshaping global gas trade flows with US exports taking share.",
     "why_it_matters": "Hull strikes raise war-risk premiums for Arabian Gulf liftings, slow transits and shrink the pool of willing owners, reshaping crude, product and gas ton-miles.",
-    "latest": "Banchero Costa reports Qatar's LNG market share collapsing amid Hormuz disruptions while US exports surge; separately, Atlantic and Pacific spot LNG shipping rates fell for a fourth consecutive week.",
+    "latest": "A tanker was hit off Fujairah, and QatarEnergy's energy minister said part of the North Field gas expansion will be delayed because of Hormuz shipping disruption.",
     "watch": [
      "vlcc_tce",
      "suezmax_tce",
@@ -1696,12 +1672,60 @@
      "vlsfo_fuj"
     ],
     "sources": [
-     "US LNG Exports Surge as Qatar’s Market Share Collapses Amid Hormuz Disruptions",
-     "Atlantic and Pacific LNG rates continue to drop"
+     "Tanker Struck By Unidentified Projectile Off UAE",
+     "Hormuz Disruption To Delay Qatar's North Field Expansion",
+     "US LNG Exports Surge as Qatar's Market Share Collapses Amid Hormuz Disruptions"
     ],
     "first_seen": "2026-10-30",
-    "last_update": "2026-12-05",
-    "days_running": 37,
+    "last_update": "2026-12-06",
+    "days_running": 38,
+    "days_since_update": 0
+   },
+   {
+    "id": "imo-netzero-framework",
+    "title": "IMO net-zero rules and the shipping carbon tax",
+    "status": "active",
+    "what": "MEPC 85 closed in London without adopting the Net-Zero Framework, the global fuel standard and carbon pricing mechanism for shipping, with a route left open for adoption in 2027. The US is reported to have demanded the EU scrap its own emissions regulations as a condition for progress.",
+    "why_it_matters": "Unresolved compliance costs hang over long-dated charters and newbuilding orders, and a regional patchwork would mean different costs on different trades for the same ship.",
+    "latest": "Industry reaction continued: ICS said it was disappointed states could not finalise a framework, UCL warned of a patchwork of regional regulation, and commentary noted 2028 newbuilds will be financed without a known IMO carbon price.",
+    "watch": [
+     "ttf",
+     "henry_hub",
+     "lng_blng1",
+     "lng_blng2",
+     "lng_blng3"
+    ],
+    "sources": [
+     "ICS Welcomes Progress Towards Global GHG Reduction Agreement for International Shipping",
+     "MEPC 85: UCL warns of increased risk of an energy transition driven by a 'patchwork' of regional regulations",
+     "Your 2028 newbuilds will start their loan life without a known IMO carbon price",
+     "US demands EU scrap emissions regulations to advance Net Zero Framework"
+    ],
+    "first_seen": "2026-11-24",
+    "last_update": "2026-12-06",
+    "days_running": 13,
+    "days_since_update": 0
+   },
+   {
+    "id": "lng-freight-slide",
+    "title": "LNG spot shipping rates falling for a fourth week",
+    "status": "active",
+    "what": "Atlantic and Pacific spot LNG shipping rates have dropped for the fourth consecutive week, at the same time as Qatari shipment disruption is redirecting trade towards US cargoes.",
+    "why_it_matters": "Sustained falls in LNG spot rates change gas carrier employment and the economics of long-haul US-to-Asia voyages, and feed into chartering decisions for LNG tonnage.",
+    "latest": "Spark Commodities data reported a fourth straight weekly decline in both basins.",
+    "watch": [
+     "lng_blng1",
+     "lng_blng2",
+     "lng_blng3",
+     "ttf",
+     "henry_hub"
+    ],
+    "sources": [
+     "Atlantic and Pacific LNG rates continue to drop"
+    ],
+    "first_seen": "2026-12-06",
+    "last_update": "2026-12-06",
+    "days_running": 1,
     "days_since_update": 0
    },
    {
@@ -1717,13 +1741,11 @@
      "mr_tc2_tce",
      "brent"
     ],
-    "sources": [
-     "Russia simplifies registration of Russian-flagged ships by presidential decree"
-    ],
+    "sources": [],
     "first_seen": "2026-12-02",
     "last_update": "2026-12-04",
-    "days_running": 4,
-    "days_since_update": 1
+    "days_running": 5,
+    "days_since_update": 2
    },
    {
     "id": "russian-refining-and-diesel",
@@ -1739,20 +1761,18 @@
      "refining_margin",
      "gasoil"
     ],
-    "sources": [
-     "Russian refinery crude processing cut by Ukrainian drone attacks"
-    ],
+    "sources": [],
     "first_seen": "2026-11-19",
     "last_update": "2026-12-04",
-    "days_running": 17,
-    "days_since_update": 1
+    "days_running": 18,
+    "days_since_update": 2
    },
    {
     "id": "us-blockade-iran-ports",
-    "title": "US blockade of Iranian ports",
+    "title": "US blockade of Iranian ports and Gulf escalation",
     "status": "watch",
-    "what": "US Central Command is enforcing a blockade of Iranian ports and disabled the bulk carrier Pacific Archer in the Gulf of Oman after it attempted to run the blockade.",
-    "why_it_matters": "Interdiction of merchant ships at the entrance to the Arabian Gulf affects routing, war-risk cover and owners' willingness to fix Gulf business.",
+    "what": "US Central Command is enforcing a blockade of Iranian ports and disabled the bulk carrier Pacific Archer in the Gulf of Oman after it attempted to run the blockade. Saudi-Houthi strikes on Riyadh, Hodeidah and Ras Tanura remain unresolved alongside it.",
+    "why_it_matters": "Interdiction of merchant ships and strikes on loading terminals at the entrance to the Arabian Gulf affect routing, war-risk cover and owners' willingness to fix Gulf business.",
     "latest": null,
     "watch": [
      "vlcc_tce",
@@ -1760,73 +1780,25 @@
      "brent",
      "vlsfo_fuj"
     ],
-    "sources": [
-     "US Central Command disables bulk carrier Pacific Archer running Iran port blockade"
-    ],
+    "sources": [],
     "first_seen": "2026-11-28",
     "last_update": "2026-11-29",
-    "days_running": 8,
-    "days_since_update": 6
-   },
-   {
-    "id": "saudi-houthi-escalation",
-    "title": "Saudi-Houthi strikes hit energy and port infrastructure",
-    "status": "watch",
-    "what": "An exchange of strikes between Saudi Arabia and the Houthis continues after hits on Riyadh, Hodeidah and the Saudi terminal at Ras Tanura.",
-    "why_it_matters": "Strikes on a major crude loading terminal and a Red Sea port threaten liftings, raise war-risk premiums and can reroute tonnage away from the region.",
-    "latest": null,
-    "watch": [
-     "brent",
-     "vlcc_tce",
-     "suezmax_tce",
-     "vlsfo_fuj"
-    ],
-    "sources": [
-     "Saudi-Houthi strikes hit Riyadh, Hodeidah and Ras Tanura terminal"
-    ],
-    "first_seen": "2026-11-25",
-    "last_update": "2026-11-30",
-    "days_running": 11,
-    "days_since_update": 5
+    "days_running": 9,
+    "days_since_update": 7
    }
   ],
   "model": "claude-opus-5",
-  "written_at": "2026-12-05T14:39:03+00:00",
-  "cost_usd": 0.1305
+  "written_at": "2026-12-06T14:38:33+00:00",
+  "cost_usd": 0.126
  },
  "storylines": [
-  {
-   "id": "imo-netzero-framework",
-   "title": "IMO net-zero rules and the shipping carbon tax",
-   "status": "active",
-   "what": "MEPC 85 closed in London without adopting the Net-Zero Framework, the global fuel standard and carbon pricing mechanism for shipping, with a route left open for adoption in 2027. The US is reported to have demanded the EU scrap its own emissions regulations as a condition for progress.",
-   "why_it_matters": "Unresolved compliance costs hang over long-dated charters and newbuilding orders, and a regional patchwork would mean different costs on different trades for the same ship.",
-   "latest": "MEPC 85 ended with no adoption; ICS 'disappointed', SSI points to a 2027 adoption route, UCL warns of a regional 'patchwork', and climate groups say the deal is being watered down.",
-   "watch": [
-    "ttf",
-    "henry_hub",
-    "lng_blng1",
-    "lng_blng2",
-    "lng_blng3"
-   ],
-   "sources": [
-    "ICS Welcomes Progress Towards Global GHG Reduction Agreement for International Shipping",
-    "MEPC 85: UCL warns of increased risk of an energy transition driven by a ‘patchwork’ of regional regulations",
-    "MEPC 85 timeline offers ‘one more realistic chance to agree a framework’, says Sustainable Shipping Initiative",
-    "US demands EU scrap emissions regulations to advance Net Zero Framework"
-   ],
-   "first_seen": "2026-11-24",
-   "last_update": "2026-12-05",
-   "days_running": 12,
-   "days_since_update": 0
-  },
   {
    "id": "hormuz-vessel-attacks",
    "title": "Attacks and escalation around Hormuz",
    "status": "active",
-   "what": "Attacks on commercial shipping in and around the Strait of Hormuz continue, including an LNG carrier struck by an unidentified projectile while transiting outbound. Disruption to Qatari LNG shipments is now reshaping global gas trade flows, with US exports taking share.",
+   "what": "Attacks on commercial shipping in and around the Strait of Hormuz continue. A tanker was struck by an unidentified projectile 18 nautical miles east of Fujairah, causing a fire that was extinguished, and disruption to Qatari LNG shipments is reshaping global gas trade flows with US exports taking share.",
    "why_it_matters": "Hull strikes raise war-risk premiums for Arabian Gulf liftings, slow transits and shrink the pool of willing owners, reshaping crude, product and gas ton-miles.",
-   "latest": "Banchero Costa reports Qatar's LNG market share collapsing amid Hormuz disruptions while US exports surge; separately, Atlantic and Pacific spot LNG shipping rates fell for a fourth consecutive week.",
+   "latest": "A tanker was hit off Fujairah, and QatarEnergy's energy minister said part of the North Field gas expansion will be delayed because of Hormuz shipping disruption.",
    "watch": [
     "vlcc_tce",
     "suezmax_tce",
@@ -1836,12 +1808,60 @@
     "vlsfo_fuj"
    ],
    "sources": [
-    "US LNG Exports Surge as Qatar’s Market Share Collapses Amid Hormuz Disruptions",
-    "Atlantic and Pacific LNG rates continue to drop"
+    "Tanker Struck By Unidentified Projectile Off UAE",
+    "Hormuz Disruption To Delay Qatar's North Field Expansion",
+    "US LNG Exports Surge as Qatar's Market Share Collapses Amid Hormuz Disruptions"
    ],
    "first_seen": "2026-10-30",
-   "last_update": "2026-12-05",
-   "days_running": 37,
+   "last_update": "2026-12-06",
+   "days_running": 38,
+   "days_since_update": 0
+  },
+  {
+   "id": "imo-netzero-framework",
+   "title": "IMO net-zero rules and the shipping carbon tax",
+   "status": "active",
+   "what": "MEPC 85 closed in London without adopting the Net-Zero Framework, the global fuel standard and carbon pricing mechanism for shipping, with a route left open for adoption in 2027. The US is reported to have demanded the EU scrap its own emissions regulations as a condition for progress.",
+   "why_it_matters": "Unresolved compliance costs hang over long-dated charters and newbuilding orders, and a regional patchwork would mean different costs on different trades for the same ship.",
+   "latest": "Industry reaction continued: ICS said it was disappointed states could not finalise a framework, UCL warned of a patchwork of regional regulation, and commentary noted 2028 newbuilds will be financed without a known IMO carbon price.",
+   "watch": [
+    "ttf",
+    "henry_hub",
+    "lng_blng1",
+    "lng_blng2",
+    "lng_blng3"
+   ],
+   "sources": [
+    "ICS Welcomes Progress Towards Global GHG Reduction Agreement for International Shipping",
+    "MEPC 85: UCL warns of increased risk of an energy transition driven by a 'patchwork' of regional regulations",
+    "Your 2028 newbuilds will start their loan life without a known IMO carbon price",
+    "US demands EU scrap emissions regulations to advance Net Zero Framework"
+   ],
+   "first_seen": "2026-11-24",
+   "last_update": "2026-12-06",
+   "days_running": 13,
+   "days_since_update": 0
+  },
+  {
+   "id": "lng-freight-slide",
+   "title": "LNG spot shipping rates falling for a fourth week",
+   "status": "active",
+   "what": "Atlantic and Pacific spot LNG shipping rates have dropped for the fourth consecutive week, at the same time as Qatari shipment disruption is redirecting trade towards US cargoes.",
+   "why_it_matters": "Sustained falls in LNG spot rates change gas carrier employment and the economics of long-haul US-to-Asia voyages, and feed into chartering decisions for LNG tonnage.",
+   "latest": "Spark Commodities data reported a fourth straight weekly decline in both basins.",
+   "watch": [
+    "lng_blng1",
+    "lng_blng2",
+    "lng_blng3",
+    "ttf",
+    "henry_hub"
+   ],
+   "sources": [
+    "Atlantic and Pacific LNG rates continue to drop"
+   ],
+   "first_seen": "2026-12-06",
+   "last_update": "2026-12-06",
+   "days_running": 1,
    "days_since_update": 0
   },
   {
@@ -1857,13 +1877,11 @@
     "mr_tc2_tce",
     "brent"
    ],
-   "sources": [
-    "Russia simplifies registration of Russian-flagged ships by presidential decree"
-   ],
+   "sources": [],
    "first_seen": "2026-12-02",
    "last_update": "2026-12-04",
-   "days_running": 4,
-   "days_since_update": 1
+   "days_running": 5,
+   "days_since_update": 2
   },
   {
    "id": "russian-refining-and-diesel",
@@ -1879,20 +1897,18 @@
     "refining_margin",
     "gasoil"
    ],
-   "sources": [
-    "Russian refinery crude processing cut by Ukrainian drone attacks"
-   ],
+   "sources": [],
    "first_seen": "2026-11-19",
    "last_update": "2026-12-04",
-   "days_running": 17,
-   "days_since_update": 1
+   "days_running": 18,
+   "days_since_update": 2
   },
   {
    "id": "us-blockade-iran-ports",
-   "title": "US blockade of Iranian ports",
+   "title": "US blockade of Iranian ports and Gulf escalation",
    "status": "watch",
-   "what": "US Central Command is enforcing a blockade of Iranian ports and disabled the bulk carrier Pacific Archer in the Gulf of Oman after it attempted to run the blockade.",
-   "why_it_matters": "Interdiction of merchant ships at the entrance to the Arabian Gulf affects routing, war-risk cover and owners' willingness to fix Gulf business.",
+   "what": "US Central Command is enforcing a blockade of Iranian ports and disabled the bulk carrier Pacific Archer in the Gulf of Oman after it attempted to run the blockade. Saudi-Houthi strikes on Riyadh, Hodeidah and Ras Tanura remain unresolved alongside it.",
+   "why_it_matters": "Interdiction of merchant ships and strikes on loading terminals at the entrance to the Arabian Gulf affect routing, war-risk cover and owners' willingness to fix Gulf business.",
    "latest": null,
    "watch": [
     "vlcc_tce",
@@ -1900,44 +1916,21 @@
     "brent",
     "vlsfo_fuj"
    ],
-   "sources": [
-    "US Central Command disables bulk carrier Pacific Archer running Iran port blockade"
-   ],
+   "sources": [],
    "first_seen": "2026-11-28",
    "last_update": "2026-11-29",
-   "days_running": 8,
-   "days_since_update": 6
-  },
-  {
-   "id": "saudi-houthi-escalation",
-   "title": "Saudi-Houthi strikes hit energy and port infrastructure",
-   "status": "watch",
-   "what": "An exchange of strikes between Saudi Arabia and the Houthis continues after hits on Riyadh, Hodeidah and the Saudi terminal at Ras Tanura.",
-   "why_it_matters": "Strikes on a major crude loading terminal and a Red Sea port threaten liftings, raise war-risk premiums and can reroute tonnage away from the region.",
-   "latest": null,
-   "watch": [
-    "brent",
-    "vlcc_tce",
-    "suezmax_tce",
-    "vlsfo_fuj"
-   ],
-   "sources": [
-    "Saudi-Houthi strikes hit Riyadh, Hodeidah and Ras Tanura terminal"
-   ],
-   "first_seen": "2026-11-25",
-   "last_update": "2026-11-30",
-   "days_running": 11,
-   "days_since_update": 5
+   "days_running": 9,
+   "days_since_update": 7
   }
  ],
  "storylines_closed": [],
  "brief_spend": {
-  "runs": 39,
-  "total_usd": 4.817,
+  "runs": 40,
+  "total_usd": 4.943,
   "model": "claude-opus-5",
-  "last_run": "2026-12-05",
+  "last_run": "2026-12-06",
   "first_run": "2026-10-27",
-  "avg_usd": 0.1235,
+  "avg_usd": 0.1236,
   "projected_monthly_usd": 3.71
  }
 }
