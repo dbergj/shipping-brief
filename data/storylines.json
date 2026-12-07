@@ -1,13 +1,35 @@
 {
- "updated": "2026-12-06T14:41:33+00:00",
+ "updated": "2026-12-07T17:30:53+00:00",
  "stories": [
+  {
+   "id": "lng-freight-slide",
+   "title": "LNG spot shipping rates under pressure",
+   "status": "active",
+   "what": "Atlantic and Pacific spot LNG shipping rates have fallen for several consecutive weeks, with December opening quietly and limited firm requirements in both basins. Qatari shipment disruption continues to redirect trade towards US cargoes.",
+   "why_it_matters": "Weak spot gas carrier earnings change LNG tonnage employment and the economics of long-haul US-to-Asia voyages, and shape owners' willingness to fix short versus period.",
+   "latest": "Trade press today reports the LNG market 'remained under pressure this week' with a quiet December start and increased Atlantic competition; today's rates were BLNG1 $37,500/day, BLNG2 $12,000/day and BLNG3 $30,000/day.",
+   "watch": [
+    "lng_blng1",
+    "lng_blng2",
+    "lng_blng3",
+    "ttf",
+    "henry_hub"
+   ],
+   "sources": [
+    "LNG Shipping Market Under Pressure"
+   ],
+   "first_seen": "2026-12-06",
+   "last_update": "2026-12-07",
+   "days_running": 2,
+   "days_since_update": 0
+  },
   {
    "id": "hormuz-vessel-attacks",
    "title": "Attacks and escalation around Hormuz",
-   "status": "active",
-   "what": "Attacks on commercial shipping in and around the Strait of Hormuz continue. A tanker was struck by an unidentified projectile 18 nautical miles east of Fujairah, causing a fire that was extinguished, and disruption to Qatari LNG shipments is reshaping global gas trade flows with US exports taking share.",
+   "status": "watch",
+   "what": "Attacks on commercial shipping in and around the Strait of Hormuz continue. A tanker was struck by an unidentified projectile 18 nautical miles east of Fujairah, and disruption to Qatari LNG shipments is reshaping gas trade flows.",
    "why_it_matters": "Hull strikes raise war-risk premiums for Arabian Gulf liftings, slow transits and shrink the pool of willing owners, reshaping crude, product and gas ton-miles.",
-   "latest": "A tanker was hit off Fujairah, and QatarEnergy's energy minister said part of the North Field gas expansion will be delayed because of Hormuz shipping disruption.",
+   "latest": null,
    "watch": [
     "vlcc_tce",
     "suezmax_tce",
@@ -17,22 +39,20 @@
     "vlsfo_fuj"
    ],
    "sources": [
-    "Tanker Struck By Unidentified Projectile Off UAE",
-    "Hormuz Disruption To Delay Qatar's North Field Expansion",
-    "US LNG Exports Surge as Qatar's Market Share Collapses Amid Hormuz Disruptions"
+    "HMS Prince of Wales Sailed Through Houthi Drone Attack"
    ],
    "first_seen": "2026-10-30",
    "last_update": "2026-12-06",
-   "days_running": 38,
-   "days_since_update": 0
+   "days_running": 39,
+   "days_since_update": 1
   },
   {
    "id": "imo-netzero-framework",
    "title": "IMO net-zero rules and the shipping carbon tax",
    "status": "active",
-   "what": "MEPC 85 closed in London without adopting the Net-Zero Framework, the global fuel standard and carbon pricing mechanism for shipping, with a route left open for adoption in 2027. The US is reported to have demanded the EU scrap its own emissions regulations as a condition for progress.",
+   "what": "MEPC 85 closed in London without adopting the Net-Zero Framework, the global fuel standard and carbon pricing mechanism for shipping, with a route left open for adoption in 2027.",
    "why_it_matters": "Unresolved compliance costs hang over long-dated charters and newbuilding orders, and a regional patchwork would mean different costs on different trades for the same ship.",
-   "latest": "Industry reaction continued: ICS said it was disappointed states could not finalise a framework, UCL warned of a patchwork of regional regulation, and commentary noted 2028 newbuilds will be financed without a known IMO carbon price.",
+   "latest": "The World Shipping Council says a global emissions agreement is 'back within reach' though key elements remain undefined; the Global Methanol Alliance reports broadening Member State support for a zero and near-zero fuels multiplier; the UK announced £121 million for shipping decarbonisation.",
    "watch": [
     "ttf",
     "henry_hub",
@@ -41,56 +61,36 @@
     "lng_blng3"
    ],
    "sources": [
-    "ICS Welcomes Progress Towards Global GHG Reduction Agreement for International Shipping",
-    "MEPC 85: UCL warns of increased risk of an energy transition driven by a 'patchwork' of regional regulations",
-    "Your 2028 newbuilds will start their loan life without a known IMO carbon price",
-    "US demands EU scrap emissions regulations to advance Net Zero Framework"
+    "MEPC 85: World Shipping Council says global emissions agreement now ‘back within reach’",
+    "Global Methanol Alliance welcomes broadening IMO Member State support for ZNZ multiplier",
+    "UK Government investing £121 million to advance cleaner shipping"
    ],
    "first_seen": "2026-11-24",
-   "last_update": "2026-12-06",
-   "days_running": 13,
-   "days_since_update": 0
-  },
-  {
-   "id": "lng-freight-slide",
-   "title": "LNG spot shipping rates falling for a fourth week",
-   "status": "active",
-   "what": "Atlantic and Pacific spot LNG shipping rates have dropped for the fourth consecutive week, at the same time as Qatari shipment disruption is redirecting trade towards US cargoes.",
-   "why_it_matters": "Sustained falls in LNG spot rates change gas carrier employment and the economics of long-haul US-to-Asia voyages, and feed into chartering decisions for LNG tonnage.",
-   "latest": "Spark Commodities data reported a fourth straight weekly decline in both basins.",
-   "watch": [
-    "lng_blng1",
-    "lng_blng2",
-    "lng_blng3",
-    "ttf",
-    "henry_hub"
-   ],
-   "sources": [
-    "Atlantic and Pacific LNG rates continue to drop"
-   ],
-   "first_seen": "2026-12-06",
-   "last_update": "2026-12-06",
-   "days_running": 1,
+   "last_update": "2026-12-07",
+   "days_running": 14,
    "days_since_update": 0
   },
   {
    "id": "russia-shadow-fleet-boardings",
-   "title": "Russia's shadow fleet, boardings and flag expansion",
+   "title": "Russia's shadow fleet, flags and Arctic expansion",
    "status": "watch",
-   "what": "EU naval forces boarded and then released a suspected stateless shadow-fleet tanker under Operation ATALANTA. Russia has simplified registration of Russian-flagged ships by presidential decree as it seeks to expand tanker capacity.",
-   "why_it_matters": "Interdiction, flagging and insurance rules affect tanker availability, war-risk and P&I cover and routing on Russian-linked crude and product trades.",
-   "latest": null,
+   "what": "EU naval forces boarded and released a suspected stateless shadow-fleet tanker under Operation ATALANTA, and Russia has simplified registration of Russian-flagged ships by decree. Russia is also expanding Arctic shipping capability.",
+   "why_it_matters": "Interdiction, flagging and insurance rules affect tanker availability, war-risk and P&I cover and routing on Russian-linked crude and product trades; Arctic capability affects Northern Sea Route volumes.",
+   "latest": "Russia launched its 10th nuclear icebreaker, the Leningrad, targeting year-round Arctic shipping; MSC is reported to have bought the former 'Newnew Polar Bear', a ship with Northern Sea Route and Baltic incident history.",
    "watch": [
     "vlcc_tce",
     "suezmax_tce",
     "mr_tc2_tce",
     "brent"
    ],
-   "sources": [],
+   "sources": [
+    "Russia Launches 10th Nuclear Icebreaker, Eyes Year-Round Arctic Shipping",
+    "MSC Buys Former ‘Newnew Polar Bear’, Vessel With Arctic and Baltic Sea Incident History"
+   ],
    "first_seen": "2026-12-02",
-   "last_update": "2026-12-04",
-   "days_running": 5,
-   "days_since_update": 2
+   "last_update": "2026-12-07",
+   "days_running": 6,
+   "days_since_update": 0
   },
   {
    "id": "russian-refining-and-diesel",
@@ -106,17 +106,19 @@
     "refining_margin",
     "gasoil"
    ],
-   "sources": [],
+   "sources": [
+    "Scorpio Tankers Inc. Announces Updates on Fourth Quarter 2026 TCE Rates"
+   ],
    "first_seen": "2026-11-19",
    "last_update": "2026-12-04",
-   "days_running": 18,
-   "days_since_update": 2
+   "days_running": 19,
+   "days_since_update": 3
   },
   {
    "id": "us-blockade-iran-ports",
    "title": "US blockade of Iranian ports and Gulf escalation",
    "status": "watch",
-   "what": "US Central Command is enforcing a blockade of Iranian ports and disabled the bulk carrier Pacific Archer in the Gulf of Oman after it attempted to run the blockade. Saudi-Houthi strikes on Riyadh, Hodeidah and Ras Tanura remain unresolved alongside it.",
+   "what": "US Central Command is enforcing a blockade of Iranian ports and disabled the bulk carrier Pacific Archer in the Gulf of Oman. Saudi-Houthi strikes on Riyadh, Hodeidah and Ras Tanura remain unresolved.",
    "why_it_matters": "Interdiction of merchant ships and strikes on loading terminals at the entrance to the Arabian Gulf affect routing, war-risk cover and owners' willingness to fix Gulf business.",
    "latest": null,
    "watch": [
@@ -125,11 +127,13 @@
     "brent",
     "vlsfo_fuj"
    ],
-   "sources": [],
+   "sources": [
+    "HMS Prince of Wales Sailed Through Houthi Drone Attack"
+   ],
    "first_seen": "2026-11-28",
    "last_update": "2026-11-29",
-   "days_running": 9,
-   "days_since_update": 7
+   "days_running": 10,
+   "days_since_update": 8
   }
  ]
 }
