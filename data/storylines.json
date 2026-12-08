@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T17:30:53+00:00",
+ "updated": "2026-12-08T17:05:51+00:00",
  "stories": [
   {
    "id": "lng-freight-slide",
@@ -19,8 +19,8 @@
     "LNG Shipping Market Under Pressure"
    ],
    "first_seen": "2026-12-06",
-   "last_update": "2026-12-07",
-   "days_running": 2,
+   "last_update": "2026-12-08",
+   "days_running": 3,
    "days_since_update": 0
   },
   {
@@ -43,8 +43,8 @@
    ],
    "first_seen": "2026-10-30",
    "last_update": "2026-12-06",
-   "days_running": 39,
-   "days_since_update": 1
+   "days_running": 40,
+   "days_since_update": 2
   },
   {
    "id": "imo-netzero-framework",
@@ -66,8 +66,8 @@
     "UK Government investing £121 million to advance cleaner shipping"
    ],
    "first_seen": "2026-11-24",
-   "last_update": "2026-12-07",
-   "days_running": 14,
+   "last_update": "2026-12-08",
+   "days_running": 15,
    "days_since_update": 0
   },
   {
@@ -88,8 +88,8 @@
     "MSC Buys Former ‘Newnew Polar Bear’, Vessel With Arctic and Baltic Sea Incident History"
    ],
    "first_seen": "2026-12-02",
-   "last_update": "2026-12-07",
-   "days_running": 6,
+   "last_update": "2026-12-08",
+   "days_running": 7,
    "days_since_update": 0
   },
   {
@@ -111,8 +111,8 @@
    ],
    "first_seen": "2026-11-19",
    "last_update": "2026-12-04",
-   "days_running": 19,
-   "days_since_update": 3
+   "days_running": 20,
+   "days_since_update": 4
   },
   {
    "id": "us-blockade-iran-ports",
@@ -132,8 +132,8 @@
    ],
    "first_seen": "2026-11-28",
    "last_update": "2026-11-29",
-   "days_running": 10,
-   "days_since_update": 8
+   "days_running": 11,
+   "days_since_update": 9
   }
  ]
 }

@@ -1,6 +1,19 @@
 {
  "company": [
   {
+   "title": "OMC Tankers Ltd. (OMC)   Launch of a Private Placement",
+   "link": "https://newsweb.oslobors.no/message/688417",
+   "published": "2026-12-08T16:31:11+00:00",
+   "source": "Oslo Børs",
+   "ticker": "OMC",
+   "company": "OMC Tankers Ltd.",
+   "category": "Inside information",
+   "kind": "company",
+   "routine": false,
+   "rank": 0,
+   "nordic": true
+  },
+  {
    "title": "Volare Shipping Ltd.: Acquisition of VLCC newbuild",
    "link": "https://newsweb.oslobors.no/message/686202",
    "published": "2026-11-11T09:44:28+00:00",
@@ -90,6 +103,31 @@
    "routine": false,
    "rank": 1,
    "nordic": true
+  },
+  {
+   "title": "Diana Shipping Inc. Announces Direct Continuation of Time Charter Contract for m/v DSI Aquarius with Bunge",
+   "link": "https://newsweb.oslobors.no/message/688404",
+   "published": "2026-12-08T14:55:33+00:00",
+   "source": "Oslo Børs",
+   "ticker": "DIASH",
+   "company": "Diana Shipping Inc",
+   "category": "Press release",
+   "kind": "company",
+   "routine": false,
+   "rank": 2,
+   "nordic": true
+  },
+  {
+   "title": "Inc. (NYSE: DHT) Announces Major Fleet Expansion with 10 VLCC Newbuilding Resales",
+   "summary": "BERMUDA, December 8, 2026 – DHT Holdings, Inc. (NYSE: DHT) (“DHT” or the “Company”) today announces that",
+   "link": "https://www.sec.gov/Archives/edgar/data/1331284/000095015726001330/form6k.htm",
+   "published": "2026-12-08T12:00:00+00:00",
+   "source": "SEC EDGAR",
+   "ticker": "DHT",
+   "company": "DHT Holdings",
+   "category": "6-K",
+   "kind": "company",
+   "rank": 2
   },
   {
    "title": "Diana Shipping Inc. Announces Time Charter Contract for m/v DSI Phoenix with Fednav International",
@@ -1032,6 +1070,19 @@
    "nordic": true
   },
   {
+   "title": "FRO - Ex dividend USD 2.38 today",
+   "link": "https://newsweb.oslobors.no/message/688341",
+   "published": "2026-12-08T07:00:00+00:00",
+   "source": "Oslo Børs",
+   "ticker": "FRO",
+   "company": "Frontline plc",
+   "category": "Ex Date",
+   "kind": "company",
+   "routine": false,
+   "rank": 4,
+   "nordic": true
+  },
+  {
    "title": "BW LPG Limited   Ex-dividend Q3 2026",
    "link": "https://newsweb.oslobors.no/message/688040",
    "published": "2026-12-03T06:00:06+00:00",
@@ -1120,6 +1171,19 @@
    "kind": "company",
    "routine": false,
    "rank": 4,
+   "nordic": true
+  },
+  {
+   "title": "The Goldman Sachs Group, Inc. Disclosure in HIMALAYA SHIPPING LTD",
+   "link": "https://newsweb.oslobors.no/message/688348",
+   "published": "2026-12-08T07:02:02+00:00",
+   "source": "Oslo Børs",
+   "ticker": "HSHP",
+   "company": "Himalaya Shipping Ltd",
+   "category": "Shareholding disclosure",
+   "kind": "company",
+   "routine": true,
+   "rank": 8,
    "nordic": true
   },
   {
@@ -1334,6 +1398,276 @@
    "published": "2027-03-16T15:00:00+00:00",
    "summary": "",
    "source": "Seatrade Maritime",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "DOF Group Awards Pipe Laying Support Vessel Contracts to Petrobas",
+   "link": "https://www.marinelink.com/news/dof-group-awards-pipe-laying-support-544884",
+   "published": "2026-12-08T16:03:52+00:00",
+   "summary": "DOF Group ASA announced the award of new long-term contracts with Petrobras for the Pipe Laying Support Vessels (PLSVs) Skandi Buzios, Skandi Olinda and Skandi Recife, as part of the latest competitive tender process conducted by Petrobras.The…",
+   "source": "MarineLink",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Grounding of Cruise Ship in the Amazon Warns of El Niño Navigational Threats",
+   "link": "https://www.marinelink.com/news/grounding-cruise-ship-amazon-warns-el-nio-544888",
+   "published": "2026-12-08T15:59:54+00:00",
+   "summary": "Florida headquartered navigational software start-up Optiriver says the grounding of Holland America Line’s cruise ship Volendam in the Amazon is a warning of the navigational risks created by super El Niño weather pattern.The 238-meter Volendam…",
+   "source": "MarineLink",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Ibaizabal Tankers Integrates Wayfinder Voyage Optimization Across Suezmax Fleet",
+   "link": "https://www.marinelink.com/news/ibaizabal-tankers-integrates-wayfinder-544887",
+   "published": "2026-12-08T15:54:22+00:00",
+   "summary": "Ibaizabal Tankers now uses Sofar Ocean’s Wayfinder voyage optimization platform across its entire fleet of seven Suezmax tankers, extending a partnership that began with four vessels in 2023.Ibaizabal gives its masters the same Wayfinder tools as its shore-based operations team.",
+   "source": "MarineLink",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "SCHOTTEL Offers Propulsion Solutions for Scalable Ferry Operations",
+   "link": "https://www.marinelink.com/news/schottel-offers-propulsion-solutions-544885",
+   "published": "2026-12-08T15:40:10+00:00",
+   "summary": "Ferry operators worldwide are facing growing pressure to combine operational reliability, energy efficiency and decarbonization, without compromising safety, uptime or lifecycle costs. Particularly in publicly accountable transport services running on strict schedules…",
+   "source": "MarineLink",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "European Parliament’s Environment Committee backing for EU ETS revisions sends ‘stronger investment signal’, says SASHA Coalition",
+   "link": "https://ship.energy/information/european-parliaments-environment-committee-backing-for-eu-ets-revisions-sends-stronger-investment-signal-says-sasha-coalition/",
+   "published": "2026-12-08T13:36:14+00:00",
+   "summary": "Delphine Kaczorowski, EU Advocacy Manager with the SASHA Coalition, has welcomed the decision of the European Parliament’s Environment, Climate Change and Food Safety (ENVI) Committee to back revisions to the European Union’s Emissions Trading Systems (EU ETS). As previously reported, the Committee voted on the revisions yesterday (7 December), with 54 members voting in favour and 31 against, and two abstaining. The ",
+   "source": "Bunkerspot",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Four Cargo Ships Trapped in Ice as Winter Conditions Tighten on Russia’s Northern Sea Route",
+   "link": "https://gcaptain.com/four-cargo-ships-trapped-in-ice-as-winter-conditions-tighten-on-russias-northern-sea-route/",
+   "published": "2026-12-08T13:24:49+00:00",
+   "summary": "Four cargo vessels have been drifting in sea ice in the East Siberian Sea for more than a week after their nuclear icebreaker escort departed, highlighting the operational challenges facing Russia's ambitions to establish year-round shipping along the Northern Sea Route (NSR).",
+   "source": "gCaptain",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Qatari LNG Tanker Attack Threatens Recovery in Exports",
+   "link": "https://gcaptain.com/qatari-lng-tanker-attack-threatens-recovery-in-exports/",
+   "published": "2026-12-08T13:20:20+00:00",
+   "summary": "A Qatari liquefied natural gas tanker caught fire in the Strait of Hormuz after being struck late on Monday, increasing concerns in the market that a fresh spate of attacks could threaten a revival of shipments to Europe and Asia.",
+   "source": "gCaptain",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "China Unveils New Submarine Hunting Capabilities as it Seeks to Protect Aircraft Carriers",
+   "link": "https://gcaptain.com/china-unveils-new-submarine-hunting-capabilities-as-it-seeks-to-protect-aircraft-carriers/",
+   "published": "2026-12-08T13:17:58+00:00",
+   "summary": "China unveiled a long-awaited shipborne anti-submarine helicopter at its biggest air show in Zhuhai, a sign of its push to give its growing aircraft carrier fleet the kind of airborne protection from submarines that US carriers use, analysts say.",
+   "source": "gCaptain",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Damen MultiCat 2712 named Protunus in Rotterdam ceremony",
+   "link": "https://gcaptain.com/damen-multicat-2712-named-protunus-in-rotterdam-ceremony/",
+   "published": "2026-12-08T12:52:47+00:00",
+   "summary": "Damen Shipyards Group has delivered a Multi Cat 2712 to Protunus B.V.. During a handover ceremony on 3 December in the Port of Rotterdam, the vessel was named Protunus. The...",
+   "source": "gCaptain",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "DHT Holdings acquiring 10 VLCC resales from EPS’ Quantum",
+   "link": "",
+   "published": "2026-12-08T12:39:55+00:00",
+   "summary": "The deal for tankers under construction at Hengli Shipbuilding will increase DHT’s fleet by 40%",
+   "source": "Seatrade Maritime",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "DHT swoops on 10 VLCCs in $1.38bn deal with Eastern Pacific",
+   "link": "https://splash247.com/dht-swoops-on-10-vlccs-in-1-38bn-deal-with-eastern-pacific/",
+   "published": "2026-12-08T12:32:51+00:00",
+   "summary": "New York-listed tanker owner DHT Holdings has struck a blockbuster deal for 10 VLCC newbuilding resales from Idan Ofer’s Eastern Pacific Shipping (EPS), bringing the Singapore-based shipping heavyweight on board as a major shareholder. The Svein Moxnes Harfjeld-led owner has acquired 10 shipowning companies from EPS affiliate Quantum Crude Tankers, each holding a VLCC newbuilding …",
+   "source": "Splash247",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Greece and Bahrain rally nations to defend freedom of navigation",
+   "link": "https://splash247.com/greece-and-bahrain-rally-nations-to-defend-freedom-of-navigation/",
+   "published": "2026-12-08T12:23:28+00:00",
+   "summary": "Greece and Bahrain have rallied more than 20 countries behind a new maritime security initiative at the United Nations amid mounting threats to commercial shipping and disruption to some of the world’s most important trade arteries. The two countries will co-chair the Group of Friends for the Freedom of Navigation, launched in New York this …",
+   "source": "Splash247",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "DOF seals four-year Petrobras deals for pipelay trio",
+   "link": "https://splash247.com/dof-seals-four-year-petrobras-deals-for-pipelay-trio/",
+   "published": "2026-12-08T11:33:00+00:00",
+   "summary": "Norwegian offshore vessel owner DOF Group has secured three long-term pipelay vessel contracts with Petrobras, taking its firm backlog to a record $7.9bn. The Oslo-listed company has landed four-year deals for the Skandi Buzios, Skandi Olinda and Skandi Recife under the Brazilian oil major’s latest competitive tender. The contracts will kick in in January 2028, …",
+   "source": "Splash247",
+   "kind": "market",
+   "nordic": true
+  },
+  {
+   "title": "MEPC 85: Whether shipping faces global or regional patchwork regulation – it will still need wind, says IWSA",
+   "link": "https://ship.energy/energy/mepc-85-whether-shipping-faces-global-or-regional-patchwork-regulation-it-will-still-need-wind-says-iwsa/",
+   "published": "2026-12-08T11:25:55+00:00",
+   "summary": "Gavin Allwright, the Secretary-General of the International Windship Association (IWSA), tells ship.energy that the ‘intense’ discussions at MEPC 85 seem to have concluded with very little consensus on some of the key issues – but there was important progress on wind propulsion, with the adoption of MRV guidance. In an email sent to ship.energy yesterday (7 December), Allwright wrote: ‘The two weeks of deliberations ",
+   "source": "Bunkerspot",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "ArcelorMittal standardises global port operations with LR",
+   "link": "https://ship.energy/information/arcelormittal-standardises-global-port-operations-with-lr/",
+   "published": "2026-12-08T11:24:17+00:00",
+   "summary": "Lloyd’s Register (LR) and ArcelorMittal have completed the first phase of a programme to establish consistent operating standards across ArcelorMittal’s global ports network. The programme has produced a comprehensive Operations Manual and 36 core Standard Operating Procedures (SOPs), supported by operational checklists, governance frameworks and assurance tools. They cover areas including marine operations, vessel a",
+   "source": "Bunkerspot",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Marinakis’ Athens-listed boxship owner moves for three newbuilds",
+   "link": "https://splash247.com/marinakis-athens-listed-boxship-owner-moves-for-three-newbuilds/",
+   "published": "2026-12-08T11:15:00+00:00",
+   "summary": "Greek shipowner Evangelos Marinakis is putting the proceeds of his Athens boxship IPO to work, with Capital Maritime Finance striking a $277m deal for three containership newbuilds backed by long-term charters to CMA CGM. The company has agreed to acquire the 8,776 teu LNG dual-fuel CMA CGM Neon, under construction at China’s New Times Shipbuilding, …",
+   "source": "Splash247",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Petrobras deploys giant new FPSO at Búzios",
+   "link": "https://splash247.com/petrobras-deploys-giant-new-fpso-at-buzios/",
+   "published": "2026-12-08T11:00:00+00:00",
+   "summary": "Brazilian state-owned oil and gas giant Petrobras has confirmed the arrival of its latest FPSO vessel, the P-80, at the Búzios field in the Santos Basin. The Seatrium-built FPSO reached the field following a voyage of just over two months from Singapore, where it departed the Tuas Boulevard Yard on September 30. The unit has …",
+   "source": "Splash247",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Nakilat: no one injured after LNG carrier attack",
+   "link": "https://lngprime.com/middle-east/nakilat-no-one-injured-after-lng-carrier-attack/201202/",
+   "published": "2026-12-08T10:56:05+00:00",
+   "summary": "Qatari LNG shipping giant Nakilat said no one was injured after its 265,978-cbm Q-Max LNG carrier Umm Slal was hit by an unidentified object while transiting the Arabian Gulf on Monday.",
+   "source": "LNG Prime",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Pertamina working to reactivate two Bontang liquefaction trains",
+   "link": "https://lngprime.com/asia/pertamina-working-to-reactivate-two-bontang-liquefaction-trains/201241/",
+   "published": "2026-12-08T10:53:49+00:00",
+   "summary": "Indonesia's state-owned oil and gas firm Pertamina is working to reactivate two liquefaction trains at its Bontang liquefied natural gas (LNG) export terminal in Indonesia.",
+   "source": "LNG Prime",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Precious Shipping deepens tanker exposure with $46m deal",
+   "link": "https://splash247.com/precious-shipping-deepens-tanker-exposure-with-46m-deal/",
+   "published": "2026-12-08T10:30:12+00:00",
+   "summary": "Thailand’s Precious Shipping is stepping up its diversification into the tanker market with a $45.6m deal for a modern MR product carrier. The Khalid Hashim-led dry bulk owner disclosed in a stock exchange filing that it had struck a deal for the 2025-built, 49,994 dwt Tian Shu Xing, with delivery scheduled between February 8 and …",
+   "source": "Splash247",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "European Parliament’s Environment Committee backs EU ETS revisions",
+   "link": "https://ship.energy/information/european-parliaments-environment-committee-backs-eu-ets-revisions/",
+   "published": "2026-12-08T10:27:34+00:00",
+   "summary": "The European Parliament’s Environment, Climate Change and Food Safety (ENVI) Committee has backed revisions to the European Union’s Emissions Trading Systems (ETS). According to a statement issued yesterday (7 December) on the European Parliament website, 54 Committee members voted in favour and 31 against, with two abstentions. They are proposing a four-stage pathway to 2040 with reductions in greenhouse gas emissio",
+   "source": "Bunkerspot",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "VLCC owners to benefit from Chinese crude demand in 2027",
+   "link": "",
+   "published": "2026-12-08T09:45:27+00:00",
+   "summary": "China is likely to source more crude oil from the Atlantic Basin in next year rather than the Middle East, according to Poten analysis",
+   "source": "Seatrade Maritime",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Qatar calls attack on LNG carrier Umm Slal a ‘dangerous escalation’",
+   "link": "",
+   "published": "2026-12-08T09:05:05+00:00",
+   "summary": "Both Qatar and the Gulf Cooperation Council (GCC) have strongly condemned the strike on the LNG tanker in the Strait of Hormuz",
+   "source": "Seatrade Maritime",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "CIMC Raffles and Everllence seal strategic cooperation agreement",
+   "link": "",
+   "published": "2026-12-08T08:08:47+00:00",
+   "summary": "Long term partnership upgraded to drive innovation across low carbon offshore energy, propulsion and skid integrated solutions",
+   "source": "Seatrade Maritime",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Ransomware attacks on shipping surge 224%",
+   "link": "",
+   "published": "2026-12-08T07:54:08+00:00",
+   "summary": "A white paper South Korean firm CYTUR finds ransomware now hits ship control systems, not just IT networks",
+   "source": "Seatrade Maritime",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Marubeni seals Papua LNG deal",
+   "link": "https://lngprime.com/australia-and-oceania/marubeni-seals-papua-lng-deal/201173/",
+   "published": "2026-12-08T07:35:56+00:00",
+   "summary": "Japan’s Marubeni has agreed to buy Papua LNG volumes from a joint venture between France's TotalEnergies and Papua New Guinea state-related entities Kumul Petroleum and MRDC.",
+   "source": "LNG Prime",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Construction advances on Sempra Infrastructure’s Port Arthur LNG terminal",
+   "link": "https://lngprime.com/americas/construction-advances-on-sempra-infrastructures-port-arthur-lng-terminal/201232/",
+   "published": "2026-12-08T07:25:31+00:00",
+   "summary": "US LNG exporter Sempra Infrastructure and compatriot Bechtel continue to progress construction on the Port Arthur LNG export terminal in Texas.",
+   "source": "LNG Prime",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Battery-Electric Boat Explodes After Grounding off Fairhaven",
+   "link": "https://maritime-executive.com/article/battery-electric-boat-explodes-after-grounding-off-fairhaven",
+   "published": "2026-12-08T04:40:00+00:00",
+   "summary": "A battery-powered skiff caught fire and exploded at a marina in Fairhaven, Massachusetts on Monday, throwing dangerous quantities of debris into the a...",
+   "source": "Maritime Executive",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Pearl Harbor: U.S. Navy Identifies Two Unknown Sailors From USS Arizona",
+   "link": "https://maritime-executive.com/article/pearl-harbor-85th-commemorations-include-plans-to-identify-86-unknowns",
+   "published": "2026-12-08T03:35:00+00:00",
+   "summary": "Thousands gathered for multiple events in Honolulu today to commemorate the 85th anniversary of the Pearl Harbor attack, one of which marked the begin...",
+   "source": "Maritime Executive",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "LNG Carrier Burns in Strait of Hormuz",
+   "link": "https://maritime-executive.com/article/lng-carrier-burns-in-strait-of-hormuz",
+   "published": "2026-12-08T02:29:00+00:00",
+   "summary": "An LNG carrier has been hit by a projectile and continues to burn in the Strait of Hormuz, according to the Royal Navy's UK Maritime Trade Operations...",
+   "source": "Maritime Executive",
    "kind": "market",
    "nordic": false
   },
@@ -12890,42 +13224,6 @@
    "published": "2026-11-08T18:32:00+00:00",
    "summary": "Splash’s latest Hong Kong magazine provides an in-depth examination of one of the world’s most important maritime centres, assessing the city’s competitive position, evolving strengths and challenges in an increasingly complex global shipping landscape. Drawing on exclusive interviews with leading shipowners, financiers, maritime executives, government officials and industry specialists, the magazine explores the key",
    "source": "Splash247",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Iran Suggests Blasts Are Not US Attacks As Both Sides Report Ships Hit",
-   "link": "https://gcaptain.com/iran-suggests-blasts-are-not-us-attacks-as-both-sides-report-ships-hit/",
-   "published": "2026-11-08T14:44:08+00:00",
-   "summary": "CAIRO, Nov 8 (Reuters) – Iranian media suggested explosions in southern Iran on Saturday evening were related to Iranian military activities rather than US strikes while both sides reported that shipping had been hit...",
-   "source": "gCaptain",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Egypt Deepens Gas Cuts To Fertilizer Makers As Energy Squeeze Tightens",
-   "link": "https://gcaptain.com/egypt-deepens-gas-cuts-to-fertilizer-makers-as-energy-squeeze-tightens/",
-   "published": "2026-11-08T14:13:19+00:00",
-   "summary": "CAIRO, Nov 8 (Reuters) – Egyptian fertilizer producers have been notified of a new 33% reduction in their natural gas supplies, a company statement and industry officials said on Sunday, as the...",
-   "source": "gCaptain",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Oil Traders In Talks With US To Get Sanctioned Ships Back To Sea",
-   "link": "https://gcaptain.com/oil-traders-in-talks-with-us-to-get-sanctioned-ships-back-to-sea/",
-   "published": "2026-11-08T13:40:32+00:00",
-   "summary": "By Lucia Kassai, Devika Krishna Kumar, Charles Gorrivan and Archie Hunter Nov 8, 2026 (Bloomberg) –Oil traders are seeking approval from the US government to use some tankers that were sanctioned...",
-   "source": "gCaptain",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Crew abandon tanker in Hormuz, US strikes bulker in Gulf of Oman",
-   "link": "",
-   "published": "2026-11-08T10:17:51+00:00",
-   "summary": "Iran and the US traded strikes on commercial vessels in and around the Strait of Hormuz over the weekend.",
-   "source": "Seatrade Maritime",
    "kind": "market",
    "nordic": false
   }
