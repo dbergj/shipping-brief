@@ -118,6 +118,18 @@
    "nordic": true
   },
   {
+   "title": "Frontline filed a 6-K (periodic report)",
+   "summary": "",
+   "link": "https://www.sec.gov/Archives/edgar/data/913290/000091957426008405/p15180599_6-k.htm",
+   "published": "2026-12-09T12:00:00+00:00",
+   "source": "SEC EDGAR",
+   "ticker": "FRO",
+   "company": "Frontline",
+   "category": "6-K",
+   "kind": "company",
+   "rank": 2
+  },
+  {
    "title": "Financial calendar",
    "link": "https://newsweb.oslobors.no/message/688456",
    "published": "2026-12-09T08:45:47+00:00",
@@ -1503,6 +1515,159 @@
    "published": "2027-03-16T15:00:00+00:00",
    "summary": "",
    "source": "Seatrade Maritime",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "ILO, IMO, UNCHR in joint call to protect seafarers against conflict",
+   "link": "",
+   "published": "2026-12-10T01:12:02+00:00",
+   "summary": "Heads of three UN agencies urge the protection of ship’s crew and their rights as shipping increasingly comes under attack",
+   "source": "Seatrade Maritime",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "KONGSBERG, VARD to Collaborate on Norwegian Military Standardized Vessel Program",
+   "link": "https://www.marinelink.com/news/kongsberg-vard-collaborate-norwegian-544943",
+   "published": "2026-12-10T00:35:04+00:00",
+   "summary": "KONGSBERG and VARD have signed a cooperation agreement to jointly pursue the upcoming procurement program for new standardized vessels for the Norwegian Navy and Coast Guard.Separately, KONGSBERG and Fincantieri signed a teaming agreement to…",
+   "source": "MarineLink",
+   "kind": "market",
+   "nordic": true
+  },
+  {
+   "title": "Phoenix Completes Pipe Repair Aboard USS JOHN WARNER",
+   "link": "https://www.marinelink.com/news/phoenix-completes-pipe-repair-aboard-uss-544942",
+   "published": "2026-12-10T00:23:14+00:00",
+   "summary": "Under the direction of Naval Sea Systems Command's Supervisor of Salvage and Diving (SUPSALV), Phoenix International Holdings, Inc. (Phoenix) successfully completed an emergent SUBSAFE pipe repair in a main ballast tank aboard USS JOHN WARNER (SSN-785) at Norfolk Naval Shipyard in Portsmouth…",
+   "source": "MarineLink",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Import Cargo Volume Defies Forecasts Extending Peak Season",
+   "link": "https://maritime-executive.com/article/import-cargo-volume-defies-forecasts-extending-peak-season",
+   "published": "2026-12-10T00:08:29+00:00",
+   "summary": "Weeks after an extended peak season appeared to finally be tapering off, the National Retail Federation is reporting that import volume at the nation’...",
+   "source": "Maritime Executive",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "NYC Ferry Damaged in Tug Collision off Staten Island",
+   "link": "https://maritime-executive.com/article/nyc-ferry-damaged-in-tug-collision-off-staten-island",
+   "published": "2026-12-09T23:43:00+00:00",
+   "summary": "On Tuesday evening, a NYC Ferry fast ferry was damaged in a collision with a tug and barge, the line has confirmed. At about 1850 hours on Tuesday, th...",
+   "source": "Maritime Executive",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Everllence Two-Stroke Ethanol Engines Selected for 12 New Bulk Carriers",
+   "link": "https://maritime-executive.com/article/everllence-two-stroke-ethanol-engines-selected-for-12-new-bulk-carriers",
+   "published": "2026-12-09T23:31:45+00:00",
+   "summary": "Everllence has secured orders for 12 × ME-LGIMe (Liquid Gas Injection Methanol, ethanol-capable) two-stroke engines for new 210,000-dwt bulk carriers....",
+   "source": "Maritime Executive",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Damen Signs Contract with CPT Towage for ASD Tug 2312",
+   "link": "https://maritime-executive.com/article/damen-signs-contract-with-cpt-towage-for-asd-tug-2312",
+   "published": "2026-12-09T23:28:01+00:00",
+   "summary": "Damen Shipyards Group has signed a contract with Chile-based CPT Towage for the delivery of an ASD Tug 2312. Damen expects to deliver the vessel to th...",
+   "source": "Maritime Executive",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Eymard Marine Construction & Repair Builds Vessel for Hines Furlong Line",
+   "link": "https://maritime-executive.com/article/eymard-marine-construction-repair-builds-vessel-for-hines-furlong-line",
+   "published": "2026-12-09T23:24:48+00:00",
+   "summary": "Eymard Marine Construction & Repair has built the M/V Steel City, a new vessel for Hines Furlong Line, Inc., at its shipyard on the Harvey Canal in Ha...",
+   "source": "Maritime Executive",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Before committing a methanol-fuelled ship to the Hong Kong–Piraeus route",
+   "link": "https://www.hellenicshippingnews.com/before-committing-a-methanol-fuelled-ship-to-the-hong-kong-piraeus-route/",
+   "published": "2026-12-09T22:00:59+00:00",
+   "summary": "Hong Kong and the Port of Piraeus have agreed to establish a green shipping corridor. For an owner considering a methanol-fuelled ship on that route, I would start with the fuel supply. Where can the ship bunker on a regular service, and can the supplier deliver the volumes the ship will need? Those answers matter ...",
+   "source": "Hellenic Shipping News",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Ship Recycling Markets Showing Mixed Dynamics",
+   "link": "https://www.hellenicshippingnews.com/ship-recycling-markets-showing-mixed-dynamics/",
+   "published": "2026-12-09T22:00:59+00:00",
+   "summary": "The ship recycling markets have been mixed over the past week. In its latest weekly report, Best Oasis (www.best-oasis.com), a leading cash buyer of ships said that “the Indian ship recycling market remains moderate, with a slight uptick in local steel prices. However, vessel arrivals remain negligible, with virtually no fresh recycling sales. The ongoing ...",
+   "source": "Hellenic Shipping News",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "MEPC 85 approves four sets of mandatory amendments as well as progressing on other matters",
+   "link": "https://www.hellenicshippingnews.com/mepc-85-approves-four-sets-of-mandatory-amendments-as-well-as-progressing-on-other-matters/",
+   "published": "2026-12-09T22:00:58+00:00",
+   "summary": "Whilst much attention was focussed on mid-term measure on GHG emissions, the 85th meeting of the IMO’s Marine Environment Protection Committee (MEPC 85) approved four sets of mandatory instruments as well as agreeing to move forward on issues related to underwater radiated noise and biodiversity beyond national jurisdiction. Amendments to mandatory requirements Revisions to the ...",
+   "source": "Hellenic Shipping News",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Baltic Dry Index Lingers at Over 2-Month High",
+   "link": "https://www.hellenicshippingnews.com/baltic-dry-index-lingers-at-over-2-month-high/",
+   "published": "2026-12-09T22:00:57+00:00",
+   "summary": "The Baltic Exchange’s dry bulk freight index, which tracks shipping rates for vessels carrying dry bulk commodities, was up for a second session on Wednesday, rising by 0.6% to a fresh high since September 25 at 3,357 points. The capesize index, reflecting rates for vessels that typically carry around 150,000-ton cargoes, including iron ore and ...",
+   "source": "Hellenic Shipping News",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "DNV and NTUA highlight potential for nuclear propulsion in commercial shipping at Athens industry roundtable",
+   "link": "https://www.hellenicshippingnews.com/dnv-and-ntua-highlight-potential-for-nuclear-propulsion-in-commercial-shipping-at-athens-industry-roundtable/",
+   "published": "2026-12-09T22:00:57+00:00",
+   "summary": "Nuclear propulsion is most likely to reach commercial shipping first on ships with high power demand, high utilization and predictable routes, according to research presented at a roundtable held by DNV and the National Technical University of Athens (NTUA) in Athens on 1 December. The roundtable brought Greek shipowners and managers together with DNV specialists ...",
+   "source": "Hellenic Shipping News",
+   "kind": "market",
+   "nordic": true
+  },
+  {
+   "title": "WMU, MACN Report Addresses Corruption Risks in Port Operations",
+   "link": "https://www.marinelink.com/news/wmu-macn-report-addresses-corruption-544938",
+   "published": "2026-12-09T20:42:19+00:00",
+   "summary": "Marking International Anti-Corruption Day on December 9, the World Maritime University (WMU), in cooperation with the Maritime Anti-Corruption Network (MACN), launched a new report examining corruption risks in port operations and Port State…",
+   "source": "MarineLink",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Twin Disc Debuts Integrated Turning, Locking and Braking Solutions",
+   "link": "https://www.marinelink.com/news/twin-disc-debuts-integrated-turning-544940",
+   "published": "2026-12-09T20:41:11+00:00",
+   "summary": "Twin Disc, Inc. (NASDAQ: TWIN) subsidiaries Katsa and Kobelt have engineered integrated turning, locking and braking solutions (TLB), giving marine operators a coordinated package for controlling propeller shaft rotation.The systems combine turning devices…",
+   "source": "MarineLink",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "U.S. Terminal Operator Sets Container Throughput Record at Strategic Panama Port",
+   "link": "https://gcaptain.com/u-s-terminal-operator-sets-container-throughput-record-at-strategic-panama-port/",
+   "published": "2026-12-09T19:36:23+00:00",
+   "summary": "U.S.-based terminal operator SSA Marine has surpassed 3 million twenty-foot equivalent units (TEUs) in annual container throughput at its Manzanillo International Terminal (MIT) in Colón, Panama, setting a new record...",
+   "source": "gCaptain",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Canada’s LNG Boom Could Bring More Than 1,200 Annual Tanker Transits to Northern BC",
+   "link": "https://gcaptain.com/canadas-lng-boom-could-bring-more-than-1200-annual-tanker-transits-to-northern-bc/",
+   "published": "2026-12-09T19:31:16+00:00",
+   "summary": "Canada’s rapidly expanding liquefied natural gas export industry could generate more than 1,200 annual tanker transits along British Columbia’s northern coast at peak capacity, according to a new report from...",
+   "source": "gCaptain",
    "kind": "market",
    "nordic": false
   },
@@ -13212,159 +13377,6 @@
    "published": "2026-11-10T04:05:00+00:00",
    "summary": "The European Union plans to invest EUR50 million to build a joint Romanian-Bulgarian maritime security hub for the Black Sea region. The plan responds...",
    "source": "Maritime Executive",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Famed Ocean Liner SS United States to be Sunk on Veterans Day",
-   "link": "https://maritime-executive.com/article/famed-ocean-liner-ss-united-states-to-be-sunk-on-veterans-day",
-   "published": "2026-11-10T02:01:00+00:00",
-   "summary": "On Monday, the storied ocean liner SS United States departed Mobile, Alabama for her final journey to an artificial reef site off the coast of Florida...",
-   "source": "Maritime Executive",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Saudi Arabia Confirms Strike on East-West Pipeline",
-   "link": "https://maritime-executive.com/article/saudi-arabia-confirms-strike-on-east-west-pipeline",
-   "published": "2026-11-10T01:39:13+00:00",
-   "summary": "Saudi Arabia's energy ministry has confirmed another strike on the East-West Pipeline, which carries crude from the production hubs of the Arabian Gul...",
-   "source": "Maritime Executive",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Boluda Continues Growth with Acquisition of Dutch Offshore Towage Operation",
-   "link": "https://maritime-executive.com/article/boluda-continues-growth-with-acquisition-of-dutch-offshore-towage-operation",
-   "published": "2026-11-10T01:36:48+00:00",
-   "summary": "Spain’s Boluda Corporación Marítima reported that it is making another acquisition to further expand its offshore towage capabilities, Boluda Towage....",
-   "source": "Maritime Executive",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Tristar challenges industry to protect crews facing conflict and isolation",
-   "link": "",
-   "published": "2026-11-10T01:09:11+00:00",
-   "summary": "Safety at Sea conference highlights seafarer mental health action, visible leadership, and onboard cohesion.",
-   "source": "Seatrade Maritime",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "MSC Cruise Ship Ordered Back to Texas with Report of Suspected Homicide",
-   "link": "https://maritime-executive.com/article/msc-cruise-ship-ordered-back-to-texas-with-report-of-suspected-homicide",
-   "published": "2026-11-10T01:01:06+00:00",
-   "summary": "Florida-based MSC Cruises confirmed that its cruise ship MSC Seascape had been ordered to briefly return to its homeport late on Sunday night after re...",
-   "source": "Maritime Executive",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Meyer Launches Dedicated Offshore Business Separate from Shipyard",
-   "link": "https://maritime-executive.com/article/meyer-launches-dedicated-offshore-business-separate-from-shipyard",
-   "published": "2026-11-10T01:00:32+00:00",
-   "summary": "Germany’s Meyer Group, best known as the builder of cruise ships, is moving to strengthen its position in the offshore converter business as it sees g...",
-   "source": "Maritime Executive",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Coast Guard Airlifts Four Oil Tanker Crew Members After Suspected Food Poisoning",
-   "link": "https://gcaptain.com/coast-guard-airlifts-four-oil-tanker-crew-members-after-suspected-food-poisoning/",
-   "published": "2026-11-09T22:06:37+00:00",
-   "summary": "The U.S. Coast Guard evacuated four crew members from a Cyprus-flagged oil tanker off Puerto Rico on Sunday after they reportedly fell ill with suspected food poisoning. An MH-60T Jayhawk...",
-   "source": "gCaptain",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Baltic Dry Index Advances for 4th Day",
-   "link": "https://www.hellenicshippingnews.com/baltic-dry-index-advances-for-4th-day/",
-   "published": "2026-11-09T22:00:59+00:00",
-   "summary": "The Baltic Exchange’s dry bulk freight index, which tracks rates for ships carrying dry bulk commodities, was up for a fourth session on Monday, rising by 1.8% to its highest since October 9 at 2,854 points. The capesize index, which typically transports 150,000-ton cargoes, including iron ore and coal, also advanced for fourth day, up ...",
-   "source": "Hellenic Shipping News",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Dry Bulk Shipping: Thermal Coal Market Heating Up",
-   "link": "https://www.hellenicshippingnews.com/dry-bulk-shipping-thermal-coal-market-heating-up/",
-   "published": "2026-11-09T22:00:59+00:00",
-   "summary": "Demand for thermal coal is growing once more, with shipping standing to benefit. In its latest weekly report, shipbroker Intermodal said that “with the winter heating season underway, the thermal coal market is benefiting from strengthening demand, as elevated natural gas prices reinforce coal’s cost competitiveness in power generation. Qatari LNG volumes remain sharply reduced, ...",
-   "source": "Hellenic Shipping News",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "China’s 2026 Thermal Coal Imports: 295 Mt Hinges on Winter Restocking",
-   "link": "https://www.hellenicshippingnews.com/chinas-2026-thermal-coal-imports-295-mt-hinges-on-winter-restocking/",
-   "published": "2026-11-09T22:00:58+00:00",
-   "summary": "We retain a range of 285–310 million tonnes (Mt) for China’s 2026 seaborne thermal coal imports, with 295 Mt as our conditional central case. Extending October’s arrival pace gives 288.96 Mt. Winter restocking could close the 6.04 Mt gap. As at 2 November, the procurement evidence had yet to establish that extra volume. By 30 ...",
-   "source": "Hellenic Shipping News",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Somali Piracy Resurgence: Understanding The Risk To Commercial Shipping",
-   "link": "https://www.hellenicshippingnews.com/somali-piracy-resurgence-understanding-the-risk-to-commercial-shipping/",
-   "published": "2026-11-09T22:00:57+00:00",
-   "summary": "In the Gulf of Aden, Bab el-Mandeb Strait, and Somali Basin, piracy has reemerged as a significant threat to commercial shipping. After a lull in piracy from 2012 to 2024, when incidents were limited to zero or a couple per year, piracy has begun to increase since 2024. This rise has accelerated further so far ...",
-   "source": "Hellenic Shipping News",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Listening is not enough to protect seafarers’ mental health",
-   "link": "https://www.hellenicshippingnews.com/listening-is-not-enough-to-protect-seafarers-mental-health/",
-   "published": "2026-11-09T22:00:57+00:00",
-   "summary": "The maritime industry has become much better at asking seafarers how they feel. The harder question is whether it is prepared to act on what they say. Surveys, welfare reports and personal testimony have brought mental health out of the margins of maritime debate, but listening has value only when seafarers’ lived experiences lead to ...",
-   "source": "Hellenic Shipping News",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "ADNOC Drilling Awarded Two Offshore Jack-Up Rig Contracts",
-   "link": "https://www.marinelink.com/news/adnoc-drilling-awarded-two-offshore-544246",
-   "published": "2026-11-09T21:25:13+00:00",
-   "summary": "ADNOC Drilling Company PJSC announced that Kuwait Petroleum Corporation Higher Procurement Committee (KPCHPC) has approved the award to ADNOC Drilling of two separate contracts for Rig 1 and Rig 2 under Tender No. RFP-2151011 for Kuwait Oil Company (KOC)…",
-   "source": "MarineLink",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "“Welcome to a Dying Industry”: Inside Rik van Hemmen’s Maritime Journey",
-   "link": "https://www.marinelink.com/news/welcome-a-dying-industry-inside-rik-van-544245",
-   "published": "2026-11-09T20:59:14+00:00",
-   "summary": "From a Dutch maritime family to America's Cup yacht design and the president of Martin & Ottaway, a 150-year-old engineering firm, Rik van Hemmen has walked a unique path through the maritime industry. van Hemmen recently visited with Maritime Matters: The MarineLink Podcast…",
-   "source": "MarineLink",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Splash Crew launches to put seafarers at the heart of maritime news",
-   "link": "https://splash247.com/splash-crew-launches-to-put-seafarers-at-the-heart-of-maritime-news/",
-   "published": "2026-11-09T20:00:00+00:00",
-   "summary": "Splash Maritime Group has unveiled Splash Crew, its latest specialist news platform, with the ambition of becoming essential daily reading for seafarers, crewing professionals, shipmanagers, regulators and maritime technology companies worldwide. The new publication builds on Splash’s longstanding commitment to championing seafarers and examining the human side of an industry responsible for moving global trade. …",
-   "source": "Splash247",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Coast Guard Wraps Up Seasonal Great Lakes USV Evaluation",
-   "link": "https://www.marinelink.com/news/coast-guard-wraps-seasonal-great-lakes-544244",
-   "published": "2026-11-09T19:45:39+00:00",
-   "summary": "The U.S. Coast Guard is concluding its scheduled 2026 seasonal evaluation of six Saildrone Voyager Unmanned Surface Vehicles (USVs) on the Great Lakes this week ahead of forecasted winter icing conditions. Following the completion of this seasonal evaluation…",
-   "source": "MarineLink",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "G7 Launches Global Port Security Network to Combat Drug Trafficking",
-   "link": "https://gcaptain.com/g7-launches-global-port-security-network-to-combat-drug-trafficking/",
-   "published": "2026-11-09T19:43:47+00:00",
-   "summary": "France on Monday laurched a new G7-backed network linking major seaports, customs authorities and international organizations in an effort to crack down on drug trafficking through global maritime supply chains....",
-   "source": "gCaptain",
    "kind": "market",
    "nordic": false
   }
