@@ -118,6 +118,31 @@
    "nordic": true
   },
   {
+   "title": "Höegh Autoliners ASA (HAUTO) - November 2026 Trading Update",
+   "link": "https://newsweb.oslobors.no/message/688710",
+   "published": "2026-12-11T06:00:00+00:00",
+   "source": "Oslo Børs",
+   "ticker": "HAUTO",
+   "company": "Höegh Autoliners ASA",
+   "category": "Press release",
+   "kind": "company",
+   "routine": false,
+   "rank": 2,
+   "nordic": true
+  },
+  {
+   "title": "Dorian LPG Ltd. Announces Forward Chartering Estimates",
+   "summary": "Stamford, CT -- December 10, 2026 -- Dorian LPG Ltd. (NYSE: LPG) (the \"Company\" or \"Dorian LPG\"), a leading owner and operator of modern and ECO very large gas carriers (“VLGCs”), reports the following estimates for its fleet for the quarter ending December 31, 2026, based on the close of business today.",
+   "link": "https://www.sec.gov/Archives/edgar/data/1596993/000159699326000058/lpg-20261210x8k.htm",
+   "published": "2026-12-10T12:00:00+00:00",
+   "source": "SEC EDGAR",
+   "ticker": "LPG",
+   "company": "Dorian LPG",
+   "category": "8-K",
+   "kind": "company",
+   "rank": 2
+  },
+  {
    "title": "Himalaya Shipping Ltd. (HSHP)   Commercial Update and Key Information Relating to the Cash Dividends for November 2026",
    "link": "https://newsweb.oslobors.no/message/688539",
    "published": "2026-12-10T07:00:09+00:00",
@@ -1096,19 +1121,6 @@
    "nordic": true
   },
   {
-   "title": "Höegh Autoliners ASA (HAUTO) - October 2026 Trading Update",
-   "link": "https://newsweb.oslobors.no/message/686156",
-   "published": "2026-11-11T06:00:00+00:00",
-   "source": "Oslo Børs",
-   "ticker": "HAUTO",
-   "company": "Höegh Autoliners ASA",
-   "category": "Press release",
-   "kind": "company",
-   "routine": false,
-   "rank": 2,
-   "nordic": true
-  },
-  {
    "title": "Capital Tankers Corp.   Approval and publication of prospectus and transfer of listing from Euronext Growth Oslo to Euronext Oslo Børs",
    "link": "https://newsweb.oslobors.no/message/687310",
    "published": "2026-11-24T14:59:06+00:00",
@@ -1532,11 +1544,128 @@
    "nordic": false
   },
   {
+   "title": "Oil Industry Protests Norway's New Limits on Arctic Offshore Drilling",
+   "link": "https://maritime-executive.com/article/oil-industry-protests-norway-s-new-limits-on-arctic-offshore-drilling",
+   "published": "2026-12-11T01:38:00+00:00",
+   "summary": "After Norway's governing coalition reached an agreement to shrink the area available for future oil exploration in the Barents Sea, the Norwegian offs...",
+   "source": "Maritime Executive",
+   "kind": "market",
+   "nordic": true
+  },
+  {
+   "title": "Houthi Assault on Taiz Fails but Pressure on Saudis Builds",
+   "link": "https://maritime-executive.com/article/houthi-assault-on-taiz-fails-but-pressure-on-saudis-builds",
+   "published": "2026-12-11T01:25:00+00:00",
+   "summary": "A major Houthi operation on December 9 to capture the besieged city of Taiz held by the forces of the Internationally Recognized Government (IRG) has...",
+   "source": "Maritime Executive",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Tonnage on Northern Sea Route Doubles Year-on-Year, Hitting New Record",
+   "link": "https://maritime-executive.com/article/tonnage-on-northern-sea-route-doubles-year-on-year-hitting-new-record",
+   "published": "2026-12-10T23:44:00+00:00",
+   "summary": "Arctic transits through the Russian-controlled Northern Sea Route (NSR) increased by about 70 percent during the 2026 navigation season, hitting a new...",
+   "source": "Maritime Executive",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Carnival Corp Agrees to $10M MARPOL Settlement Linked to Scrubber Discharge",
+   "link": "https://maritime-executive.com/article/carnival-corp-agrees-to-10m-marpol-settlement-linked-to-scrubber-discharge",
+   "published": "2026-12-10T22:42:53+00:00",
+   "summary": "Carnival Corporation, the owner of nearly 100 cruise ships, has entered into an agreement with the U.S. Justice Department and the Environmental Prote...",
+   "source": "Maritime Executive",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Baltic Dry Index Eases to 1-Week Low",
+   "link": "https://www.hellenicshippingnews.com/baltic-dry-index-eases-to-1-week-low/",
+   "published": "2026-12-10T22:00:59+00:00",
+   "summary": "The Baltic Exchange’s dry bulk freight index, which tracks shipping rates for vessels carrying dry bulk commodities, snapped a two-day advance on Thursday, dropping about 2.5% to its lowest since December 3 at 3,273 points. The capesize index, reflecting rates for vessels that typically carry around 150,000-ton cargoes, including iron ore and coal, also halted ...",
+   "source": "Hellenic Shipping News",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Dry Bulk Fleet Expected to Grow Considerably On New Deliveries",
+   "link": "https://www.hellenicshippingnews.com/dry-bulk-fleet-expected-to-grow-considerably-on-new-deliveries/",
+   "published": "2026-12-10T22:00:59+00:00",
+   "summary": "The upcoming wave of dry bulk newbuildings could shift the existing demand/supply fundamentals. As such, recycling can play a major role in offsetting this trend. In its latest weekly report, shipbroker Xclusiv said that “as 2026 draws to a close, the dry bulk market is approaching a period of accelerating fleet expansion, with newbuilding commitments ...",
+   "source": "Hellenic Shipping News",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Tanker Newbuilding Resales Up 42% as Owners Lock in Gains",
+   "link": "https://www.hellenicshippingnews.com/tanker-newbuilding-resales-up-42-as-owners-lock-in-gains/",
+   "published": "2026-12-10T22:00:58+00:00",
+   "summary": "Tanker newbuilding resales, where a vessel still under construction changes hands before delivery, have become a defining feature of the market as demand for tonnage intensifies. For owners that contracted ships earlier in the cycle, resales offer a chance to sell at a premium to the contract price. So far this year, there have been ...",
+   "source": "Hellenic Shipping News",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Indonesian coal exports drop 10% following production curbs",
+   "link": "https://www.hellenicshippingnews.com/indonesian-coal-exports-drop-10-following-production-curbs/",
+   "published": "2026-12-10T22:00:57+00:00",
+   "summary": "“Indonesian coal shipments have fallen 10% y/y so far in 2026 due to slower mining activity and growing domestic demand. To support coal prices, the Indonesian government has set an annual production target of up to 700m tonnes, 14% below 2025 levels. However, production could exceed this target, as 650m tonnes have already been mined ...",
+   "source": "Hellenic Shipping News",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Confronting the cyber shift",
+   "link": "https://www.hellenicshippingnews.com/confronting-the-cyber-shift/",
+   "published": "2026-12-10T22:00:57+00:00",
+   "summary": "Ransomware attacks against shipping lines, ports and shipyards surged in 2026 as cyber threats moved beyond corporate networks and into operational vessels, according to an industry report that warns the conditions are now in place for attacks capable of disrupting ships at sea. The maritime industry’s cyber threat landscape underwent a fundamental shift in 2026, ...",
+   "source": "Hellenic Shipping News",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Legal Wrangling Continues Before Dali Criminal Trial Begins",
+   "link": "https://maritime-executive.com/article/legal-wrangling-continues-before-dali-criminal-trial-begins",
+   "published": "2026-12-10T21:52:57+00:00",
+   "summary": "More than two and a half years after the containership Dali destroyed Baltimore’s Francis Scott Key Bridge, and 10 months before the scheduled start o...",
+   "source": "Maritime Executive",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Anduril taps Path Robotics’ Physical AI",
+   "link": "https://www.marinelink.com/news/anduril-taps-path-robotics-physical-ai-544978",
+   "published": "2026-12-10T21:16:26+00:00",
+   "summary": "Path Robotics announced a partnership with Anduril Industries to deploy artificial intelligence-powered autonomous welding technology in support of Arsenal-2, Anduril’s planned software-defined shipyard in Baltimore County, Maryland.Path Robotics’ technology is already deployed at Anduril’s 160…",
+   "source": "MarineLink",
+   "kind": "market",
+   "nordic": false
+  },
+  {
    "title": "Israel Arrests Captain and Seizes Cargo Ship Caught Smuggling Cigarettes",
    "link": "https://maritime-executive.com/article/israel-arrests-captain-and-seizes-cargo-ship-caught-smuggling-cigarettes",
    "published": "2026-12-10T20:58:17+00:00",
    "summary": "Israeli authorities disrupted one of the largest smuggling operations in recent years. The interception resulted in the arrest of the crew and seizure...",
    "source": "Maritime Executive",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Carnival Agrees to $10.1 Million Settlement Over Pollution Violations Across 88 Cruise Ships",
+   "link": "https://gcaptain.com/carnival-agrees-to-10-1-million-settlement-over-pollution-violations-across-88-cruise-ships/",
+   "published": "2026-12-10T20:38:31+00:00",
+   "summary": "Carnival Corporation has agreed to pay a $10.1 million civil penalty and implement fleetwide corrective measures to resolve alleged Clean Water Act violations involving 88 cruise ships operating in U.S....",
+   "source": "gCaptain",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "UN Leaders Urge Protection for Seafarers Facing Attacks—and Job Retaliation",
+   "link": "https://gcaptain.com/un-leaders-urge-protection-for-seafarers-facing-attacks-and-job-retaliation/",
+   "published": "2026-12-10T20:31:08+00:00",
+   "summary": "Three senior United Nations officials have called for stronger protection of merchant seafarers as attacks on shipping kill and injure crews and leave thousands stranded far from home. In a joint...",
+   "source": "gCaptain",
    "kind": "market",
    "nordic": false
   },
@@ -13129,168 +13258,6 @@
    "published": "2026-11-11T07:02:35+00:00",
    "summary": "Ukraine has launched a major drone attack on Russia’s Baltic port of Ust-Luga, setting fire to port infrastructure, injuring three workers and disrupting power supplies. Leningrad region governor Alexander Drozdenko confirmed early Wednesday that several drones had struck the port area, triggering a fire and an emergency shutdown of a transformer substation. Three port workers …",
    "source": "Splash247",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Cosco Shipping Energy unveils massive VLCC expansion",
-   "link": "",
-   "published": "2026-11-11T05:44:44+00:00",
-   "summary": "The Chinese firm locks in 10 new VLCCs and secures bareboat charter for another 14",
-   "source": "Seatrade Maritime",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Boluda acquires Dutch Offshore Muller Dordrecht towage operation",
-   "link": "",
-   "published": "2026-11-11T05:34:00+00:00",
-   "summary": "Spanish towage company continues its shopping spree as it expands worldwide",
-   "source": "Seatrade Maritime",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Video: Ukrainian Strike Causes Major Fire at Russian Oil Port of Ust-Luga",
-   "link": "https://maritime-executive.com/article/video-ukrainian-strike-causes-major-fire-at-russian-oil-port-of-ust-luga",
-   "published": "2026-11-11T04:45:00+00:00",
-   "summary": "Russian officials have confirmed a major drone strike on the Baltic oil port of Ust-Luga, west of St. Petersburg. It has been hit many times by Ukrain...",
-   "source": "Maritime Executive",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Analysis: China's Naval Drills Suggest Preparation to Isolate Taiwan",
-   "link": "https://maritime-executive.com/article/analysis-china-s-naval-drills-suggest-preparation-to-isolate-taiwan",
-   "published": "2026-11-11T04:44:00+00:00",
-   "summary": "The massive Chinese naval exercises around the South China Sea, East China Sea and Philippine Sea last week were structured to prepare for an area den...",
-   "source": "Maritime Executive",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Tanker Linked to Trump's Russian Diesel Waiver Pauses off U.S. East Coast",
-   "link": "https://maritime-executive.com/article/tanker-linked-to-trump-s-russian-diesel-waiver-pauses-off-u-s-east-coast",
-   "published": "2026-11-11T03:54:00+00:00",
-   "summary": "A Greek-owned tanker believed to be carrying a cargo of Russian diesel fuel appears to have paused a planned voyage to the United States, based on AIS...",
-   "source": "Maritime Executive",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Seasats Integrates Neros Drones into Quickfish USV",
-   "link": "https://www.marinelink.com/news/seasats-integrates-neros-drones-quickfish-544273",
-   "published": "2026-11-11T02:55:33+00:00",
-   "summary": "Seasats announced a partnership with Neros that brings Neros' Archer 10\" Strike and Archer Al FPV drones aboard the Quickfish unmanned surface vessel (USV). The partnership combines maritime presence, rapid response, and kinetic strike capability…",
-   "source": "MarineLink",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Reliability ‘unenforceable’ by shippers over ocean contracts",
-   "link": "",
-   "published": "2026-11-11T02:19:03+00:00",
-   "summary": "Container shipping reliability has been hit by a series of crisis since 2020 and speakers at TOC Asia don’t expect it to improve",
-   "source": "Seatrade Maritime",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Panama Canal increases capacity to 34 daily slots",
-   "link": "",
-   "published": "2026-11-11T00:58:02+00:00",
-   "summary": "The waterway has added a slot as conditions improve in the canal’s watershed",
-   "source": "Seatrade Maritime",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Russian Diesel Tanker Awaits Orders Off U.S. Coast Amid Import Ban Dispute",
-   "link": "https://gcaptain.com/russian-diesel-tanker-awaits-orders-off-u-s-coast-amid-import-ban-dispute/",
-   "published": "2026-11-11T00:22:43+00:00",
-   "summary": "OSLO, Nov 10 (Reuters) – President Donald Trump’s energy chief said on Tuesday the US was confident that the first cargo of Russian diesel headed for the US would eventually...",
-   "source": "gCaptain",
-   "kind": "market",
-   "nordic": true
-  },
-  {
-   "title": "Adnoc Confirms Strike on Tanker in UAE's Territorial Waters",
-   "link": "https://maritime-executive.com/article/adnoc-confirms-strike-on-tanker-in-uae-s-territorial-waters",
-   "published": "2026-11-10T23:56:00+00:00",
-   "summary": "The UAE's state oil company has confirmed another attack on one of its tankers, the latest in a string of strikes on the \"Hormuz shuttle\" route that c...",
-   "source": "Maritime Executive",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Methylennium Energy Appoints Former Methanol Institute CEO as Board Advisor",
-   "link": "https://maritime-executive.com/article/methylennium-energy-appoints-former-methanol-institute-ceo-as-board-advisor",
-   "published": "2026-11-10T23:14:50+00:00",
-   "summary": "Renewable methanol production technology developer Methylennium Energy has appointed former Methanol Institute CEO Gregory Dolan as a Board Advisor. M...",
-   "source": "Maritime Executive",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Partner in Shipping Energy Transition: TIPC Reaches Milestone in Industry",
-   "link": "https://maritime-executive.com/article/partner-in-shipping-energy-transition-tipc-reaches-milestone-in-industry",
-   "published": "2026-11-10T22:54:14+00:00",
-   "summary": "The inaugural launch of alternative fuel bunkering services this year (2026) by Taiwan International Ports Corporation (TIPC) marks an important step...",
-   "source": "Maritime Executive",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Small-Bore Portfolio Surges Past 2,000 Orders",
-   "link": "https://maritime-executive.com/article/small-bore-portfolio-surges-past-2-000-orders",
-   "published": "2026-11-10T22:50:31+00:00",
-   "summary": "Everllence has announced that its portfolio of small-bore GenSet engines has surpassed 2,000 orders in 2026 to date. The company describes it as a sig...",
-   "source": "Maritime Executive",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Russian crude exports fall on G7 tankers as Greek operators flee for better earnings",
-   "link": "https://www.hellenicshippingnews.com/russian-crude-exports-fall-on-g7-tankers-as-greek-operators-flee-for-better-earnings/",
-   "published": "2026-11-10T22:00:59+00:00",
-   "summary": "Russian crude exports on G7 tankers fell sharply in October as Greek operators were enticed by strong earnings elsewhere and steered away from Black Sea conflicts, according to S&P Global Commodities at Sea(opens in a new tab) and Maritime Intelligence Risk Suite data. The data shows tankers flagged, owned or operated by companies based in ...",
-   "source": "Hellenic Shipping News",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Shipping in New Crossroads After the US Mid-Term Election",
-   "link": "https://www.hellenicshippingnews.com/shipping-in-new-crossroads-after-the-us-mid-term-election/",
-   "published": "2026-11-10T22:00:59+00:00",
-   "summary": "The shipping market is facing renewed uncertainty after the latest developments in the US and the mid term elections’ results. In its latest weekly report, shipbroker Xclusiv said that “the November 3rd US midterm elections reshaped Washington’s political landscape, with Democrats securing both the House and Senate, delivering a significant setback to President Trump. Inflation, ...",
-   "source": "Hellenic Shipping News",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Atlantic Tanker Earnings Fall Faster Than Gulf Earnings",
-   "link": "https://www.hellenicshippingnews.com/atlantic-tanker-earnings-fall-faster-than-gulf-earnings/",
-   "published": "2026-11-10T22:00:58+00:00",
-   "summary": "The TD3C/TD22 earnings ratio rose from 2.73 on 30 October to 3.10 on 6 November, as US Gulf–China VLCC earnings fell 16.2% to around $415,000/day, against a 4.8% decline on Middle East Gulf–China to $1.29 million/day. All 16 dirty tanker benchmarks fell over the week, with the steepest declines in the Atlantic and Mediterranean. Several ...",
-   "source": "Hellenic Shipping News",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "COP31: Broad maritime coalition launches breakthrough 20% electrification goal by 2035",
-   "link": "https://www.hellenicshippingnews.com/cop31-broad-maritime-coalition-launches-breakthrough-20-electrification-goal-by-2035/",
-   "published": "2026-11-10T22:00:57+00:00",
-   "summary": "This decade is critical for decarbonizing the maritime sector. Integrated energy planning, accelerated action and ambitious policy implementation are vital to keep international shipping on track for net-zero by or around 2050. Whilst the maritime sector is not yet a major consumer of electricity, there are many cost-effective opportunities to increase its use. Delivering maritime ...",
-   "source": "Hellenic Shipping News",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Baltic Dry Index Up for 5th Day",
-   "link": "https://www.hellenicshippingnews.com/baltic-dry-index-up-for-5th-day-2/",
-   "published": "2026-11-10T22:00:57+00:00",
-   "summary": "The Baltic Exchange’s dry bulk freight index, which tracks rates for ships carrying dry bulk commodities, advanced for a fifth straight session on Tuesday, up 0.3% to a fresh high since October 9 at 2,862 points. The panamax index, which usually carries 60,000 to 70,000 tons of coal or grain, rose by 1.9% to its ...",
-   "source": "Hellenic Shipping News",
    "kind": "market",
    "nordic": false
   }
