@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T21:16:21+00:00",
+ "updated": "2026-12-11T22:20:10+00:00",
  "stories": [
   {
    "id": "lng-freight-slide",
@@ -19,8 +19,8 @@
     "LNG Shipping Market Under Pressure"
    ],
    "first_seen": "2026-12-06",
-   "last_update": "2026-12-10",
-   "days_running": 5,
+   "last_update": "2026-12-11",
+   "days_running": 6,
    "days_since_update": 0
   },
   {
@@ -43,8 +43,8 @@
    ],
    "first_seen": "2026-10-30",
    "last_update": "2026-12-06",
-   "days_running": 42,
-   "days_since_update": 4
+   "days_running": 43,
+   "days_since_update": 5
   },
   {
    "id": "imo-netzero-framework",
@@ -66,8 +66,8 @@
     "UK Government investing £121 million to advance cleaner shipping"
    ],
    "first_seen": "2026-11-24",
-   "last_update": "2026-12-10",
-   "days_running": 17,
+   "last_update": "2026-12-11",
+   "days_running": 18,
    "days_since_update": 0
   },
   {
@@ -88,8 +88,8 @@
     "MSC Buys Former ‘Newnew Polar Bear’, Vessel With Arctic and Baltic Sea Incident History"
    ],
    "first_seen": "2026-12-02",
-   "last_update": "2026-12-10",
-   "days_running": 9,
+   "last_update": "2026-12-11",
+   "days_running": 10,
    "days_since_update": 0
   },
   {
@@ -111,13 +111,13 @@
    ],
    "first_seen": "2026-11-19",
    "last_update": "2026-12-04",
-   "days_running": 22,
-   "days_since_update": 6
+   "days_running": 23,
+   "days_since_update": 7
   },
   {
    "id": "us-blockade-iran-ports",
    "title": "US blockade of Iranian ports and Gulf escalation",
-   "status": "watch",
+   "status": "closed",
    "what": "US Central Command is enforcing a blockade of Iranian ports and disabled the bulk carrier Pacific Archer in the Gulf of Oman. Saudi-Houthi strikes on Riyadh, Hodeidah and Ras Tanura remain unresolved.",
    "why_it_matters": "Interdiction of merchant ships and strikes on loading terminals at the entrance to the Arabian Gulf affect routing, war-risk cover and owners' willingness to fix Gulf business.",
    "latest": null,
@@ -132,8 +132,8 @@
    ],
    "first_seen": "2026-11-28",
    "last_update": "2026-11-29",
-   "days_running": 13,
-   "days_since_update": 11
+   "days_running": 14,
+   "days_since_update": 12
   }
  ]
 }
