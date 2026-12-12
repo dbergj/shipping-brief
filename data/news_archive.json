@@ -92,19 +92,6 @@
    "nordic": true
   },
   {
-   "title": "Stainless Tankers announces financial results for the three months ended September 30, 2026",
-   "link": "https://newsweb.oslobors.no/message/686261",
-   "published": "2026-11-12T06:00:00+00:00",
-   "source": "Oslo Børs",
-   "ticker": "STST",
-   "company": "Stainless Tankers ASA",
-   "category": "Half-year report",
-   "kind": "company",
-   "routine": false,
-   "rank": 1,
-   "nordic": true
-  },
-  {
    "title": "Höegh Autoliners ASA (HAUTO) - November 2026 Trading Update",
    "link": "https://newsweb.oslobors.no/message/688710",
    "published": "2026-12-11T06:00:00+00:00",
@@ -1082,19 +1069,6 @@
    "rank": 2
   },
   {
-   "title": "Stainless Tankers - Key information relating to cash dividend",
-   "link": "https://newsweb.oslobors.no/message/686275",
-   "published": "2026-11-12T06:01:00+00:00",
-   "source": "Oslo Børs",
-   "ticker": "STST",
-   "company": "Stainless Tankers ASA",
-   "category": "Regulated information",
-   "kind": "company",
-   "routine": false,
-   "rank": 2,
-   "nordic": true
-  },
-  {
    "title": "Capital Tankers Corp.   Approval and publication of prospectus and transfer of listing from Euronext Growth Oslo to Euronext Oslo Børs",
    "link": "https://newsweb.oslobors.no/message/687310",
    "published": "2026-11-24T14:59:06+00:00",
@@ -1527,6 +1501,60 @@
    "published": "2027-03-16T15:00:00+00:00",
    "summary": "",
    "source": "Seatrade Maritime",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "DP World Launches Dedicated Export Rail Service for ONE to Mundra Port",
+   "link": "https://maritime-executive.com/article/dp-world-launches-dedicated-export-rail-service-for-one-to-mundra-port",
+   "published": "2026-12-12T04:16:21+00:00",
+   "summary": "DP World has launched a dedicated export rail freight service for Ocean Network Express (ONE), connecting exporters in the National Capital Region (NC...",
+   "source": "Maritime Executive",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "First Bulker to Combine Two Wind Propulsion Technologies Delivered to MOL",
+   "link": "https://maritime-executive.com/article/first-bulker-to-combine-two-wind-propulsion-technologies-delivered-to-mol",
+   "published": "2026-12-12T01:29:35+00:00",
+   "summary": "A new bulker, which is the first to be equipped with two unique wind-assisted propulsion systems, was delivered to Mitsui O.S.K. Lines on December 11...",
+   "source": "Maritime Executive",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Tindall Riley to Assume Management of the UK Mutual War Risks Association",
+   "link": "https://maritime-executive.com/article/tindall-riley-to-assume-management-of-the-uk-mutual-war-risks-association",
+   "published": "2026-12-12T01:11:36+00:00",
+   "summary": "Tindall Riley & Co. Ltd and the UK Mutual War Risks Association (UK War Risks) have today announced that Tindall Riley & Co. Ltd will be assuming the...",
+   "source": "Maritime Executive",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Sea Machines Unveils MFAK Drop-In Autonomy Kit",
+   "link": "https://maritime-executive.com/article/sea-machines-unveils-mfak-drop-in-autonomy-kit",
+   "published": "2026-12-12T01:10:05+00:00",
+   "summary": "Sea Machines Robotics, a leading developer of autonomous marine technology and unmanned surface vessels (USVs), today publicly unveiled its Marine Fly...",
+   "source": "Maritime Executive",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Panama Canal Qualifies MSC, Maersk, and CMA CGM to Bid for New Terminals",
+   "link": "https://maritime-executive.com/article/panama-canal-qualifies-msc-maersk-and-cma-cgm-to-bid-for-new-terminals",
+   "published": "2026-12-12T00:49:22+00:00",
+   "summary": "The Panama Canal Authority released its next step in the process for the tender to build new Atlantic and Pacific container terminals. According to th...",
+   "source": "Maritime Executive",
+   "kind": "market",
+   "nordic": true
+  },
+  {
+   "title": "At 50, Polar Star Heads South for Record Antarctic Mission as U.S. Awaits New Icebreakers",
+   "link": "https://gcaptain.com/at-50-polar-star-heads-south-for-record-antarctic-mission-as-u-s-awaits-new-icebreakers/",
+   "published": "2026-12-11T22:30:20+00:00",
+   "summary": "The U.S. Coast Guard’s only operational heavy polar icebreaker is heading back to Antarctica for a record-setting deployment, underscoring the service’s continued reliance on a 50-year-old ship as repairs sideline Healy and...",
+   "source": "gCaptain",
    "kind": "market",
    "nordic": false
   },
@@ -13146,51 +13174,6 @@
    "published": "2026-11-12T06:24:58+00:00",
    "summary": "A sudden resurgence in robberies aboard merchant ships in the Singapore Strait has prompted regional maritime security authorities to issue an urgent warning, with three vessels boarded in nine days and one seafarer injured. The ReCAAP Information Sharing Centre issued an incident alert yesterday following attacks on two bulk carriers and a tanker between November …",
    "source": "Splash247",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Four injured on Sinokor VLCC as multiple tankers attacked in Hormuz",
-   "link": "",
-   "published": "2026-11-12T03:14:44+00:00",
-   "summary": "Iran continues daily attacks on commercial shipping in the Strait of Hormuz with at least Sinokor vessels struck since July",
-   "source": "Seatrade Maritime",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "MSC Cruises Makes History in Miami with Record 4 Ships Sailing this Winter",
-   "link": "https://maritime-executive.com/article/msc-cruises-makes-history-in-miami-with-record-4-ships-sailing-this-winter",
-   "published": "2026-11-12T02:26:54+00:00",
-   "summary": "MSC Cruises is celebrating four ships sailing from the MSC Miami Cruise Terminal this winter, marking a new record for the cruise line’s operations at...",
-   "source": "Maritime Executive",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "IMO Calls for All Parties in Hormuz Crisis to Respect Seafarer Safety",
-   "link": "https://maritime-executive.com/article/imo-calls-for-all-parties-in-hormuz-crisis-to-respect-seafarer-safety",
-   "published": "2026-11-12T02:06:00+00:00",
-   "summary": "The U.S.-Iran conflict has claimed the lives of at least 25 seafarers since February, and Iran's attacks on foreign-flag shipping continue nearly ever...",
-   "source": "Maritime Executive",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Industry Giant Boluda Towage Expands in Australia",
-   "link": "https://maritime-executive.com/article/industry-giant-boluda-towage-expands-in-australia",
-   "published": "2026-11-12T02:05:18+00:00",
-   "summary": "Top global tug operator Boluda Towage has added another Australian port to its network after winning a 10-year contract to provide towage at the Port...",
-   "source": "Maritime Executive",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Philippines Gets New U.S.-Built USVs to Patrol South China Sea",
-   "link": "https://maritime-executive.com/article/philippines-gets-new-u-s-built-usvs-to-patrol-south-china-sea",
-   "published": "2026-11-12T01:40:59+00:00",
-   "summary": "The Philippine Marine Corps has received two US-made unmanned surface vessels (USVs), adding to the autonomous fleet the Armed Forces of the Philippin...",
-   "source": "Maritime Executive",
    "kind": "market",
    "nordic": false
   }
