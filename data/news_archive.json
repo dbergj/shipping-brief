@@ -92,6 +92,19 @@
    "nordic": true
   },
   {
+   "title": "Kinetics LNG Holdings Limited - Release of Funds",
+   "link": "https://newsweb.oslobors.no/message/688836",
+   "published": "2026-12-14T07:01:55+00:00",
+   "source": "Oslo Børs",
+   "ticker": "KNLH",
+   "company": "Kinetics LNG Holdings Limited",
+   "category": "Press release",
+   "kind": "company",
+   "routine": false,
+   "rank": 2,
+   "nordic": true
+  },
+  {
    "title": "Höegh Autoliners ASA (HAUTO) - November 2026 Trading Update",
    "link": "https://newsweb.oslobors.no/message/688710",
    "published": "2026-12-11T06:00:00+00:00",
@@ -1136,6 +1149,32 @@
    "nordic": true
   },
   {
+   "title": "Shareholder Disclosure Notification",
+   "link": "https://newsweb.oslobors.no/message/688942",
+   "published": "2026-12-14T15:08:24+00:00",
+   "source": "Oslo Børs",
+   "ticker": "HSHP",
+   "company": "Himalaya Shipping Ltd",
+   "category": "Shareholding disclosure",
+   "kind": "company",
+   "routine": true,
+   "rank": 8,
+   "nordic": true
+  },
+  {
+   "title": "The Goldman Sachs Group, Inc. Disclosure in HIMALAYA SHIPPING LTD",
+   "link": "https://newsweb.oslobors.no/message/688837",
+   "published": "2026-12-14T07:11:30+00:00",
+   "source": "Oslo Børs",
+   "ticker": "HSHP",
+   "company": "Himalaya Shipping Ltd",
+   "category": "Shareholding disclosure",
+   "kind": "company",
+   "routine": true,
+   "rank": 8,
+   "nordic": true
+  },
+  {
    "title": "NOTIFICATION OF MAJOR HOLDINGS",
    "link": "https://newsweb.oslobors.no/message/688791",
    "published": "2026-12-11T13:13:48+00:00",
@@ -1390,11 +1429,362 @@
    "nordic": false
   },
   {
+   "title": "Royal Caribbean Orders Two More Ultra-Large Icon Class Cruise Ships",
+   "link": "https://maritime-executive.com/article/royal-caribbean-orders-two-more-ultra-large-icon-class-cruise-ships",
+   "published": "2026-12-14T22:01:13+00:00",
+   "summary": "Royal Caribbean Group has placed orders for the eighth and ninth ultra-large cruise ships in its Icon class, each measuring over 248,000 gross tons. T...",
+   "source": "Maritime Executive",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Mineral exporters have less than three weeks to get cargo paperwork ready for new IMSBC rules",
+   "link": "https://www.hellenicshippingnews.com/mineral-exporters-have-less-than-three-weeks-to-get-cargo-paperwork-ready-for-new-imsbc-rules/",
+   "published": "2026-12-14T22:00:59+00:00",
+   "summary": "Cargo declarations prepared under the current edition of the IMSBC Code may not meet the requirements of Amendment 08-25, putting bulk mineral shipments that straddle the new year at risk of berth delays and demurrage. Mineral exporters have 18 days to ensure their bulk cargo documentation meets the amended International Maritime Solid Bulk Cargoes (IMSBC) ...",
+   "source": "Hellenic Shipping News",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "El Niño Threatens Panama Canal Capacity Ahead of 2027 Dry Season",
+   "link": "https://www.hellenicshippingnews.com/el-nino-threatens-panama-canal-capacity-ahead-of-2027-dry-season/",
+   "published": "2026-12-14T22:00:59+00:00",
+   "summary": "Worsening drought conditions linked to El Niño are raising concerns over Panama Canal transit restrictions in 2027, with potential implications for shipping capacity, trade flows and tanker demand. In its latest weekly report, shipbroker Intermodal said that “the intensification of El Niño has emerged as a growing concern for the shipping industry heading into 2027. ...",
+   "source": "Hellenic Shipping News",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Chinese Owners Bet Big on the Iron Ore Shift",
+   "link": "https://www.hellenicshippingnews.com/chinese-owners-bet-big-on-the-iron-ore-shift/",
+   "published": "2026-12-14T22:00:58+00:00",
+   "summary": "As we enter the final weeks of the year, the Capesize market is firing on all cylinders and freight rates are currently at levels not seen since the post-Covid market rebound of 2021. To understand what’s driving the market, we have traditionally looked towards the Chinese steel industry, which tends to be a good reflection ...",
+   "source": "Hellenic Shipping News",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Baltic Dry Index Falls to Over 1-Week Low",
+   "link": "https://www.hellenicshippingnews.com/baltic-dry-index-falls-to-over-1-week-low-2/",
+   "published": "2026-12-14T22:00:57+00:00",
+   "summary": "The Baltic Dry Index decreased 0.3% to 3,239 points, its lowest level since December 3. The panamax index, which usually carries 60,000 to 70,000 tons of coal or grain, fell 1.7% to 2,430, its lowest level since December 2. On the other hand, the capesize index, which typically transports 150,000-metric-ton cargoes including iron ore and ...",
+   "source": "Hellenic Shipping News",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "How do you prove voyage optimisation savings in your voyage management system?",
+   "link": "https://www.hellenicshippingnews.com/how-do-you-prove-voyage-optimisation-savings-in-your-voyage-management-system/",
+   "published": "2026-12-14T22:00:57+00:00",
+   "summary": "A voyage saving is only worth what it survives. Most are claimed against a plan that no longer exists, or against a fleet average that does not describe the vessel, so finance discounts them on sight. A saving holds up when the counterfactual comes from the vessel’s own fuel model and the voyage it describes ...",
+   "source": "Hellenic Shipping News",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Britoil swoops for Seacor Marine in $502m takeover",
+   "link": "https://splash247.com/britoil-swoops-for-seacor-marine-in-502m-takeover/",
+   "published": "2026-12-14T21:35:01+00:00",
+   "summary": "Singapore’s Britoil Offshore Services is set to take over US offshore vessel owner Seacor Marine in a $501.9m deal, creating an offshore support vessel player with a fleet of more than 100 ships. The Hartnoll family-backed company has struck a definitive agreement to acquire all outstanding shares in the Houston-based owner for $9.50 apiece in …",
+   "source": "Splash247",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Britoil to Take SEACOR Marine Private in $502 Million Deal",
+   "link": "https://gcaptain.com/britoil-to-take-seacor-marine-private-in-502-million-deal/",
+   "published": "2026-12-14T21:31:22+00:00",
+   "summary": "Britoil Offshore Services has agreed to acquire SEACOR Marine in an all-cash transaction valued at approximately $501.9 million, including debt, expanding the Singapore-based offshore vessel operator’s fleet and reach into...",
+   "source": "gCaptain",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Stena Immaculate Crew Receives IMO Bravery Honor for Response to Tanker Inferno",
+   "link": "https://gcaptain.com/stena-immaculate-crew-receives-imo-bravery-honor-for-response-to-tanker-inferno/",
+   "published": "2026-12-14T21:27:25+00:00",
+   "summary": "Captain Thomas Michael Leaf and the crew of the tanker Stena Immaculate received an IMO Certificate of Commendation in London on Monday for their response to the collision and fire that forced...",
+   "source": "gCaptain",
+   "kind": "market",
+   "nordic": true
+  },
+  {
+   "title": "Iran Reports Rescue of Cargo Ship in the Caspian Sea",
+   "link": "https://maritime-executive.com/article/iran-reports-rescue-of-cargo-ship-in-the-caspian-sea",
+   "published": "2026-12-14T20:51:55+00:00",
+   "summary": "Iranian officials, without commenting on the circumstances, are reporting that teams were able to rescue an Azerbaijani cargo vessel that was in dange...",
+   "source": "Maritime Executive",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "MARAD Bans Chinese-Built Ships From Enrolling in Tanker Security Program",
+   "link": "https://maritime-executive.com/article/marad-bans-chinese-built-tankers-from-enrolling-in-tanker-security-program",
+   "published": "2026-12-14T20:36:00+00:00",
+   "summary": "The Maritime Administration says that going forward, vessels \"constructed or reconstructed\" in any nation under an American arms embargo will not be a...",
+   "source": "Maritime Executive",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Canadian Team From Victoria Places Third at Ocean Hackathon 10 Grand Finale",
+   "link": "https://www.marinelink.com/news/canadian-team-victoria-places-third-ocean-545056",
+   "published": "2026-12-14T20:35:53+00:00",
+   "summary": "For the second year in a row, a team from Victoria has finished in the top three at the international Grand Finale of Ocean Hackathon, a global competition hosted by Campus Mondial de la Mer that challenges students and early career professionals…",
+   "source": "MarineLink",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Shipping pays for carbon. Where does the money go?",
+   "link": "https://splash247.com/shipping-pays-for-carbon-where-does-the-money-go/",
+   "published": "2026-12-14T20:32:00+00:00",
+   "summary": "Sunil Kapoor writes for Splash today. On September 30, while sitting in the office discussing the surrender of our European Union Allowances (EUAs) from our Maritime Operator Holding Account (MOHA), I asked a simple question: where does the money shipping pays for carbon emissions actually go? We knew how to calculate our emissions, purchase allowances …",
+   "source": "Splash247",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Eight States Challenge Trump’s $1.1 Billion Deal to Cancel New York Offshore Wind Project",
+   "link": "https://gcaptain.com/eight-states-challenge-trumps-1-1-billion-deal-to-cancel-new-york-offshore-wind-project/",
+   "published": "2026-12-14T20:27:04+00:00",
+   "summary": "New York and seven other states sued the Trump administration Monday over a $1.1 billion agreement to cancel RWE’s Community Offshore Wind lease, expanding the legal challenge to Washington’s strategy...",
+   "source": "gCaptain",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Trump Eyes Restart of U.S. Oil Shipments to China as High Tanker Rates Pose Hurdle",
+   "link": "https://gcaptain.com/trump-eyes-restart-of-u-s-oil-shipments-to-china-as-high-tanker-rates-pose-hurdle/",
+   "published": "2026-12-14T19:56:30+00:00",
+   "summary": "President Donald Trump said he is working on a deal with China to send US oil there for refining, a move that would mark the first such shipment in nearly two years.",
+   "source": "gCaptain",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "New Terms Presented to Strengthen Zim in Hapag’s Proposed Takeover",
+   "link": "https://maritime-executive.com/article/new-terms-presented-to-strengthen-zim-in-hapag-s-proposed-takeover",
+   "published": "2026-12-14T19:21:48+00:00",
+   "summary": "Ten months after agreeing to take over Zim, Hapag-Lloyd and its Israeli partner, investment firm FIMI, have submitted new terms, which they assert sig...",
+   "source": "Maritime Executive",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Two Indian Seafarers Remain Missing After Vessel Attack",
+   "link": "https://www.marinelink.com/news/two-indian-seafarers-remain-missing-545053",
+   "published": "2026-12-14T19:21:22+00:00",
+   "summary": "Two of 11 Indian seafarers remain missing after a UAE-flagged vessel came under attack near the Oman coast on Sunday, India's foreign ministry said a day after the incident.The UAE-flagged commercial vessel, MSV EMIRATES 5, reportedly came under attack near Khasab, Oman, on Sunday, the ministry said",
+   "source": "MarineLink",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Iran Blames Five Tanker Fires in Hormuz on Naval Mines",
+   "link": "https://www.marinelink.com/news/iran-blames-five-tanker-fires-hormuz-545052",
+   "published": "2026-12-14T19:20:40+00:00",
+   "summary": "Five tankers caught fire in the Strait of Hormuz on Monday, Iran's navy said in statements carried by state media, which blamed the incidents on naval mines.The navy said the Strait of Hormuz remained mined and closed to vessels it considers to be violating restrictions it has imposed, despite a sta",
+   "source": "MarineLink",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "BP US Shale Unite Sells Natural Gas Assets to SOCAR",
+   "link": "https://www.marinelink.com/news/bp-us-shale-unite-sells-natural-gas-545051",
+   "published": "2026-12-14T19:16:51+00:00",
+   "summary": "BP said on Sunday that its US onshore unit, BPX Energy, has sold some of its natural gas assets in north Louisiana and east Texas to SOCAR Haynesville Energy, a subsidiary of Azerbaijan's state oil company.Under the agreement, SOCAR will acquire…",
+   "source": "MarineLink",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Hapag-Lloyd Expands Israeli Fleet Pledge in Push to Secure ZIM Takeover",
+   "link": "https://gcaptain.com/hapag-lloyd-expands-israeli-fleet-pledge-in-push-to-secure-zim-takeover/",
+   "published": "2026-12-14T18:21:46+00:00",
+   "summary": "Hapag-Lloyd and Israeli investment fund FIMI submitted a revised proposal to Israel’s government Monday, offering a larger independent Israeli carrier and stronger security safeguards as they seek approval for Hapag-Lloyd’s...",
+   "source": "gCaptain",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Grimaldi’s Car Carrier Spending Hits $1.2 Billion With Latest China Order",
+   "link": "https://gcaptain.com/grimaldis-car-carrier-spending-hits-1-2-billion-with-latest-china-order/",
+   "published": "2026-12-14T18:08:20+00:00",
+   "summary": "Grimaldi Group has ordered five more car carriers from China in a deal worth approximately $600 million, following another five-ship order announced a week earlier. The latest contract, announced December...",
+   "source": "gCaptain",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Another US Offshore Wind Farm Reaches First Power",
+   "link": "https://maritime-executive.com/article/another-us-offshore-wind-farm-reaches-first-power",
+   "published": "2026-12-14T17:55:54+00:00",
+   "summary": "Sunrise Wind, being developed by Ørsted, marked a milestone as it generated its first power. It is one of the only five offshore wind projects that ha...",
+   "source": "Maritime Executive",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Singapore bunker sales dip in November as port records month-on-month reduction in vessel arrivals",
+   "link": "https://ship.energy/information/singapore-bunker-sales-dip-in-november-as-port-records-month-on-month-reduction-in-vessel-arrivals/",
+   "published": "2026-12-14T16:59:51+00:00",
+   "summary": "Total bunker sales at the Port of Singapore dipped in November as fewer vessels arrived at the port, according to preliminary figures released by the Maritime and Port Authority of Singapore (MPA). According to MPA data, bunker sales were down 6.5% month-on-month, from 5,318,400 mt in October to 4,970,500 mt in November. Vessel arrivals fell 4.7%, from 12,301 to 11,725, and the gross tonnage of arriving vessels fell ",
+   "source": "Bunkerspot",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Hapag-Lloyd and FIMI submit revised Zim offer",
+   "link": "",
+   "published": "2026-12-14T16:31:46+00:00",
+   "summary": "German container line and Israeli investment fund submit new offer for Zim with greater safeguards and increased vessel and container capacity.",
+   "source": "Seatrade Maritime",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "European Environmental Council fails to reach agreement on EU ETS revisions",
+   "link": "https://ship.energy/policy/european-environmental-council-fail-to-reach-agreement-on-eu-ets-revisions/",
+   "published": "2026-12-14T15:33:49+00:00",
+   "summary": "The European Union’s (EU) Environmental Council failed to reach an agreement on proposed revisions to the EU Emissions Trading Systems (ETS) at a meeting which began on Friday (11 December) and stretched into the early hours of Saturday morning. A statement posted on the European Commission’s Europa website said that: ‘Work in the Council will continue with a view to reaching an agreement at a later stage.’ Darragh O",
+   "source": "Bunkerspot",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Odfjell to use Syroco voyage optimisation across its core fleet",
+   "link": "https://ship.energy/energy/odfjell-to-use-syroco-voyage-optimisation-across-its-core-fleet-2/",
+   "published": "2026-12-14T15:00:11+00:00",
+   "summary": "Syroco has informed ship.energy that Odfjell has signed an agreement to deploy Syroco’s voyage optimisation across its core chemical tanker fleet. In a statement sent to ship.energy today (14 December), Syroco said that the decision follows on from a trial focused on the use of wind-assisted propulsion that began in February 2025 and then ‘grew vessel by vessel’ into a fleet-wide move to active weather routing built ",
+   "source": "Bunkerspot",
+   "kind": "market",
+   "nordic": true
+  },
+  {
+   "title": "Hapag-Lloyd sweetens $4.2bn ZIM deal with German state backing",
+   "link": "https://splash247.com/hapag-lloyd-sweetens-4-2bn-zim-deal-with-german-state-backing/",
+   "published": "2026-12-14T13:41:27+00:00",
+   "summary": "Hapag-Lloyd has brought the German government into its push to secure Israeli approval for the $4.2bn takeover of ZIM, offering a bigger fleet, more capital and stronger state control over the Israeli shipping business that would emerge from the deal. The Hamburg-based liner and Israeli private equity partner FIMI Opportunity Funds submitted a revised proposal …",
+   "source": "Splash247",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "AET locks in employment for VLCC newbuilds",
+   "link": "https://splash247.com/aet-locks-in-employment-for-vlcc-newbuilds/",
+   "published": "2026-12-14T13:25:00+00:00",
+   "summary": "Malaysian shipping heavyweight MISC’s tanker arm AET has secured long-term charters for two LNG dual-fuel VLCC newbuildings with an unnamed European oil and gas company. The deals, disclosed in a Bursa Malaysia filing on Monday, cover firm employment periods of eight and five years, respectively, with options to extend each contract by up to four …",
+   "source": "Splash247",
+   "kind": "market",
+   "nordic": false
+  },
+  {
    "title": "Op-Ed: Before the Next Black Sea Grain Deal, Ask Insurers for Two Quotes",
    "link": "https://maritime-executive.com/article/before-the-next-black-sea-grain-deal-ask-insurers-for-two-quotes",
    "published": "2026-12-14T13:00:00+00:00",
    "summary": "What would it cost to insure a grain ship leaving Odesa today? And how much would that cost fall if Ukraine and Russia agreed to a credible mechanism...",
    "source": "Maritime Executive",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "BOMESC bags $418m FPSO deal from SBM Offshore",
+   "link": "https://splash247.com/bomesc-bags-418m-fpso-deal-from-sbm-offshore/",
+   "published": "2026-12-14T13:00:00+00:00",
+   "summary": "Chinese offshore engineering contractor BOMESC has landed its third major FPSO topsides contract from Dutch floater specialist SBM Offshore in less than three months. The Shanghai-listed company disclosed a deal worth between RMB2.2bn and RMB2.8bn ($328m and $418m), secured through its wholly owned Tianjin subsidiary. The package covers engineering, procurement and fabrication of topsides modules, …",
+   "source": "Splash247",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "New MMMCZCS report outlines lessons learned from first mover ammonia dual-fuel VLAC operation",
+   "link": "https://ship.energy/information/new-mmmczcs-report-outlines-lessons-learned-from-first-mover-ammonia-dual-fuel-vlac-operation/",
+   "published": "2026-12-14T12:59:16+00:00",
+   "summary": "The Mærsk Mc-Kinney Møller Center for Zero Carbon Shipping (MMMCZCS) has today (14 December) released a new publication outlining lessons learned from the operation of Eastern Pacific Shipping’s Terra Clove, one of the world’s first ammonia dual-fuel very large ammonia carriers (VLACs). In a statement posted on LinkedIn today (14 December) MMMCZCS said ammonia as a marine fuel is moving from concept to implementation",
+   "source": "Bunkerspot",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Iran adds 22 ships to blacklist amid fresh Hormuz attacks",
+   "link": "",
+   "published": "2026-12-14T11:56:32+00:00",
+   "summary": "Two seafarers missing in dhow attack as PGSA blacklists additions include Sinokor, ADNOC and Bahri ships.",
+   "source": "Seatrade Maritime",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Petronet says QatarEnergy cuts 2027 LNG supply plan by one-third",
+   "link": "https://lngprime.com/asia/petronet-says-qatarenergy-cuts-2027-lng-supply-plan-by-one-third/201527/",
+   "published": "2026-12-14T11:15:00+00:00",
+   "summary": "India’s largest LNG importer Petronet LNG said on Monday that state-owned LNG giant QatarEnergy has reduced the yearly delivery plan for 2027 by one-third due to damaged liquefaction facilities at the Ras Laffan facility. Petronet issued a force majeure notice on March 3 to its offtakers, including its shareholder GAIL, after it received a notice […]",
+   "source": "LNG Prime",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Papua LNG FID expected this week",
+   "link": "https://lngprime.com/australia-and-oceania/papua-lng-fid-expected-this-week/201510/",
+   "published": "2026-12-14T10:57:59+00:00",
+   "summary": "ExxonMobil, TotalEnergies, and partners are expected to take a final investment decision on the planned $14.5 billion Papua LNG project later this week, according to Papua New Guinea's Prime Minister James Marape.",
+   "source": "LNG Prime",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "AET secures charters for LNG-powered VLCCs",
+   "link": "https://lngprime.com/asia/aet-secures-charters-for-lng-powered-vlccs/201519/",
+   "published": "2026-12-14T10:56:07+00:00",
+   "summary": "AET, a unit of Malaysia’s MISC, has secured long-term charter agreements with a \"reputable European oil and gas corporation\" for two newbuild LNG dual-fuel very large crude carriers.",
+   "source": "LNG Prime",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "CMA CGM wins Brazil’s Fortaleza container terminal auction",
+   "link": "",
+   "published": "2026-12-14T10:10:45+00:00",
+   "summary": "The project marks the first container terminal lease auction Brazil for over a decade",
+   "source": "Seatrade Maritime",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "South Korea cracks down on safety breaches at HD Hyundai yards",
+   "link": "https://splash247.com/seoul-uncovers-nearly-800-safety-breaches-at-hd-hyundai-yards/",
+   "published": "2026-12-14T09:50:00+00:00",
+   "summary": "South Korean authorities are taking legal action over nearly 500 safety violations at HD Hyundai Heavy Industries after a sweeping investigation uncovered widespread failings at the shipbuilding giant’s Ulsan and Gunsan yards. The Ministry of Employment and Labor said on Monday that inspectors had identified 798 breaches of workplace safety and health regulations, with 493 …",
+   "source": "Splash247",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "What maritime AI will actually look like in 2027",
+   "link": "",
+   "published": "2026-12-14T09:44:32+00:00",
+   "summary": "GTMaritime’s Jamie Jones sees AI in shipping shifting from standalone tools to part of everyday processes",
+   "source": "Seatrade Maritime",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "MARAD bars arms-embargoed shipyard vessels from US tanker programmes",
+   "link": "",
+   "published": "2026-12-14T08:29:03+00:00",
+   "summary": "The policy taking effect 14 December blocks embargoed-built product tankers from VTA and TSP programmes",
+   "source": "Seatrade Maritime",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Cameron LNG gets pre-filing waiver for capacity boost",
+   "link": "https://lngprime.com/americas/cameron-lng-gets-pre-filing-waiver-for-capacity-boost/201466/",
+   "published": "2026-12-14T07:17:00+00:00",
+   "summary": "US LNG exporter Sempra Infrastructure has secured a pre-filing waiver from the US FERC to increase the authorized export capacity of the Cameron LNG export terminal in Louisiana.",
+   "source": "LNG Prime",
    "kind": "market",
    "nordic": false
   },
@@ -12168,87 +12558,6 @@
    "published": "2026-11-15T01:06:11+00:00",
    "summary": "A US federal court has authorised the arrest of the tanker Atlantic Asphalt after the Port of New Orleans launched legal action seeking more than $1m in damages following the collision that sank American Cruise Lines’ American Heritage. The Board of Commissioners of the Port of New Orleans filed the lawsuit in the Eastern District …",
    "source": "Splash247",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Everllence Two-Stroke Dual-Fuel Technology Selected for Tanker Project",
-   "link": "https://maritime-executive.com/article/everllence-two-stroke-dual-fuel-technology-selected-for-tanker-project",
-   "published": "2026-11-14T22:23:43+00:00",
-   "summary": "Everllence has received an order from Swan Defence and Heavy Industries Limited (SDHI), India’s largest shipbuilding and heavy engineering company, fo...",
-   "source": "Maritime Executive",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Trump To Extend Shipping Waiver For Oil, Fertilizer For 90 Days",
-   "link": "https://gcaptain.com/trump-to-extend-shipping-waiver-for-oil-fertilizer-for-90-days/",
-   "published": "2026-11-14T22:08:51+00:00",
-   "summary": "By Jennifer A. Dlouhy Nov 14, 2026 (Bloomberg) –President Donald Trump is giving energy companies and traders more time to transport oil and other commodities around the US on foreign-flagged ships,...",
-   "source": "gCaptain",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Fairbanks Acquires Truflo Marine",
-   "link": "https://maritime-executive.com/article/fairbanks-acquires-truflo-marine-expanding-australian-submarine-manufacturing-capabilities",
-   "published": "2026-11-14T18:33:00+00:00",
-   "summary": "Fairbanks Morse Defense recently announced the acquisition of Truflo Marine, marking a major expansion of its ability to support allied submarine prod...",
-   "source": "Maritime Executive",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "MSC Nears Deal To Buy Majority Stake In German Shipyard Meyer Werft",
-   "link": "https://gcaptain.com/msc-nears-deal-to-buy-majority-stake-in-german-shipyard-meyer-werft/",
-   "published": "2026-11-14T18:13:54+00:00",
-   "summary": "FRANKFURT, Nov 14 (Reuters) – The German government and regional state of Lower Saxony are nearing a deal that gives Geneva-based shipping group MSC the right to acquire about 80% of the shares in...",
-   "source": "gCaptain",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "The Second Edition of the Sustainable Maritime Transport Outlook",
-   "link": "https://maritime-executive.com/article/the-second-edition-of-the-sustainable-maritime-transport-outlook",
-   "published": "2026-11-14T16:50:51+00:00",
-   "summary": "Eni, a global energy company, Fincantieri, a global leader in the construction of high-complexity ships, and RINA, the global inspection, certificatio...",
-   "source": "Maritime Executive",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Korean Partnership's Carbon Capture Proposal Chosen as Basis for IMO Safety",
-   "link": "https://maritime-executive.com/article/korean-partnership-s-carbon-capture-proposal-chosen-as-basis-for-imo-safety",
-   "published": "2026-11-14T15:30:10+00:00",
-   "summary": "A leading Korean public-private partnership comprising 10 maritime organizations has reached a major milestone in the development of international saf...",
-   "source": "Maritime Executive",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Oil Tanker On Fire After Hitting Mine In Hormuz",
-   "link": "https://gcaptain.com/oil-tanker-on-fire-after-hitting-mine-in-hormuz/",
-   "published": "2026-11-14T14:41:03+00:00",
-   "summary": "Nov 14 (Reuters) – Iran’s navy said an oil tanker caught fire on Saturday morning after hitting a naval mine in the eastern Strait of Hormuz, Iranian state media reported. Reuters could not immediately...",
-   "source": "gCaptain",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Bulker Hits Bridge Near Philadelphia",
-   "link": "https://maritime-executive.com/article/bulker-hits-bridge-near-philadelphia",
-   "published": "2026-11-14T07:40:00+00:00",
-   "summary": "On Thursday, a foreign-flagged bulker hit a bridge on the Delaware River, forcing a rush-hour closure for inspections. On Thursday afternoon, the bulk...",
-   "source": "Maritime Executive",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Wallem Group Appoints Apostolos Poulovassilis to Lead Greek Expansion",
-   "link": "https://maritime-executive.com/article/wallem-group-appoints-apostolos-poulovassilis-to-lead-greek-expansion",
-   "published": "2026-11-14T04:37:00+00:00",
-   "summary": "Wallem Group, a leading global maritime partner, is pleased to announce the appointment of Apostolos Poulovassilis as General Manager, Ship Management...",
-   "source": "Maritime Executive",
    "kind": "market",
    "nordic": false
   }
