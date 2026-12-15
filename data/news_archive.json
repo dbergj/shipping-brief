@@ -92,6 +92,45 @@
    "nordic": true
   },
   {
+   "title": "Wallenius Wilhelmsen secures future capacity through strategic fleet transactions",
+   "link": "https://newsweb.oslobors.no/message/688964",
+   "published": "2026-12-15T07:00:00+00:00",
+   "source": "Oslo Børs",
+   "ticker": "WAWI",
+   "company": "Wallenius Wilhelmsen ASA",
+   "category": "Press release",
+   "kind": "company",
+   "routine": false,
+   "rank": 2,
+   "nordic": true
+  },
+  {
+   "title": "Financial calendar",
+   "link": "https://newsweb.oslobors.no/message/688959",
+   "published": "2026-12-15T05:10:12+00:00",
+   "source": "Oslo Børs",
+   "ticker": "BWLPG",
+   "company": "BW LPG Limited",
+   "category": "Regulated information",
+   "kind": "company",
+   "routine": false,
+   "rank": 2,
+   "nordic": true
+  },
+  {
+   "title": "Financial calendar",
+   "link": "https://newsweb.oslobors.no/message/688958",
+   "published": "2026-12-15T05:07:06+00:00",
+   "source": "Oslo Børs",
+   "ticker": "BWLPG",
+   "company": "BW LPG Limited",
+   "category": "Regulated information",
+   "kind": "company",
+   "routine": false,
+   "rank": 2,
+   "nordic": true
+  },
+  {
    "title": "Kinetics LNG Holdings Limited - Release of Funds",
    "link": "https://newsweb.oslobors.no/message/688836",
    "published": "2026-12-14T07:01:55+00:00",
@@ -1429,6 +1468,222 @@
    "nordic": false
   },
   {
+   "title": "Kogas reports slightly lower gas sales in November",
+   "link": "https://lngprime.com/asia/kogas-reports-slightly-lower-gas-sales-in-november/201579/",
+   "published": "2026-12-15T10:27:38+00:00",
+   "summary": "South Korean LNG importer Kogas said its gas sales fell 0.5 percent in November compared with last year.",
+   "source": "LNG Prime",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Comninos’ Target Marine eyes up to 10 newbuilds in China",
+   "link": "https://splash247.com/comninos-target-marine-eyes-up-to-10-newbuilds-in-china/",
+   "published": "2026-12-15T10:22:35+00:00",
+   "summary": "Greek shipowner Anthony Comninos is making a fresh move into the newbuilding market, with his Target Marine linked to a programme spanning up to 10 bulkers and containerships in China. Shipping industry sources have identified the Piraeus-based outfit behind an order for two kamsarmax bulkers at Hengli Heavy Industries, with options for another four. The …",
+   "source": "Splash247",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Airbus taps Zephyr & Boree for wind-assisted roro newbuild",
+   "link": "https://splash247.com/airbus-taps-zephyr-boree-for-wind-assisted-roro-newbuild/",
+   "published": "2026-12-15T10:16:58+00:00",
+   "summary": "French shipowner Zephyr & Boree has secured a contract with European aircraft manufacturing giant Airbus to build and operate a wind-assisted roro vessel for its Mediterranean supply chain. The Lorient-based company emerged successful from an international tender and will oversee the design, financing, construction and operation of the ship, which is scheduled to enter service …",
+   "source": "Splash247",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Greece’s Y/Knot expands dry bulk interests with handysize pair",
+   "link": "https://splash247.com/greeces-y-knot-expands-dry-bulk-interests-with-handysize-pair/",
+   "published": "2026-12-15T10:12:40+00:00",
+   "summary": "Athens-listed Y/Knot Invest is expanding its dry bulk portfolio through two related-party acquisitions worth a combined $11.8m, with payment deferred until next year unless the ships are sold earlier. The Greek investment outfit’s board on Monday authorised its maritime subsidiary to acquire controlling interests in two companies owning 2010-built handysize bulkers. The first transaction involves …",
+   "source": "Splash247",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Shearwater sends seismic vessel back to Pelotas Basin",
+   "link": "https://splash247.com/shearwater-sends-seismic-vessel-back-to-pelotas-basin/",
+   "published": "2026-12-15T10:00:00+00:00",
+   "summary": "Norwegian offshore seismic player Shearwater GeoServices has launched the fourth season of its multi-client 3D seismic acquisition programme in the Pelotas Basin offshore Brazil. The survey, carried out in partnership with Australian seismic data specialist Searcher, will see the SW Empress acquire more than 3,800 sq km of wide-tow 3D seismic data. Operations are scheduled …",
+   "source": "Splash247",
+   "kind": "market",
+   "nordic": true
+  },
+  {
+   "title": "Hazardous container removed from Maersk ship in LA port",
+   "link": "",
+   "published": "2026-12-15T09:55:53+00:00",
+   "summary": "Crew evacuated and exclusion zone put in place around the Maersk Yosemite after methyl bromide release in Port of Los Angeles",
+   "source": "Seatrade Maritime",
+   "kind": "market",
+   "nordic": true
+  },
+  {
+   "title": "Panama sees 10.7% y-o-y dip in November marine fuel sales",
+   "link": "https://ship.energy/energy/panama-sees-10-7-y-o-y-dip-in-november-marine-fuel-sales/",
+   "published": "2026-12-15T09:42:40+00:00",
+   "summary": "The 398,320 metric tonnes (mt) of marine fuel sold in Panama last month marked a 10.7% decrease on the 445,859 mt sold in November 2025. Last month’s total was also down on the 431,971 mt sold in October, data published by the Panama Maritime Authority (AMP) shows. Sales of very low sulphur fuel oil (VLSFO), which accounts for around two thirds of bunker sales in Panama, totalled 253,352 mt. This was down on the 301,",
+   "source": "Bunkerspot",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Cavotec inks shore power deal for European container terminal",
+   "link": "https://ship.energy/technology/cavotec-inks-shore-power-deal-for-european-container-terminal/",
+   "published": "2026-12-15T09:40:48+00:00",
+   "summary": "Cavotec has announced today (15 December) that it has signed an order valued at €3-5 million for the supply of shore power systems to a container terminal at a major European port. The company did not disclose the name of the port or the customer, but did confirm that the customer is ‘a global technology company to which Cavotec has previously delivered shore power systems’ The order covers a number of Cavotec PowerE",
+   "source": "Bunkerspot",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "LNG Tanker Hit in Hormuz as Iran Reports Two Tanker Mine Strikes",
+   "link": "https://www.marinelink.com/news/lng-tanker-hit-hormuz-iran-reports-two-545066",
+   "published": "2026-12-15T09:37:12+00:00",
+   "summary": "An outbound liquefied natural gas tanker was struck by an unidentified projectile in the Strait of Hormuz on December 14, sparking a fire in its engine room, the United Kingdom Maritime Trade Operations said on Tuesday.The incident occurred 11 nautical miles west of Oman's Khasab…",
+   "source": "MarineLink",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Fifty shades of ammonia",
+   "link": "https://splash247.com/fifty-shades-of-ammonia/",
+   "published": "2026-12-15T09:27:45+00:00",
+   "summary": "As ammonia-powered ships enter service, competing emissions regulations and industrial demand for renewable ammonia complicate shipping’s decarbonisation ambitions. Alex Byelyavtsev reports. On an ammonia carrier the bunker and the cargo can be the same tank. That is why the first dual-fuel ammonia engines went into gas carriers before the rest of the fleet. The hose …",
+   "source": "Splash247",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Who pays when a ship refuses to enter a war zone?",
+   "link": "https://splash247.com/who-pays-when-a-ship-refuses-to-enter-a-war-zone/",
+   "published": "2026-12-15T09:18:00+00:00",
+   "summary": "A recent Black Sea arbitration award provides timely guidance for owners and charterers navigating the contractual complexities of the Gulf conflict. Captain A K Srivastava, a maritime arbitrator, explains. The hostilities in the Persian Gulf, which commenced on February 28, have created significant legal and commercial challenges for shipowners and charterers. A major issue is …",
+   "source": "Splash247",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Equinor Delays Visund Platform Restart Until Late January",
+   "link": "https://www.marinelink.com/news/equinor-delays-visund-platform-restart-545063",
+   "published": "2026-12-15T08:47:50+00:00",
+   "summary": "Equinor has extended an outage at its Visund gas and oil platform in the Norwegian North Sea by over three weeks to January 26 as work to repair damage from a fire is taking longer than expected, it said on Monday.Production at Visund shut on November 4 following a fire in an electrical system, with",
+   "source": "MarineLink",
+   "kind": "market",
+   "nordic": true
+  },
+  {
+   "title": "When neighbours fall out, ships sail further – India–Canada CEPA",
+   "link": "",
+   "published": "2026-12-15T08:31:39+00:00",
+   "summary": "The Trump administration’s tariff war with Canada has led the US’ northern neighbour seek trade relations further afield",
+   "source": "Seatrade Maritime",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Singapore LNG bunkering volumes down in November",
+   "link": "https://lngprime.com/asia/singapore-lng-bunkering-volumes-down-in-november/201556/",
+   "published": "2026-12-15T07:54:39+00:00",
+   "summary": "Singapore’s monthly LNG bunkering sales decreased in November compared with the same month last year and were the lowest monthly volumes this year, according to the Maritime and Port Authority of Singapore.",
+   "source": "LNG Prime",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Second Nakilat LNG carrier struck in Strait of Hormuz",
+   "link": "",
+   "published": "2026-12-15T07:00:33+00:00",
+   "summary": "The attack on a Nakilat and Teekay jv LNG carrier is the sixth on commercial shipping has been confirmed in the Strait of Hormuz in four-day period",
+   "source": "Seatrade Maritime",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Nakilat’s LNG carrier damaged in Hormuz attack",
+   "link": "https://lngprime.com/vessels/nakilats-lng-carrier-damaged-in-hormuz-attack/201541/",
+   "published": "2026-12-15T06:30:14+00:00",
+   "summary": "Qatari LNG shipping giant Nakilat confirmed that its jointly-owned 217,000-cbm Q-Flex LNG carrier, Al Kharsaah, was hit by an unidentified object while transiting the Strait of Hormuz on Monday. “None of the crew members onboard were injured and assessment of any potential pollution or environmental impact remains ongoing,” Nakilat said in a statement on tuesday. […]",
+   "source": "LNG Prime",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Maurel & Prom seals gas supply deal for Tanzanian small-scale LNG plant",
+   "link": "https://lngprime.com/africa/maurel-prom-seals-gas-supply-deal-for-tanzanian-small-scale-lng-plant/201570/",
+   "published": "2026-12-15T06:20:30+00:00",
+   "summary": "Paris-based Maurel & Prom said that its joint venture with state-run Tanzania Petroleum Development Corporation has signed an additional gas supply agreement with Auyan Green Energy East Africa for the latter's mini LNG project in Mtwara.",
+   "source": "LNG Prime",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Inspectors Find Nearly 800 Safety Deficiencies at HD Hyundai's Shipyards",
+   "link": "https://maritime-executive.com/article/inspectors-find-nearly-800-safety-deficiencies-at-hd-hyundai-s-shipyards",
+   "published": "2026-12-15T03:53:00+00:00",
+   "summary": "After a run of fatal accidents at HD Hyundai Heavy Industries this year, South Korea's labor ministry carried out inspections at the company's yards,...",
+   "source": "Maritime Executive",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Proven compliance must count in ship recycling",
+   "link": "",
+   "published": "2026-12-15T03:48:54+00:00",
+   "summary": "Ship recyclers cannot be expected to invest millions in higher standards without confidence that proven compliance will be recognised argues Wirana Shipping",
+   "source": "Seatrade Maritime",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "The maritime legal playbook for a volatile world",
+   "link": "",
+   "published": "2026-12-15T02:35:03+00:00",
+   "summary": "Geopolitical upheaval can turn a profitable voyage into a contractual and payment headache",
+   "source": "Seatrade Maritime",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Product Tanker Burns After Suspected Drone-Boat Attack in Strait of Hormuz",
+   "link": "https://maritime-executive.com/article/product-tanker-burns-after-suspected-drone-boat-attack-in-strait-of-hormuz",
+   "published": "2026-12-15T02:10:00+00:00",
+   "summary": "Iran's anti-shipping campaign in the Strait of Hormuz appears to have claimed another vessel, this time the Acers, a product tanker that was previousl...",
+   "source": "Maritime Executive",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Wartsila Sets Out Four Trends Shaping Shipping Decisions in 2027",
+   "link": "https://maritime-executive.com/article/wartsila-sets-out-four-trends-shaping-shipping-decisions-in-2027",
+   "published": "2026-12-15T01:11:36+00:00",
+   "summary": "Shipowners entering 2027 are moving away from waiting for certainty on fuels, regulation and technology, and towards investments that deliver value re...",
+   "source": "Maritime Executive",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Two Indian Scrap Yards Win EU Approval After Controversial Debate",
+   "link": "https://maritime-executive.com/article/two-indian-scrap-yards-win-eu-approval-after-controversial-debate",
+   "published": "2026-12-15T00:59:46+00:00",
+   "summary": "The Member States of the European Union voted on Friday, December 11, to accept the proposed revision to the approved list of ship recyclers, which fo...",
+   "source": "Maritime Executive",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "States Sue to Vacate Federal Deal to Buy Back RWE’s Offshore Wind Leases",
+   "link": "https://maritime-executive.com/article/states-sue-to-vacate-federal-deal-to-buy-back-rwe-s-offshore-wind-leases",
+   "published": "2026-12-15T00:13:20+00:00",
+   "summary": "A coalition of seven East Coast states filed a lawsuit on Monday, December 14, against the Trump administration seeking to vacate the deal to buy back...",
+   "source": "Maritime Executive",
+   "kind": "market",
+   "nordic": false
+  },
+  {
    "title": "Royal Caribbean Orders Two More Ultra-Large Icon Class Cruise Ships",
    "link": "https://maritime-executive.com/article/royal-caribbean-orders-two-more-ultra-large-icon-class-cruise-ships",
    "published": "2026-12-14T22:01:13+00:00",
@@ -1630,7 +1885,7 @@
    "title": "Singapore bunker sales dip in November as port records month-on-month reduction in vessel arrivals",
    "link": "https://ship.energy/information/singapore-bunker-sales-dip-in-november-as-port-records-month-on-month-reduction-in-vessel-arrivals/",
    "published": "2026-12-14T16:59:51+00:00",
-   "summary": "Total bunker sales at the Port of Singapore dipped in November as fewer vessels arrived at the port, according to preliminary figures released by the Maritime and Port Authority of Singapore (MPA). According to MPA data, bunker sales were down 6.5% month-on-month, from 5,318,400 mt in October to 4,970,500 mt in November. Vessel arrivals fell 4.7%, from 12,301 to 11,725, and the gross tonnage of arriving vessels fell ",
+   "summary": "Total bunker sales at the Port of Singapore dipped in November as fewer vessels arrived at the port, according to preliminary figures released by the Maritime and Port Authority of Singapore (MPA). According to MPA data, bunker sales were down 6.5% month-on-month, from 5,318,400 mt in October to 4,970,500 mt in November. However, total bunker sales for January to November reached 52,796,700 mt, up 2.3% on the 51,624,",
    "source": "Bunkerspot",
    "kind": "market",
    "nordic": false
@@ -12522,42 +12777,6 @@
    "published": "2026-11-15T16:02:22+00:00",
    "summary": "The captain and crew of the American Heritage, along with tugboat operators and first responders who rushed to the scene, are being hailed as heroes following Friday’s dramatic collision on...",
    "source": "gCaptain",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Jones Act waiver gets another 90-day lifeline",
-   "link": "",
-   "published": "2026-11-15T05:18:02+00:00",
-   "summary": "Intended as a short-term response to Iran war energy disruptions, the pause has now stretched past 230 days",
-   "source": "Seatrade Maritime",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Los Angeles port chief confident amid ongoing strike threat",
-   "link": "",
-   "published": "2026-11-15T05:14:46+00:00",
-   "summary": "Executive Director Gene Seroka anticipates peaceful contract resolution as gateway logs fifth straight month of record container volume.",
-   "source": "Seatrade Maritime",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "South Africa’s Auto Industry Threatened By Worsening Port Delays",
-   "link": "https://gcaptain.com/south-africas-auto-industry-threatened-by-worsening-port-delays/",
-   "published": "2026-11-15T03:48:26+00:00",
-   "summary": "By Matthew Hill and Alexander Parker Nov 14, 2026 (Bloomberg) –Severe delays at South Africa’s biggest container terminal in the port city of Durban are threatening the nation’s auto industry, already under...",
-   "source": "gCaptain",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "US court orders arrest of tanker after New Orleans cruise ship collision",
-   "link": "https://splash247.com/us-court-orders-arrest-of-tanker-after-new-orleans-cruise-ship-collision/",
-   "published": "2026-11-15T01:06:11+00:00",
-   "summary": "A US federal court has authorised the arrest of the tanker Atlantic Asphalt after the Port of New Orleans launched legal action seeking more than $1m in damages following the collision that sank American Cruise Lines’ American Heritage. The Board of Commissioners of the Port of New Orleans filed the lawsuit in the Eastern District …",
-   "source": "Splash247",
    "kind": "market",
    "nordic": false
   }
