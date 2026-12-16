@@ -92,6 +92,19 @@
    "nordic": true
   },
   {
+   "title": "HAFNIA LIMITED: Ex dividend on the Oslo Stock Exchange tomorrow",
+   "link": "https://newsweb.oslobors.no/message/689181",
+   "published": "2026-12-16T16:55:06+00:00",
+   "source": "Oslo Børs",
+   "ticker": "HAFNI",
+   "company": "Hafnia Limited",
+   "category": "Regulated information",
+   "kind": "company",
+   "routine": false,
+   "rank": 2,
+   "nordic": true
+  },
+  {
    "title": "Golar LNG closes $960 million FLNG Hilli refinancing",
    "link": "https://newsweb.oslobors.no/message/689155",
    "published": "2026-12-16T13:32:11+00:00",
@@ -1463,6 +1476,195 @@
    "published": "2027-03-16T15:00:00+00:00",
    "summary": "",
    "source": "Seatrade Maritime",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Celebrity Cruises Orders 2+4 for a New Class of Large Cruise Ships",
+   "link": "https://maritime-executive.com/article/celebrity-cruises-orders-2-4-for-a-new-class-of-large-cruise-ships",
+   "published": "2026-12-16T20:47:43+00:00",
+   "summary": "Royal Caribbean Group continues to push forward with its big ship strategy for its cruise lines, announcing its second major order this week. The grou...",
+   "source": "Maritime Executive",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Truflo Marine, Babock Sign MOU to Enhance Support for Fleet Availability",
+   "link": "https://www.marinelink.com/news/truflo-marine-babock-sign-mou-enhance-545145",
+   "published": "2026-12-16T20:12:00+00:00",
+   "summary": "Truflo Marine, a Fairbanks Morse Defense (FMD) company, and Babcock International Group (Babcock) announced the signing of a Memorandum of Understanding (MOU) establishing a framework for strategic collaboration to strengthen naval supply chains…",
+   "source": "MarineLink",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Suriname Coast Guard Rescues Drug Smugglers Left Adrift for 20 Days",
+   "link": "https://maritime-executive.com/article/suriname-coast-guard-rescues-drug-smugglers-left-adrift-for-20-days",
+   "published": "2026-12-16T20:00:00+00:00",
+   "summary": "Maritime smuggling is a high-risk operation, and not just because of the possibility of interdiction. The vessels used are often of artisanal construc...",
+   "source": "Maritime Executive",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Oil Prices Rise More Than 3% After Surprise US Crude Draw, Tanker Attacks",
+   "link": "https://www.marinelink.com/news/oil-prices-rise-surprise-us-crude-draw-545144",
+   "published": "2026-12-16T19:55:06+00:00",
+   "summary": "Oil prices rose more than 3% on Wednesday after a surprise draw in US crude inventories and fresh attacks on tankers in the Gulf, though concerns over weakening demand and oversupply capped gains.Brent crude futures rose $3.06, or 3.7%, to $86.23 a barrel at 12:55 p.m.",
+   "source": "MarineLink",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Iran Announces \"New Phase of Management\" As Four Tankers Burn in Hormuz",
+   "link": "https://www.marinelink.com/news/iran-announces-new-phase-management-four-545143",
+   "published": "2026-12-16T19:51:54+00:00",
+   "summary": "Iran's Revolutionary Guards Navy said in a statement on Wednesday that four oil tankers were on fire in the strategic Strait of Hormuz, declaring a \"new phase of management\" of the waterway.Reuters could not independently verify the report.",
+   "source": "MarineLink",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Italy Considers Shipyards, Ports to Host Nuclear Reactors",
+   "link": "https://www.marinelink.com/news/italy-considers-shipyards-ports-host-545142",
+   "published": "2026-12-16T19:51:10+00:00",
+   "summary": "Ports with shipyards and large industrial zones could be among locations chosen to host new nuclear reactors as Italy aims to revive atomic power generation after nearly four decades, Energy Minister Gilberto Pichetto Fratin told Reuters on…",
+   "source": "MarineLink",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Op-Ed: Has Shipping Become Too Transactional?",
+   "link": "https://maritime-executive.com/article/has-shipping-become-too-transactional",
+   "published": "2026-12-16T19:39:00+00:00",
+   "summary": "Shipping has become increasingly focused on measuring performance, controlling costs and fulfilling contractual obligations. These things are essentia...",
+   "source": "Maritime Executive",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Tanker Sinks With Four Seafarers Missing After Attack in the Red Sea",
+   "link": "https://maritime-executive.com/article/tanker-sinks-after-attack-in-the-red-sea",
+   "published": "2026-12-16T19:21:11+00:00",
+   "summary": "UK Maritime Trade Operations received a confirmed report on Wednesday, December 16, that a tanker went down after being attacked in the Red Sea. While...",
+   "source": "Maritime Executive",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Mark O'Neil Launches Argus Maritime Advisors",
+   "link": "https://maritime-executive.com/article/mark-oneil-launches-argus-maritime-advisors",
+   "published": "2026-12-16T19:10:00+00:00",
+   "summary": "Shipping industry heavyweight Mark O'Neil has announced his much-awaited return with the launch of Argus Maritime Advisors, an independent internation...",
+   "source": "Maritime Executive",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Georgia Ports Orders Four More Giant Cranes for Savannah’s Ocean Terminal",
+   "link": "https://gcaptain.com/georgia-ports-orders-four-more-giant-cranes-for-savannahs-ocean-terminal/",
+   "published": "2026-12-16T19:09:37+00:00",
+   "summary": "Georgia Ports Authority has ordered four additional electric ship-to-shore cranes from Finland’s Konecranes for Savannah’s Ocean Terminal, expanding its ability to work large containerships as a $1.6 billion redevelopment moves...",
+   "source": "gCaptain",
+   "kind": "market",
+   "nordic": true
+  },
+  {
+   "title": "UK Vows to Keep Smyrtos Detained to Raise Cost of Russian Oil Trade",
+   "link": "https://gcaptain.com/uk-vows-to-keep-smyrtos-detained-to-raise-cost-of-russian-oil-trade/",
+   "published": "2026-12-16T18:46:02+00:00",
+   "summary": "Britain will continue holding the shadow fleet tanker Smyrtos, Transport Secretary Heidi Alexander said, estimating that six months of detention have cost its owners £24 million in lost earnings. In a written...",
+   "source": "gCaptain",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "U.S. Center for Maritime Innovation Convenes Regulators and Stakeholders to Derisk Approval Pathways for Maritime Advanced Nuclear Applications",
+   "link": "https://gcaptain.com/u-s-center-for-maritime-innovation-convenes-regulators-and-stakeholders-to-derisk-approval-pathways-for-maritime-advanced-nuclear-applications/",
+   "published": "2026-12-16T18:18:49+00:00",
+   "summary": "From November 17–19, the Maritime Administration through the U.S. Center for Maritime Innovation (USCMI) held an Interactive Exercise to Derisk Regulatory Approval Pathways for Maritime Advanced Nuclear Applications. The three-day event...",
+   "source": "gCaptain",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Hellenic Maritime Club Hamburg’s “Navigating the Future: Maritime Summit 2026” concludes successfully",
+   "link": "https://www.hellenicshippingnews.com/hellenic-maritime-club-hamburgs-navigating-the-future-maritime-summit-2026-concludes-successfully/",
+   "published": "2026-12-16T18:00:59+00:00",
+   "summary": "The “Navigating the Future: Maritime Summit 2026”, organised by the Hellenic Maritime Club Hamburg at the long-established Hafen-Klub Hamburg, was held with great success. The event brought together representatives of the shipping industry, institutions and companies from Greece and Germany. The organisers were particularly honoured by the attendance and address of the Consul General of ...",
+   "source": "Hellenic Shipping News",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Golar LNG closes $960 million FLNG Hilli refinancing",
+   "link": "https://www.hellenicshippingnews.com/golar-lng-closes-960-million-flng-hilli-refinancing/",
+   "published": "2026-12-16T18:00:57+00:00",
+   "summary": "Golar LNG Limited (“Golar”) is pleased to announce the successful closing of its $960 million refinancing of FLNG Hilli through an amendment and extension of its existing sale and leaseback facility with an affiliate of CSSC (Hong Kong) Shipping Company Limited (“CSSC”). The amended facility will increase the existing financing facility to $960 million, with ...",
+   "source": "Hellenic Shipping News",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Wan Hai Lines Launches New CI8 Service, Strengthening Maritime Connectivity Between Asia and India",
+   "link": "https://www.hellenicshippingnews.com/wan-hai-lines-launches-new-ci8-service-strengthening-maritime-connectivity-between-asia-and-india/",
+   "published": "2026-12-16T18:00:55+00:00",
+   "summary": "Wan Hai Lines continues to expand its presence in the Indian market with the official launch of its new CI8 service, further strengthening maritime connectivity between Asia and India’s west coast. To celebrate the launch of the new service, Wan Hai hosted an inaugural ceremony at Mundra Port, India, on December 16, bringing together key ...",
+   "source": "Hellenic Shipping News",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Bidding Announcement of 15777t Semi-submersible Drilling Unit “SS AMAZONIA”/New",
+   "link": "https://www.hellenicshippingnews.com/bidding-announcement-of-15777t-semi-submersible-drilling-unit-ss-amazonia-new/",
+   "published": "2026-12-16T18:00:53+00:00",
+   "summary": "Entrusted by the Seller, our company (the “Bidding Company “) is scheduled to conduct an online public auction on the Shipbid website (www.shipbid.net) from 16:00 to 16:30 on December 22nd, 2026 (“Auction Day”), which is hereby announced as follows: 1. Auction Target: Vessel Name: SS AMAZONIA IMO No.: 8770912; Vessel Type: Offshore semi-submersible unit Drilling; ...",
+   "source": "Hellenic Shipping News",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "WinGD and Mitsui E&S DU Co strengthen cooperation under new licence agreement",
+   "link": "https://www.hellenicshippingnews.com/wingd-and-mitsui-es-du-co-strengthen-cooperation-under-new-licence-agreement/",
+   "published": "2026-12-16T18:00:51+00:00",
+   "summary": "Swiss marine power company WinGD has signed a new licence agreement with Japanese engine builder Mitsui Engineering & Shipbuilding DU Co., Ltd. (MESDU) that will see the companies working closer than ever to deliver WinGD’s range of fuel-flexible engines. Building on a relationship dating back to 1948, the agreement strengthens a partnership that has led ...",
+   "source": "Hellenic Shipping News",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Tanker Sinks After Attack Off Djibouti, Multiple Casualties Reported",
+   "link": "https://gcaptain.com/tanker-sinks-after-attack-off-djibouti-multiple-casualties-reported/",
+   "published": "2026-12-16T17:29:11+00:00",
+   "summary": "A tanker sank after being struck by an unidentified projectile off Djibouti on Wednesday, with multiple casualties reported, the United Kingdom Maritime Trade Operations (UKMTO) said. UKMTO said a verified...",
+   "source": "gCaptain",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Peterson Energies awarded contract to provide bunkering services for OranjeWind SOV",
+   "link": "https://ship.energy/energy/peterson-energies-awarded-contract-to-provide-bunkering-services-for-oranjewind-sov/",
+   "published": "2026-12-16T17:14:43+00:00",
+   "summary": "Netherlands-based Peterson Energies has announced it has secured a multi-year agreement to provide marine fuel supply services for a Service Operations Vessel (SOV) during the operations and maintenance (O&M) phase of the OranjeWind offshore wind farm in the North Sea. Services included in the contract include marine gas oil, marine urea and bunker operations, Den Helder-headquartered Peterson Energies said in a soci",
+   "source": "Bunkerspot",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Italy’s Shipyard Ports Seen as Natural Sites for Nuclear Reactors, Minister Says",
+   "link": "https://gcaptain.com/italys-shipyard-ports-seen-as-natural-sites-for-nuclear-reactors-minister-says/",
+   "published": "2026-12-16T17:06:53+00:00",
+   "summary": "Ports with shipyards and large industrial zones could be among locations chosen to host new nuclear reactors as Italy aims to revive atomic power generation after nearly four decades, Energy Minister Gilberto Pichetto Fratin told Reuters on Wednesday.",
+   "source": "gCaptain",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "TotalEnergies, Sembcorp Plan Singapore LNG Bunkering Venture With New Vessel",
+   "link": "https://gcaptain.com/totalenergies-sembcorp-plan-singapore-lng-bunkering-venture-with-new-vessel/",
+   "published": "2026-12-16T17:05:18+00:00",
+   "summary": "TotalEnergies and Sembcorp Fuels have agreed to establish a 50:50 LNG bunkering joint venture in Singapore, with a new 18,600-cubic-meter bunker vessel scheduled to begin operating in January 2027. The...",
+   "source": "gCaptain",
    "kind": "market",
    "nordic": false
   },
@@ -12776,114 +12978,6 @@
    "published": "2026-11-16T21:46:08+00:00",
    "summary": "With three shipbuilding facilities, 1,300 employees and a diversified orderbook extending into the next decade, Eastern Shipbuilding Group (ESG) is well positioned to benefit from renewed investment in America's maritime industrial base. CEO Joey D'Isernia discusses the company's growth…",
    "source": "MarineLink",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Learning from Maritime History: The Hanseatic League",
-   "link": "https://www.marinelink.com/news/learning-maritime-history-hanseatic-544395",
-   "published": "2026-11-16T21:26:10+00:00",
-   "summary": "I remember a quick reference to the Hanseatic League in my Dutch history classes, but I did not learn much more about it until I came across another reference in a university class in the United States. Since then, I often think about the Hanseatic…",
-   "source": "MarineLink",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Cargo Ship Capsizes Off Bulgaria After Reported Sea Drone Attack",
-   "link": "https://gcaptain.com/cargo-ship-capsizes-off-bulgaria-after-reported-sea-drone-attack/",
-   "published": "2026-11-16T20:36:56+00:00",
-   "summary": "A Somali-flagged cargo ship carrying nearly 3,000 metric tons of wheat capsized off Bulgaria on Monday after what crew members described as an attack by two sea drones, marking the...",
-   "source": "gCaptain",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Hong Kong’s shipowner dynasties face the succession test",
-   "link": "https://splash247.com/hong-kongs-shipowner-dynasties-face-the-succession-test/",
-   "published": "2026-11-16T20:28:00+00:00",
-   "summary": "The city’s great shipping families have survived every imaginable market shock. Keeping the next generation – and its capital – anchored in Hong Kong may prove a different challenge. The latest chapter from our brand new Hong Kong magazine, which is being distributed across the city’s maritime week. Three sets of initials still define Hong …",
-   "source": "Splash247",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "The East India company without a charter",
-   "link": "https://splash247.com/the-east-india-company-without-a-charter/",
-   "published": "2026-11-16T20:00:00+00:00",
-   "summary": "Carriers and port groups are rebuilding the oldest form of trade finance – financing the cargo they carry. Sergey Belskiy from Metal Supply Experts follows the money from Venice to DP World and asks who pays. In July 2025, DP World reported that its finance arm had financed more than $1 billion of trade. Behind …",
-   "source": "Splash247",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Armed Skiff Approaches Tanker Far Out in Arabian Sea",
-   "link": "https://gcaptain.com/armed-skiff-approaches-tanker-far-out-in-arabian-sea/",
-   "published": "2026-11-16T19:05:57+00:00",
-   "summary": "A commercial tanker reported being approached by a small boat carrying four armed men in the Arabian Sea on Monday, raising fresh concerns about piracy activity in waters off the...",
-   "source": "gCaptain",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Oil Prices Fall Alongside Recovering Middle East Exports",
-   "link": "https://www.marinelink.com/news/oil-prices-fall-alongside-recovering-544391",
-   "published": "2026-11-16T19:00:12+00:00",
-   "summary": "Oil prices fell more than 1% on Monday as signs of recovering oil flows through the Strait of Hormuz reinforced expectations of surplus supply, though fresh tanker incidents underscored risks to Middle East exports.Brent crude futures were down $1.67, or 1.74%, at $94.17 a barrel by 1410 GMT.",
-   "source": "MarineLink",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Crew Rescued From Capesized Wheat Vessel in Black Sea",
-   "link": "https://www.marinelink.com/news/crew-rescued-capesized-wheat-vessel-black-544390",
-   "published": "2026-11-16T18:58:10+00:00",
-   "summary": "Bulgaria safely evacuated the crew of a cargo ship carrying 3,000 metric tons of wheat that capsized in its exclusive economic zone in the Black Sea, its transport ministry said on Monday.Bulgaria received a distress signal early on Monday, indicating the Somali-flagged ship that was sailing from Ro",
-   "source": "MarineLink",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "The Oil Market Is Brimming With Crude Despite Tanker Attacks",
-   "link": "https://gcaptain.com/the-oil-market-is-brimming-with-crude-despite-tanker-attacks/",
-   "published": "2026-11-16T18:45:55+00:00",
-   "summary": "More than eight months into the Iran war, smoke continues to billow from oil tankers as Tehran presses ahead with repeated attacks near the Strait of Hormuz.",
-   "source": "gCaptain",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Suez Canal Return Won’t Resolve Global Shipping Congestion, DHL Warns",
-   "link": "https://gcaptain.com/suez-canal-return-wont-resolve-global-shipping-congestion-dhl-warns/",
-   "published": "2026-11-16T18:42:24+00:00",
-   "summary": "The gradual return of container shipping services to the Suez Canal is expected to release vessel capacity absorbed by lengthy diversions around Africa, but persistent port congestion and major network...",
-   "source": "gCaptain",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Greek shipowners put Brussels on the spot over IMO deadlock",
-   "link": "https://splash247.com/greek-shipowners-put-brussels-on-the-spot-over-imo-deadlock/",
-   "published": "2026-11-16T17:53:16+00:00",
-   "summary": "Greek shipowners have launched a fresh attack on Brussels ahead of the next round of international shipping emissions negotiations, accusing the European Union of putting its own regulatory interests ahead of a global agreement. Union of Greek Shipowners president Melina Travlos warned on Monday that the EU’s unwillingness to compromise risks pushing the International Maritime …",
-   "source": "Splash247",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "UK Government launches consultation on a national maritime fuel regulation",
-   "link": "https://ship.energy/information/uk-government-launches-consultation-on-a-national-maritime-fuel-regulation/",
-   "published": "2026-11-16T17:07:59+00:00",
-   "summary": "The UK Government has announced today (16 November) that it has begun the process of canvassing stakeholder views on potential ‘design choices’ for a future maritime fuel regulation to reduce shipping’s greenhouse gas emissions, which will meet a key commitment in the UK’s Maritime Decarbonisation Strategy (MDS). As currently proposed, the fuel regulation would require ships to reduce the GHG emissions intensity of t",
-   "source": "Bunkerspot",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Canadian government investing CAD 200 million in BC net zero LNG export facility",
-   "link": "https://ship.energy/energy/canadian-government-investing-cad-200-million-in-bc-net-zero-lng-export-facility/",
-   "published": "2026-11-16T16:39:31+00:00",
-   "summary": "Canada’s Minister of Energy and Natural Resources, Tim Hodgson, has announced a CAD 200 million investment in Woodfibre LNG, said to be the world’s first net zero LNG export facility. The project, which is being constructed on the historical site of Swiy̓át, a Sḵwx̱wú7mesh Úxwumixw (Squamish Nation) village, in Nexwnéwu7ts Átlḵ’a7tsem (Howe Sound), British Columbia, is now under construction and was originally design",
-   "source": "Bunkerspot",
    "kind": "market",
    "nordic": false
   }

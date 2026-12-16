@@ -1,15 +1,15 @@
 {
  "date": "2026-12-16",
  "values": {
-  "brent": 85.32,
-  "wti": 77.8,
-  "ttf": 65.0,
-  "henry_hub": 3.934,
+  "brent": 86.57,
+  "wti": 78.81,
+  "ttf": 70.2,
+  "henry_hub": 3.927,
   "coal_api2": 134.05,
-  "gasoil": 3.1998,
-  "gasoline": 2.3796,
-  "bdry": 13.89,
-  "bwet": 626.02,
+  "gasoil": 3.265,
+  "gasoline": 2.4174,
+  "bdry": 14.08,
+  "bwet": 629.0,
   "bci": 5318.0,
   "bpi": 2473.0,
   "bsi": 1942.0,
@@ -18,7 +18,7 @@
   "vlsfo_rott": 655.0,
   "vlsfo_fuj": 799.5,
   "vlsfo_hou": 733.5,
-  "refining_margin": 49.07,
-  "brent_wti_spread": 7.52
+  "refining_margin": 50.56,
+  "brent_wti_spread": 7.76
  }
 }
