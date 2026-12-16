@@ -92,6 +92,32 @@
    "nordic": true
   },
   {
+   "title": "Golar LNG closes $960 million FLNG Hilli refinancing",
+   "link": "https://newsweb.oslobors.no/message/689155",
+   "published": "2026-12-16T13:32:11+00:00",
+   "source": "Oslo Børs",
+   "ticker": "GLNG",
+   "company": "Golar LNG Limited",
+   "category": "Regulated information",
+   "kind": "company",
+   "routine": false,
+   "rank": 2,
+   "nordic": true
+  },
+  {
+   "title": "Golar LNG closes $960 million FLNG Hilli refinancing",
+   "link": "https://newsweb.oslobors.no/message/689154",
+   "published": "2026-12-16T13:31:16+00:00",
+   "source": "Oslo Børs",
+   "ticker": "GLNG",
+   "company": "Golar LNG Limited",
+   "category": "Regulated information",
+   "kind": "company",
+   "routine": false,
+   "rank": 2,
+   "nordic": true
+  },
+  {
    "title": "International Seaways board or senior management change",
    "summary": "",
    "link": "https://www.sec.gov/Archives/edgar/data/1679049/000110465926137418/tm2631962d1_8k.htm",
@@ -1005,19 +1031,6 @@
    "nordic": true
   },
   {
-   "title": "Himalaya Shipping Ltd. (HSHP)   Conversions to fixed rate time charters for two vessels",
-   "link": "https://newsweb.oslobors.no/message/686541",
-   "published": "2026-11-16T07:00:08+00:00",
-   "source": "Oslo Børs",
-   "ticker": "HSHP",
-   "company": "Himalaya Shipping Ltd",
-   "category": "Regulated information",
-   "kind": "company",
-   "routine": false,
-   "rank": 2,
-   "nordic": true
-  },
-  {
    "title": "Capital Tankers Corp.   Approval and publication of prospectus and transfer of listing from Euronext Growth Oslo to Euronext Oslo Børs",
    "link": "https://newsweb.oslobors.no/message/687310",
    "published": "2026-11-24T14:59:06+00:00",
@@ -1449,6 +1462,321 @@
    "link": "",
    "published": "2027-03-16T15:00:00+00:00",
    "summary": "",
+   "source": "Seatrade Maritime",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Phoenix International Contributes Expertise to the Wave Energy Sector",
+   "link": "https://www.marinelink.com/news/phoenix-international-contributes-545135",
+   "published": "2026-12-16T15:47:57+00:00",
+   "summary": "Phoenix International Holdings, Inc. (Phoenix), a provider of specialized marine services, is supporting the emerging wave energy sector by applying their experience in underwater operations, marine engineering, and offshore project execution…",
+   "source": "MarineLink",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "What 50,000 Requests Reveal About Maritime Al Adoption",
+   "link": "https://www.marinelink.com/news/requests-reveal-maritime-al-adoption-545134",
+   "published": "2026-12-16T15:45:42+00:00",
+   "summary": "Specialized Al should do more than find information. It should carry much of the work between a professional's question and decision—comparing records, running checks, connecting past cases and preparing the result for review. The professional…",
+   "source": "MarineLink",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "KIMM Project Wins 2026 Best Research Award",
+   "link": "https://www.marinelink.com/news/kimm-project-wins-best-research-award-545133",
+   "published": "2026-12-16T15:44:58+00:00",
+   "summary": "The Korea Institute of Machinery and Materials (KIMM) announced that it awarded the 2026 \"KIMM Award for Best Research\" to Jong-Won Park, Principal Researcher at the Reliability Research Center under the Virtual Engineering Platform Research Division…",
+   "source": "MarineLink",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "C-Zero Markets joins Marine Fuels Alliance",
+   "link": "https://ship.energy/policy/c-zero-markets-joins-marine-fuels-alliance/",
+   "published": "2026-12-16T15:34:02+00:00",
+   "summary": "Environmental commodities and decarbonisation specialist C-Zero Markets has become the latest member of the Marine Fuels Alliance (MFA). In a social media post issued yesterday (15 December), the bunker industry association explained the contribution that London-based C-Zero Markets would make to the Alliance. ‘Regulations such as the EU ETS and FuelEU Maritime are changing how marine fuel is bought, supplied and rep",
+   "source": "Bunkerspot",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "SANMAR Delivers Two Newbuild Tugs to RIMORCHIATORI NAPOLETANI",
+   "link": "https://www.marinelink.com/news/sanmar-delivers-two-newbuild-tugs-545132",
+   "published": "2026-12-16T15:33:11+00:00",
+   "summary": "Sanmar Shipyards has delivered two newbuild sister tugboats to its long-standing Italian client RIMORCHIATORI NAPOLETANI, bringing the total number of SANMAR-built tugs supplied to the operator to ten.Known as BOGAÇAY XCVIII and BOGAÇAY XCIX during construction…",
+   "source": "MarineLink",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "From Emissions Exposure to Commercial Advantage: Five Key Strategies",
+   "link": "https://maritime-executive.com/article/from-emissions-exposure-to-commercial-advantage-five-key-strategies",
+   "published": "2026-12-16T15:02:09+00:00",
+   "summary": "There's more to maritime emissions data than reporting. In today's connected, complex and increasingly demanding operational context, how can you tran...",
+   "source": "Maritime Executive",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "BP plots 30-well exploration campaign through 2029",
+   "link": "https://splash247.com/bp-plots-30-well-exploration-campaign-through-2029/",
+   "published": "2026-12-16T13:30:00+00:00",
+   "summary": "British energy giant BP is planning an exploration campaign of up to 30 wells between 2027 and 2029 as part of a strategy to focus investment on higher-value oil and gas resources. The company outlined plans for 21 to 30 exploration and appraisal wells during a strategy update on Tuesday, with around two-thirds of the …",
+   "source": "Splash247",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Baltic Dry Index falls to 3193 down 30 points",
+   "link": "https://www.hellenicshippingnews.com/baltic-dry-index-falls-to-3193-down-30-points/",
+   "published": "2026-12-16T13:00:03+00:00",
+   "summary": "Today, Wednesday, December 16 2026, the Baltic Dry Index decreased by 30 points, reaching 3193 points. Baltic Dry Index is compiled by the London-based Baltic Exchange and covers prices for transported cargo such as coal, grain and iron ore. The index is based on a daily survey of agents all over the world. Baltic Dry ...",
+   "source": "Hellenic Shipping News",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Oceanwide Repair Group Announces Executive Leadership Transition",
+   "link": "https://gcaptain.com/oceanwide-repair-group-announces-executive-leadership-transition/",
+   "published": "2026-12-16T12:42:35+00:00",
+   "summary": "Eric F. Smith Named Chief Executive Officer; Founder Roy Hetherington to Become Executive Chairman; Jon Shaton Appointed Chief Operating Officer Oceanwide Repair Group (“Oceanwide”) today announced the appointment of Eric F. Smith as...",
+   "source": "gCaptain",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Italy’s Edison to receive another Qatari LNG cargo",
+   "link": "https://lngprime.com/middle-east/italys-edison-to-receive-another-qatari-lng-cargo/201701/",
+   "published": "2026-12-16T12:37:06+00:00",
+   "summary": "Italian energy firm Edison, a unit of EDF, said it expects to receive another cargo of liquefied natural gas from state-owned LNG giant QatarEnergy next month, the second shipment since April due to the ongoing Middle East crisis.",
+   "source": "LNG Prime",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "PV Gas to boost LNG imports to meet higher demand for power generation",
+   "link": "https://lngprime.com/asia/pv-gas-to-boost-lng-imports-to-meet-higher-demand-for-power-generation/201710/",
+   "published": "2026-12-16T12:36:59+00:00",
+   "summary": "Petrovietnam Gas, a unit of state-owned Petrovietnam, plans to boost liquefied natural gas (LNG) imports next year to meet increasing demand for gas-powered electricity generation.",
+   "source": "LNG Prime",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Paratus taps former Edda Wind executive for top job",
+   "link": "https://splash247.com/paratus-taps-former-edda-wind-executive-for-top-job/",
+   "published": "2026-12-16T12:30:00+00:00",
+   "summary": "Offshore investment holding company Paratus Energy Services has appointed former Edda Wind executive Marius Rønnevik as interim chief executive amid a strategic review that could lead to the sale of its Brazilian subsea business. Rønnevik takes over immediately from Baton Haxhimehmedi, who tendered his resignation in November and will remain chief financial officer until the …",
+   "source": "Splash247",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "TotalEnergies and Sembcorp launch Singapore LNG bunkering venture",
+   "link": "https://splash247.com/totalenergies-and-sembcorp-launch-singapore-lng-bunkering-venture/",
+   "published": "2026-12-16T12:30:00+00:00",
+   "summary": "French energy major TotalEnergies and Singapore’s Sembcorp Fuels have agreed to establish a 50:50 joint venture to supply liquefied natural gas (LNG) as a marine fuel in Singapore. The new company, Sembcorp TotalEnergies LNG Bunkering, will deploy an 18,600 cu m LNG bunkering vessel from January 2027, strengthening supply capacity at the world’s largest bunkering …",
+   "source": "Splash247",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Delivery of ‘world’s first’ methanol dual fuel ore carrier with wind assisted propulsion",
+   "link": "https://ship.energy/technology/delivery-of-worlds-first-methanol-dual-fuel-ore-carrier-with-wind-assisted-propulsion/",
+   "published": "2026-12-16T12:08:25+00:00",
+   "summary": "The Shandong Zhihai, said to be the world’s first 325,000 DWT methanol dual-fuel wind assisted propulsion ore carrier, was named and delivered in Qingdao, China yesterday (15 December). The vessel was built by Qingdao Beihai Shipbuilding Heavy Industry Co. of China State Shipbuilding Corporation (CSSC), in cooperation with China Shipbuilding Trading Co., Ltd., for Bank of Beijing Financial Leasing Co., Ltd., Shandong",
+   "source": "Bunkerspot",
+   "kind": "market",
+   "nordic": true
+  },
+  {
+   "title": "North Sea platform faces nearly 12 weeks offline after fire",
+   "link": "https://splash247.com/north-sea-platform-faces-nearly-12-weeks-offline-after-fire/",
+   "published": "2026-12-16T12:00:00+00:00",
+   "summary": "Norwegian energy major Equinor has pushed back the expected restart of its Visund oil and gas platform in the North Sea by 25 days as repairs following a November fire take longer than planned. According to Reuters, Equinor now expects production to resume on January 26, 2027, against an earlier target of January 1. That …",
+   "source": "Splash247",
+   "kind": "market",
+   "nordic": true
+  },
+  {
+   "title": "WinGD and Mitsui E&S DU sign new dual fuel engine licence agreement",
+   "link": "https://ship.energy/energy/wingd-and-mitsui-es-du-sign-new-dual-fuel-engine-licence-agreement/",
+   "published": "2026-12-16T11:44:51+00:00",
+   "summary": "Swiss marine power company WinGD has signed a new licence agreement with Japanese engine builder Mitsui Engineering & Shipbuilding DU (MESDU) for the delivery of WinGD’s range of fuel-flexible engines. The new agreement builds on a relationship between the companies dating back to 1948. A particular focus will be WinGD’s X-DF dual-fuel platform, as well as the deployment and integration of WinGD’s wider dual-fuel eng",
+   "source": "Bunkerspot",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Alok Sharma appointed to IBIA’s Middle East Regional Board",
+   "link": "https://ship.energy/information/alok-sharma-appointed-to-ibias-middle-east-regional-board/",
+   "published": "2026-12-16T11:42:12+00:00",
+   "summary": "IBIA – The International Bunker Industry Association has announced the appointment of Alok Sharma to its Middle East Regional Board. Master Mariner Sharma boasts over 30 years of international experience across shipping, energy, commodity trading, finance and technology. In a social media post today (16 December), IBIA highlighted the ‘wealth of expertise and commercial insight’ that Sharma brings to the Board. ‘Base",
+   "source": "Bunkerspot",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Bourbon expands offshore fleet with four PSV acquisitions",
+   "link": "https://splash247.com/bourbon-expands-offshore-fleet-with-four-psv-acquisitions/",
+   "published": "2026-12-16T11:30:00+00:00",
+   "summary": "French offshore vessel owner Bourbon has acquired four platform supply vessels (PSVs) and stepped up its vessel reactivation programme as it looks to capitalise on strengthening offshore support demand. The Marseille-based group has purchased two large PSVs, CBO Energy and CBO Wiser, from Brazil’s OceanPact CBO, alongside the smaller Bourbon Liberty 160 and Bourbon Liberty …",
+   "source": "Splash247",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "MEPC 85 adopts ballast water amendments and sets a timetable for shipowners",
+   "link": "https://www.hellenicshippingnews.com/mepc-85-adopts-ballast-water-amendments-and-sets-a-timetable-for-shipowners/",
+   "published": "2026-12-16T11:00:59+00:00",
+   "summary": "Shipowners can now plan updates to their ballast water management plans and certificates around each ship’s survey cycle. MEPC 85 also approved draft changes to how ballast water management systems are tested. The IMO’s Marine Environment Protection Committee (MEPC 85) adopted the revised Annex to the Ballast Water Management (BWM) Convention and approved draft amendments ...",
+   "source": "Hellenic Shipping News",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "The Maritime Data Gaps That Sensors Alone Cannot Close: Tracking Starts With AIS and Gets Harder From There",
+   "link": "https://www.hellenicshippingnews.com/the-maritime-data-gaps-that-sensors-alone-cannot-close-tracking-starts-with-ais-and-gets-harder-from-there/",
+   "published": "2026-12-16T11:00:57+00:00",
+   "summary": "Tracking a ship normally starts with AIS, the transponder system vessels use to broadcast their identity, position, and course. It works because vessels cooperate. When one stops broadcasting, whether for safety or to hide something, the tracking has to come from somewhere that does not depend on the vessel’s consent. In practice, that usually means ...",
+   "source": "Hellenic Shipping News",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "IMO chief: China to contribute to global autonomous shipping rules",
+   "link": "https://www.hellenicshippingnews.com/imo-chief-china-to-contribute-to-global-autonomous-shipping-rules/",
+   "published": "2026-12-16T11:00:55+00:00",
+   "summary": "Technological innovation and practical experience in China and other countries will help shape global safety rules for autonomous shipping, International Maritime Organization (IMO) Secretary-General Arsenio Dominguez said. Responding to a question from Xinhua News Agency as the IMO’s Maritime Safety Committee opened its 112th session in London, Dominguez said member states’ work on autonomous ship ...",
+   "source": "Hellenic Shipping News",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Eastern Pacific Shipping’s RS ATLANTICO delivered with DNV’s Silent(E) and Quiet notations in industry first",
+   "link": "https://www.hellenicshippingnews.com/eastern-pacific-shippings-rs-atlantico-delivered-with-dnvs-silente-and-quiet-notations-in-industry-first/",
+   "published": "2026-12-16T11:00:53+00:00",
+   "summary": "DNV has awarded its Silent(E) and Quiet class notations to Eastern Pacific Shipping’s (EPS) recently delivered newbuild RS ATLANTICO. This makes it the first vessel to be delivered with both notations, as well as the first Pure Car and Truck Carrier (PCTC) to be awarded the Silent(E) notation. The potential impact of vessel noise is ...",
+   "source": "Hellenic Shipping News",
+   "kind": "market",
+   "nordic": true
+  },
+  {
+   "title": "TGS lands North Sea seismic contract for 2027 season",
+   "link": "https://splash247.com/tgs-lands-north-sea-seismic-contract-for-2027-season/",
+   "published": "2026-12-16T11:00:00+00:00",
+   "summary": "Norwegian seismic specialist TGS has secured a new 4D streamer acquisition contract in the North Sea, adding to its offshore survey backlog for the 2027 summer season. The campaign is scheduled to begin in May 2027 and is expected to last approximately 35 days. TGS will deploy its proprietary GeoStreamer technology and Ramform seismic acquisition …",
+   "source": "Splash247",
+   "kind": "market",
+   "nordic": true
+  },
+  {
+   "title": "Vietnam’s Cai Mep LNG terminal gets first cargo from TotalEnergies",
+   "link": "https://lngprime.com/asia/vietnams-cai-mep-lng-terminal-gets-first-cargo-from-totalenergies/201688/",
+   "published": "2026-12-16T10:48:00+00:00",
+   "summary": "Nebula Energy’s AG&P LNG has received the fourth commercial liquefied natural gas cargo and the first from French energy giant TotalEnergies at its Cai Mep LNG import terminal in Vietnam.",
+   "source": "LNG Prime",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Trump’s Greenland Push Tests Denmark’s Arctic Security Buildup as Patrol Ship Costs Double",
+   "link": "https://gcaptain.com/trumps-greenland-push-tests-denmarks-arctic-security-buildup-as-patrol-ship-costs-double/",
+   "published": "2026-12-16T10:19:55+00:00",
+   "summary": "Denmark's effort to strengthen Arctic security around Greenland is facing a major procurement setback, with the estimated cost of five new patrol vessels more than doubling to $5.2 billion as Copenhagen reviews its shipbuilding plans.",
+   "source": "gCaptain",
+   "kind": "market",
+   "nordic": true
+  },
+  {
+   "title": "US and Mideast Oil States Discuss Unlocking Sanctioned Tankers",
+   "link": "https://gcaptain.com/us-and-mideast-oil-states-discuss-unlocking-sanctioned-tankers/",
+   "published": "2026-12-16T10:14:09+00:00",
+   "summary": "The US government has held talks with companies including major Middle East oil producers about ways to overcome legal hurdles to the sale of sanctioned tankers, nearly two months after it outlined plans to boost crude flows through the Strait of Hormuz by returning blacklisted vessels to legitimate trade.",
+   "source": "gCaptain",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "EU’s Starlink Rival Will Offer Alternative to Starshield, Eutelsat CEO Says",
+   "link": "https://gcaptain.com/eus-starlink-rival-will-offer-alternative-to-starshield-eutelsat-ceo-says/",
+   "published": "2026-12-16T10:11:09+00:00",
+   "summary": "The EU's planned rival to Elon Musk's Starlink satellite internet service will have military-grade security capabilities that could eventually offer an alternative to SpaceX's Starshield, the CEO of satellite operator Eutelsat said.",
+   "source": "gCaptain",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Three crew missing in attack on VLCC, drone hits tanker off Basrah",
+   "link": "",
+   "published": "2026-12-16T08:59:07+00:00",
+   "summary": "The latest attacks on a commercial vessels in the Middle East took place inside the Arabian Gulf",
+   "source": "Seatrade Maritime",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "TotalEnergies, Sembcorp to form Singapore LNG bunkering JV",
+   "link": "https://lngprime.com/asia/totalenergies-sembcorp-to-form-singapore-lng-bunkering-jv/201634/",
+   "published": "2026-12-16T08:08:31+00:00",
+   "summary": "French energy giant TotalEnergies and Singapore's Sembcorp Fuels, a unit of Sembcorp, have signed a deal to establish a 50:50 joint venture to provide liquefied natural gas (LNG) bunkering solutions in Singapore.",
+   "source": "LNG Prime",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "IMO calls on seafarers to share experiences of harassment at sea",
+   "link": "",
+   "published": "2026-12-16T08:01:22+00:00",
+   "summary": "An anonymous global survey will inform efforts to tackle bullying, violence and harassment under the €2m Safe Horizons project.",
+   "source": "Seatrade Maritime",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Madrid political transition could test FMC’s Spain sanctions push",
+   "link": "",
+   "published": "2026-12-16T07:14:36+00:00",
+   "summary": "Government seeks comment extension as shippers, hawks clash over vessel fees and cargo restrictions",
+   "source": "Seatrade Maritime",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Study: One Third of AIS Transmissions From Tankers are False",
+   "link": "https://maritime-executive.com/article/study-one-third-of-ais-transmissions-from-tankers-are-false",
+   "published": "2026-12-16T04:50:00+00:00",
+   "summary": "Shipping analysts have grown used to the phenomenon of vessels turning off their AIS transceivers and \"going dark,\" a common way to hide the ship's mo...",
+   "source": "Maritime Executive",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Chinese Operator Has Withdrawn From Gwadar Port Due to Insurgency",
+   "link": "https://maritime-executive.com/article/chinese-operator-has-withdrawn-from-gwadar-port-due-to-insurgency",
+   "published": "2026-12-16T03:33:43+00:00",
+   "summary": "China's multibillion dollar bet on a logistics network connecting Xinjiang with Pakistan's Arabian Sea coastline appears to have hit a major hurdle: t...",
+   "source": "Maritime Executive",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Grimaldi adds five more PCTCs at Jinling Shipyard",
+   "link": "",
+   "published": "2026-12-16T03:08:13+00:00",
+   "summary": "The new vessels will bring the total number of ammonia-ready PCTCs ordered by the Grimaldi Group to 27",
+   "source": "Seatrade Maritime",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "China's automobile exports surpass 10m units for the first time",
+   "link": "",
+   "published": "2026-12-16T02:52:25+00:00",
+   "summary": "Weaker demand at home for Chinese automotive manufacturers offset by overseas growth",
    "source": "Seatrade Maritime",
    "kind": "market",
    "nordic": false
@@ -12556,303 +12884,6 @@
    "published": "2026-11-16T16:39:31+00:00",
    "summary": "Canada’s Minister of Energy and Natural Resources, Tim Hodgson, has announced a CAD 200 million investment in Woodfibre LNG, said to be the world’s first net zero LNG export facility. The project, which is being constructed on the historical site of Swiy̓át, a Sḵwx̱wú7mesh Úxwumixw (Squamish Nation) village, in Nexwnéwu7ts Átlḵ’a7tsem (Howe Sound), British Columbia, is now under construction and was originally design",
    "source": "Bunkerspot",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Saronic taps Syncrolift for Port Alpha Shiplift",
-   "link": "https://www.marinelink.com/news/saronic-taps-syncrolift-port-alpha-544381",
-   "published": "2026-11-16T15:27:21+00:00",
-   "summary": "Saronic Technologies has selected Norway-based Syncrolift to design and supply what is expected to be the world's largest shiplift and vessel transfer system for Port Alpha, its planned $3 billion shipyard development in Brownsville, Texas.The contract…",
-   "source": "MarineLink",
-   "kind": "market",
-   "nordic": true
-  },
-  {
-   "title": "ICS: Geopolitical Tensions Threaten Global Shipping, Freedom of Navigation",
-   "link": "https://www.marinelink.com/news/ics-geopolitical-tensions-threaten-global-544380",
-   "published": "2026-11-16T15:16:04+00:00",
-   "summary": "The International Chamber of Shipping (ICS) has warned that escalating geopolitical tensions, regional conflicts and increasing regulatory fragmentation threaten freedom of navigation and the stability of global maritime trade.Speaking at the…",
-   "source": "MarineLink",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "CIMAC Calls for Global IMO Net-Zero Framework",
-   "link": "https://www.marinelink.com/news/cimac-calls-global-imo-netzero-framework-544379",
-   "published": "2026-11-16T15:09:36+00:00",
-   "summary": "CIMAC is calling for the development and adoption of a global International Maritime Organization (IMO) Net-Zero Framework, warning that growing regulatory uncertainty threatens to slow investment in alternative fuels, propulsion technologies…",
-   "source": "MarineLink",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Molslinjen Electric Ferries taps AYK Energy for Battery Power",
-   "link": "https://www.marinelink.com/news/molslinjen-electric-ferries-taps-ayk-544378",
-   "published": "2026-11-16T15:00:10+00:00",
-   "summary": "AYK Energy has secured what it describes as the largest marine battery contract in ferry industry history, supplying 165 MWh of battery capacity for three fully electric high-speed catamarans being built by Incat Tasmania for Danish ferry operator…",
-   "source": "MarineLink",
-   "kind": "market",
-   "nordic": true
-  },
-  {
-   "title": "NFE expects to resolve Puerto Rico LNG supply dispute after Altamira LNG returns to service",
-   "link": "https://lngprime.com/americas/nfe-expects-to-resolve-puerto-rico-lng-supply-dispute-after-altamira-lng-returns-to-service/200079/",
-   "published": "2026-11-16T14:46:56+00:00",
-   "summary": "US LNG player New Fortress Energy said Monday that it continues to discuss LNG supply disruptions with Puerto Rico and believes the issue will be resolved after its Fast LNG (FLNG) project off Mexico’s Altamira returns to service.",
-   "source": "LNG Prime",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "South Korean Container Ship Considered Abandoning Arctic Trial Voyage Due to Ice as Owner Plans Sale",
-   "link": "https://gcaptain.com/south-korean-container-ship-considered-abandoning-arctic-trial-voyage-due-to-ice-as-owner-considers-sale/",
-   "published": "2026-11-16T13:31:38+00:00",
-   "summary": "South Korea’s first container ship trial along the Northern Sea Route exposed the challenges of Arctic navigation, with crew members describing a near-abandonment decision after drifting ice blocked their path. The operator is now considering selling the vessel after a single round trip, reportedly negotiating a potential sale back to its former owner, HMM.",
-   "source": "gCaptain",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Profit decline forecast after a bumper Q3 for container lines",
-   "link": "",
-   "published": "2026-11-16T13:30:33+00:00",
-   "summary": "Third quarter results remain strong with average freight rates elevated, but Xeneta reports that rate “gravity” is strengthening towards the end of the year",
-   "source": "Seatrade Maritime",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Guinea Says $1.9 billion Deep-Water Port Plan Draws US, Chinese Interest",
-   "link": "https://gcaptain.com/guinea-says-1-9-billion-deep-water-port-plan-draws-us-chinese-interest/",
-   "published": "2026-11-16T13:16:00+00:00",
-   "summary": "Guinea is seeking backing from US, Chinese and multilateral financiers for a planned $1.9 billion deep-water port, its mines minister told Reuters, aiming to build on the giant Simandou iron ore project and turn the country into a regional trade hub.",
-   "source": "gCaptain",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Baltic Dry Index falls to 2921 down 59 points",
-   "link": "https://www.hellenicshippingnews.com/baltic-dry-index-falls-to-2921-down-59-points/",
-   "published": "2026-11-16T13:00:57+00:00",
-   "summary": "Today, Monday, November 16 2026, the Baltic Dry Index decreased by 59 points, reaching 2921 points. Baltic Dry Index is compiled by the London-based Baltic Exchange and covers prices for transported cargo such as coal, grain and iron ore. The index is based on a daily survey of agents all over the world. Baltic Dry ...",
-   "source": "Hellenic Shipping News",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Greece announces €32 million subsidy to address rising ferry bunker costs",
-   "link": "https://ship.energy/policy/greece-announces-e32-million-subsidy-to-address-rising-ferry-bunker-costs/",
-   "published": "2026-11-16T12:54:50+00:00",
-   "summary": "The Greek Government is moving ahead with a new €32 million measure aimed at limiting the impact of rising fuel costs on ferry operators, containing ticket prices and safeguarding maritime connectivity for the islands. Developed in cooperation with the institutional representatives of the ferry sector, the measure is a joint initiative of the Ministry of Maritime Affairs and Insular Policy and the Ministry of Nationa",
-   "source": "Bunkerspot",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Xylas wins second term at Intercargo",
-   "link": "https://splash247.com/xylas-wins-second-term-at-intercargo/",
-   "published": "2026-11-16T12:54:05+00:00",
-   "summary": "Greek shipowner John Xylas has secured another two years at the helm of dry bulk shipping association Intercargo, with executives from Berge Bulk and Fleet Management joining its leadership team. Members meeting in Rome re-elected the Ariston Navigation president and chief executive as chairman for 2027 and 2028, extending a tenure that began in January …",
-   "source": "Splash247",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "GTT’s Janine Fonseca appointed Segment Director – LNG as Fuel",
-   "link": "https://ship.energy/energy/gtts-janine-fonseca-appointed-segment-director-lng-as-fuel/",
-   "published": "2026-11-16T12:53:10+00:00",
-   "summary": "Technology provider GTT has appointed Janine Fonseca as its Segment Director – LNG as Fuel. In a notice posted on LinkedIn today (16 November) Fonseca, who joined GTT as Business Development Manager in 2022, said that she was now ‘looking forward to leading GTT’s activities across the cruise, containership, and LNG bunkering segments, and to working closely with our customers and partners to support the industry’s de",
-   "source": "Bunkerspot",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "John A. Xylas re-elected as Chair of INTERCARGO",
-   "link": "https://ship.energy/policy/john-a-xylas-re-elected-as-chair-of-intercargo/",
-   "published": "2026-11-16T12:47:27+00:00",
-   "summary": "The International Association of Dry Cargo Shipowners (INTERCARGO) has re-elected Ariston Navigation Corp. President and CEO, John A. Xylas, as its Chair for 2027 and 2028. As previously reported by ship.energy, Xylas has served in the position since 1 January 2025, after he was elected to succeed Dimitrios Fafalios, who held the role for six years, in November 2024. At the Association’s Annual General Meeting in Rom",
-   "source": "Bunkerspot",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Port of Rotterdam taking steps to foster ‘a well-functioning’ bunker market",
-   "link": "https://ship.energy/information/port-of-rotterdam-taking-steps-to-foster-a-well-functioning-bunker-market/",
-   "published": "2026-11-16T11:30:19+00:00",
-   "summary": "The Port of Rotterdam is seeking closer and more consistent engagement with stakeholders in the marine fuel supply chain as it works to ensure that its bunker market operates in ‘a transparent, predictable and credible manner.’ Speaking at a stakeholder working group convened by the Port of Rotterdam in late October, which included representatives of shipowners, suppliers, barge operators, surveyors, industry associa",
-   "source": "Bunkerspot",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "LNG Shipping Rates Mixed, While LPGs Facing Downward Pressure",
-   "link": "https://www.hellenicshippingnews.com/lng-shipping-rates-mixed-while-lpgs-facing-downward-pressure/",
-   "published": "2026-11-16T11:00:59+00:00",
-   "summary": "LNG The LNG spot market saw a mixed week, with the East remaining active and rates holding at a premium to the Atlantic. In the Atlantic, activity picked up across the US Gulf and West Africa, but extensive vessel availability and subdued cargo liquidity continue to limit upside. On the BLNG1 Australia–Japan route, 174k cbm ...",
-   "source": "Hellenic Shipping News",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Shell concerned over IMO delays on green bunker rules, backs mass-balanced bio-LNG",
-   "link": "https://www.hellenicshippingnews.com/shell-concerned-over-imo-delays-on-green-bunker-rules-backs-mass-balanced-bio-lng/",
-   "published": "2026-11-16T11:00:57+00:00",
-   "summary": "Prolonged discussions over new global green bunker rules will risk delaying industry investments and result in a fragmented regulatory landscape, Shell said less than two weeks ahead of the International Maritime Organization’s next round of decarbonization talks. The UN agency’s member states are due to hold talks over the Net-Zero Framework between Nov. 23-Dec. 4, ...",
-   "source": "Hellenic Shipping News",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "MEPC85: Researcher on how first global climate deal could pave the way for fossil-free shipping",
-   "link": "https://www.hellenicshippingnews.com/mepc85-researcher-on-how-first-global-climate-deal-could-pave-the-way-for-fossil-free-shipping/",
-   "published": "2026-11-16T11:00:55+00:00",
-   "summary": "From November 30 to December 4, the International Maritime Organization’s (IMO) Marine environment protection committee will resume its second extraordinary session*. The goal is to reach a consensus on the first global regulatory framework to reduce greenhouse gas emissions from shipping. A framework like this would encourage the shipping sector to switch from fossil fuel-based ...",
-   "source": "Hellenic Shipping News",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "TA is now shut for every December MR arrival",
-   "link": "https://www.hellenicshippingnews.com/ta-is-now-shut-for-every-december-mr-arrival/",
-   "published": "2026-11-16T11:00:53+00:00",
-   "summary": "Weaker cash diffs in NWE have pressured transatlantic margins this week, shutting the TA for every December MR arrival despite cheaper freight. • December shut: Late-December MR margins fell $5.25/t from Friday’s close to -$3.25/t this afternoon, with NWE cash diffs shedding $6.75/t. Lower MR rates partly offset this, giving back $3.75/t. Mid-December margins, shut ...",
-   "source": "Hellenic Shipping News",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "JFE Engineering wins offshore wind maintenance contract",
-   "link": "https://splash247.com/jfe-engineering-wins-offshore-wind-maintenance-contract/",
-   "published": "2026-11-16T11:00:00+00:00",
-   "summary": "Japanese engineering company JFE Engineering and local partner Akita Maritime Service have secured a five-year maintenance contract for Japan’s 315MW Oga-Katagami-Akita offshore wind farm. The joint venture will provide inspection and maintenance services for the project’s balance-of-plant infrastructure, covering 21 monopile foundations, subsea cables, onshore substations, and transmission lines. The contract exclud",
-   "source": "Splash247",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Chinese language version Bimco’s flagship charter contract launched",
-   "link": "",
-   "published": "2026-11-16T10:42:37+00:00",
-   "summary": "The translation of GENCON into Chinese has been a year long project between the Hong Kong Chamber of Shipping and Bimco",
-   "source": "Seatrade Maritime",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Himalaya secures fresh 2027 charter cover for newcastlemax pair",
-   "link": "https://splash247.com/himalaya-secures-fresh-2027-charter-cover-for-newcastlemax-pair/",
-   "published": "2026-11-16T10:00:00+00:00",
-   "summary": "Tor Olav Trøim-backed Himalaya Shipping has switched two of its newcastlemax bulkers from index-linked employment to fixed-rate charters averaging $41,550 per day for the first quarter of 2027. The Oslo- and New York-listed owner said the rate locks will run from January 1 through March 31, securing approximately $7.5m in gross hire across the two …",
-   "source": "Splash247",
-   "kind": "market",
-   "nordic": true
-  },
-  {
-   "title": "Black Sea drone strikes hit four ships near Romanian coast",
-   "link": "",
-   "published": "2026-11-16T09:55:07+00:00",
-   "summary": "Three vessels caught fire following drone attacks near the Danube Delta, as Romania scrambled fighter jets in response to aerial threats.",
-   "source": "Seatrade Maritime",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Seatrium adds another Guyana FPSO to its books",
-   "link": "https://splash247.com/seatrium-adds-another-guyana-fpso-to-its-books/",
-   "published": "2026-11-16T09:55:00+00:00",
-   "summary": "Singapore offshore engineering group Seatrium has secured another FPSO integration contract from Japan’s Modec, this time for a floating production unit destined for ExxonMobil’s $6.8bn Hammerhead development offshore Guyana. The contract covers topside module integration on the Essequibo 1899 FPSO, fabrication of the flare tower and crane pedestal, as well as support for pre-commissioning and …",
-   "source": "Splash247",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "KBR wraps up hull design for Equinor’s Wisting FPSO",
-   "link": "https://splash247.com/kbr-wraps-up-hull-design-for-equinors-wisting-fpso/",
-   "published": "2026-11-16T09:50:00+00:00",
-   "summary": "US engineering group KBR has completed the hull and marine systems design for the proposed Wisting FPSO in Norway’s Barents Sea, delivering a design package ready for handover to shipyards. The work was carried out in cooperation with Norwegian engineering contractor Aibel, which secured the front-end engineering and design (FEED) contract for the FPSO topsides …",
-   "source": "Splash247",
-   "kind": "market",
-   "nordic": true
-  },
-  {
-   "title": "SwissChemGas joins VLAC ordering rush with Hengli pair",
-   "link": "https://splash247.com/swisschemgas-joins-vlac-ordering-rush-with-hengli-pair/",
-   "published": "2026-11-16T09:45:00+00:00",
-   "summary": "Greece-linked LPG trader SwissChemGas has been linked to an order for two very large ammonia carriers at China’s Hengli Heavy Industries, joining a growing list of owners investing in the sector. Shipbroking sources have identified the Bermuda-based company behind the pair of 93,000 cu m VLACs, with deliveries lined up for 2028 and 2029. The …",
-   "source": "Splash247",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Germany’s DET launches Stade FSRU ops",
-   "link": "https://lngprime.com/europe/germanys-det-launches-stade-fsru-ops/200056/",
-   "published": "2026-11-16T09:02:40+00:00",
-   "summary": "Germany’s LNG import terminal operator DET has officially launched operations at its FSRU-based LNG import facility in Stade.",
-   "source": "LNG Prime",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Singapore LNG bunkering volumes down in October",
-   "link": "https://lngprime.com/asia/singapore-lng-bunkering-volumes-down-in-october/200042/",
-   "published": "2026-11-16T07:36:43+00:00",
-   "summary": "Singapore’s monthly LNG bunkering sales decreased in October compared with the same month last year, according to the Maritime and Port Authority of Singapore.",
-   "source": "LNG Prime",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "SwissChemGas lines up VLAC pair at Hengli",
-   "link": "",
-   "published": "2026-11-16T07:24:36+00:00",
-   "summary": "The deal adds to fast growing global ordering activity for large-capacity ammonia carriers",
-   "source": "Seatrade Maritime",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Divers Find Wreck of Lake Huron Tug Lost in 1874 Boiler Explosion",
-   "link": "https://maritime-executive.com/article/divers-find-wreck-of-lake-huron-tug-lost-in-1874-boiler-explosion",
-   "published": "2026-11-16T07:08:00+00:00",
-   "summary": "Divers have located the wreck of a tug that sank in Lake Huron more than 150 years ago after a boiler explosion that killed six people. Undersea Resea...",
-   "source": "Maritime Executive",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Energos awards FSRU conversion gig to Hanwha Power",
-   "link": "https://lngprime.com/asia/energos-awards-fsru-conversion-gig-to-hanwha-power/200032/",
-   "published": "2026-11-16T07:00:22+00:00",
-   "summary": "US-based Energos Infrastructure, controlled by asset manager Apollo, has awarded a turnkey contract to Hanwha Power, part of South Korean conglomerate Hanwha, to convert an existing LNG carrier into a floating storage and regasification unit (FSRU).",
-   "source": "LNG Prime",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Samsung Heavy clinches LNG carrier order",
-   "link": "https://lngprime.com/asia/samsung-heavy-clinches-lng-carrier-order/200023/",
-   "published": "2026-11-16T06:43:06+00:00",
-   "summary": "South Korean shipbuilding giant Samsung Heavy Industries has secured an order to build one liquefied natural gas (LNG) carrier for approximately $257 million.",
-   "source": "LNG Prime",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Black Sea drone attacks trigger Romanian fighter jet scramble",
-   "link": "https://splash247.com/black-sea-drone-attacks-trigger-romanian-fighter-jet-scramble/",
-   "published": "2026-11-16T06:35:27+00:00",
-   "summary": "Three commercial vessels have been struck by drones near Romania’s Black Sea coast, prompting the scrambling of fighter jets and fresh warnings from Bucharest as the maritime war between Russia and Ukraine moves increasingly close to NATO territory. Romanian prime minister Luca Niculescu confirmed on Sunday that three ships had been attacked near the Sulina …",
-   "source": "Splash247",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Steering failure blamed for New Orleans tanker-cruise ship collision",
-   "link": "https://splash247.com/steering-failure-blamed-for-new-orleans-tanker-cruise-ship-collision/",
-   "published": "2026-11-16T06:23:57+00:00",
-   "summary": "A steering failure aboard the asphalt tanker Atlantic Asphalt has emerged as the likely cause of Friday’s collision with a river cruise ship in New Orleans, with US investigators revealing that the vessel lost steering control just two minutes before impact. The National Transportation Safety Board (NTSB) said preliminary analysis of the tanker’s voyage data …",
-   "source": "Splash247",
    "kind": "market",
    "nordic": false
   }
