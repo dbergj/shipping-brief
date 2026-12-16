@@ -1018,19 +1018,6 @@
    "nordic": true
   },
   {
-   "title": "Financial calendar",
-   "link": "https://newsweb.oslobors.no/message/686528",
-   "published": "2026-11-16T04:03:17+00:00",
-   "source": "Oslo Børs",
-   "ticker": "JIN",
-   "company": "Jinhui Shipping and Transport. Ltd",
-   "category": "Regulated information",
-   "kind": "company",
-   "routine": false,
-   "rank": 2,
-   "nordic": true
-  },
-  {
    "title": "Capital Tankers Corp.   Approval and publication of prospectus and transfer of listing from Euronext Growth Oslo to Euronext Oslo Børs",
    "link": "https://newsweb.oslobors.no/message/687310",
    "published": "2026-11-24T14:59:06+00:00",
@@ -1180,19 +1167,6 @@
    "source": "Oslo Børs",
    "ticker": "OET",
    "company": "Okeanis Eco Tankers Corp.",
-   "category": "Ex Date",
-   "kind": "company",
-   "routine": false,
-   "rank": 4,
-   "nordic": true
-  },
-  {
-   "title": "Stainless Tankers - Ex. dividend of USD 0.135 per share today",
-   "link": "https://newsweb.oslobors.no/message/686530",
-   "published": "2026-11-16T06:00:00+00:00",
-   "source": "Oslo Børs",
-   "ticker": "STST",
-   "company": "Stainless Tankers ASA",
    "category": "Ex Date",
    "kind": "company",
    "routine": false,
@@ -1478,6 +1452,15 @@
    "source": "Seatrade Maritime",
    "kind": "market",
    "nordic": false
+  },
+  {
+   "title": "Maersk and Hapag Rework East-West Networks Due to Congestion and Delays",
+   "link": "https://maritime-executive.com/article/maersk-and-hapag-rework-east-west-networks-due-to-congestion-and-delays",
+   "published": "2026-12-16T01:43:15+00:00",
+   "summary": "With port congestion continuing to plague the major carriers, especially in the Asian region, Maersk and Hapag-Lloyd, among others, are announcing cha...",
+   "source": "Maritime Executive",
+   "kind": "market",
+   "nordic": true
   },
   {
    "title": "U.S. Army Tries Out a Navy Unmanned Vessel Design for Moving Cargo",
@@ -12870,132 +12853,6 @@
    "published": "2026-11-16T06:23:57+00:00",
    "summary": "A steering failure aboard the asphalt tanker Atlantic Asphalt has emerged as the likely cause of Friday’s collision with a river cruise ship in New Orleans, with US investigators revealing that the vessel lost steering control just two minutes before impact. The National Transportation Safety Board (NTSB) said preliminary analysis of the tanker’s voyage data …",
    "source": "Splash247",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Container peak season easing, port congestion ties up 10% of fleet",
-   "link": "",
-   "published": "2026-11-16T06:11:43+00:00",
-   "summary": "A return to Suez routings and fleet growth from newbuildings may not reduce freight rates across the globe says DHL Global Forwarding",
-   "source": "Seatrade Maritime",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Woodfibre LNG gets $140 million from Canada to boost capacity",
-   "link": "https://lngprime.com/lng-terminals/woodfibre-lng-gets-140-million-from-canada-to-boost-capacity/200008/",
-   "published": "2026-11-16T05:18:00+00:00",
-   "summary": "Canada’s Woodfibre LNG, a joint venture of Pacific Energy and Enbridge, has received C$200 million from Canada to boost the capacity of its 2.1 mtpa LNG export facility under construction near Squamish in British Columbia.",
-   "source": "LNG Prime",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Top 5 news of the week November 9-15",
-   "link": "https://lngprime.com/americas/top-5-news-of-the-week-november-9-15/199999/",
-   "published": "2026-11-16T05:14:00+00:00",
-   "summary": "LNG Prime brings you the five most popular news stories on our platform during the week of November 9-15, 2026.",
-   "source": "LNG Prime",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Video: France's Navy Makes First Semisub Drug Bust in the Atlantic",
-   "link": "https://maritime-executive.com/article/video-france-s-navy-makes-first-semisub-drug-bust-in-the-atlantic",
-   "published": "2026-11-16T04:38:00+00:00",
-   "summary": "France's navy has intercepted a semisubmersible in the Atlantic and captured a commercial quantity of cocaine, a first for the sea service, according...",
-   "source": "Maritime Executive",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "GHD Announces Port Engineering Contracts in Los Angeles and Savannah",
-   "link": "https://maritime-executive.com/article/ghd-announces-port-engineering-contracts-in-los-angeles-and-savannah",
-   "published": "2026-11-16T04:34:00+00:00",
-   "summary": "GHD has been selected as the design engineer for the new marine terminal at the SeaPoint Industrial Terminal Complex in Savannah, Georgia, partnering...",
-   "source": "Maritime Executive",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Voith Appoints Mike Hevey In Dual Leadership Roles",
-   "link": "https://maritime-executive.com/article/voith-appoints-mike-hevey-in-dual-leadership-roles-to-lead-company-in-north-america",
-   "published": "2026-11-16T04:32:00+00:00",
-   "summary": "Voith is pleased to announce the appointment of Mike Hevey as President of Voith Turbo in North America and as Regional President, North America for t...",
-   "source": "Maritime Executive",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Three More Ships Hit by Drone Strikes off Coast of Romania",
-   "link": "https://maritime-executive.com/article/three-more-ships-hit-by-drone-strikes-off-coast-of-romania",
-   "published": "2026-11-16T03:47:00+00:00",
-   "summary": "Romania's government is protesting a new series of strikes on merchant shipping off the coast of Sulina, a busy anchorage area and a strategic waypoin...",
-   "source": "Maritime Executive",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Tanker confirmed struck in the Gulf, Iran claims VLCC sinking",
-   "link": "",
-   "published": "2026-11-16T03:32:56+00:00",
-   "summary": "Iran continues to target commercial shipping in and around the Strait of Hormuz as it claims two tankers hit mines",
-   "source": "Seatrade Maritime",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Abandoned Freighter Drifts Towards Bulgarian Waters",
-   "link": "https://maritime-executive.com/article/abandoned-freighter-drifts-towards-bulgarian-waters",
-   "published": "2026-11-16T03:31:58+00:00",
-   "summary": "A freighter damaged in a Russian drone strike two months ago is now drifting south along the Romanian coast at a swift pace, and is heading toward Bul...",
-   "source": "Maritime Executive",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Norway’s court invalidates approvals for three offshore developments",
-   "link": "https://splash247.com/norways-court-invalidates-approvals-for-three-offshore-developments/",
-   "published": "2026-11-16T02:40:00+00:00",
-   "summary": "Norway’s Supreme Court has ruled that government approvals for three major North Sea oil and gas developments are invalid because their environmental assessments failed to adequately account for greenhouse gas emissions. The ruling concerns Equinor’s Breidablikk field and Aker BP’s Tyrving and Yggdrasil developments, whose approval processes environmental organisations Greenpeace and Natur og Ungdom challenged …",
-   "source": "Splash247",
-   "kind": "market",
-   "nordic": true
-  },
-  {
-   "title": "Subsea 7 lands US Gulf deepwater contract",
-   "link": "https://splash247.com/subsea-7-lands-us-gulf-deepwater-contract/",
-   "published": "2026-11-16T02:30:00+00:00",
-   "summary": "Norwegian offshore engineering and construction specialist Subsea 7 has secured a contract worth between $50m and $150m from Kosmos Energy for the Tiberius development in the US Gulf. The deal covers the fabrication, transportation and installation of a 14 km steel catenary riser and wet-insulated flowline connecting the deepwater development to Occidental’s existing Lucius spar. …",
-   "source": "Splash247",
-   "kind": "market",
-   "nordic": true
-  },
-  {
-   "title": "DP World extends port concessions in Chile and the Philippines",
-   "link": "",
-   "published": "2026-11-16T02:16:45+00:00",
-   "summary": "Dubai-headquartered terminal operator renews concessions in Manila and San Antonio, Chile well ahead of expiration of existing contracts",
-   "source": "Seatrade Maritime",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "BP plans eighth drilling rig for giant Caspian oilfield",
-   "link": "https://splash247.com/bp-plans-eighth-drilling-rig-for-giant-caspian-oilfield/",
-   "published": "2026-11-16T02:10:00+00:00",
-   "summary": "Supermajor BP plans to introduce an eighth drilling rig at the Azeri-Chirag-Gunashli (ACG) offshore oilfield complex in Azerbaijan to increase activity and sustain production from the mature development. Dan Sparkes, BP’s VP for subsurface activities in Azerbaijan, Georgia, and Turkey, disclosed the plan during an industry event organised by BP and state-owned SOCAR in Baku. …",
-   "source": "Splash247",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Can a US-Approved Sale Clean a Shadow Fleet Tanker?",
-   "link": "https://maritime-executive.com/article/us-approved-sale-shadow-fleet-tanker",
-   "published": "2026-11-16T01:35:00+00:00",
-   "summary": "On October 19, US Energy Secretary Chris Wright told an audience in New York that Washington would move some ships from \"the bad-guy fleet to the good...",
-   "source": "Maritime Executive",
    "kind": "market",
    "nordic": false
   }
