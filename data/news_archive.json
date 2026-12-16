@@ -92,6 +92,18 @@
    "nordic": true
   },
   {
+   "title": "International Seaways board or senior management change",
+   "summary": "",
+   "link": "https://www.sec.gov/Archives/edgar/data/1679049/000110465926137418/tm2631962d1_8k.htm",
+   "published": "2026-12-15T12:00:00+00:00",
+   "source": "SEC EDGAR",
+   "ticker": "INSW",
+   "company": "International Seaways",
+   "category": "8-K",
+   "kind": "company",
+   "rank": 2
+  },
+  {
    "title": "Wallenius Wilhelmsen secures future capacity through strategic fleet transactions",
    "link": "https://newsweb.oslobors.no/message/688964",
    "published": "2026-12-15T07:00:00+00:00",
@@ -1468,6 +1480,312 @@
    "nordic": false
   },
   {
+   "title": "U.S. Army Tries Out a Navy Unmanned Vessel Design for Moving Cargo",
+   "link": "https://maritime-executive.com/article/u-s-army-tries-out-a-navy-unmanned-vessel-design-for-moving-cargo",
+   "published": "2026-12-16T01:14:00+00:00",
+   "summary": "The U.S. Army, one of the armed services' largest operators of watercraft, has chartered a crewboat-sized unmanned vessel from startup Saronic to move...",
+   "source": "Maritime Executive",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "World’s First Hydrogen-Powered Short-Sea Container Vessel Launched",
+   "link": "https://maritime-executive.com/article/world-s-first-hydrogen-powered-short-sea-container-vessel-launched",
+   "published": "2026-12-16T01:03:44+00:00",
+   "summary": "The first short-sea container vessel designed to operate on green hydrogen was launched in India on December 14, ahead of its anticipated entry into s...",
+   "source": "Maritime Executive",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Airbus Selects Zéphyr & Borée to Build Next Wind-Powered RoRo",
+   "link": "https://maritime-executive.com/article/airbus-selects-zephyr-boree-to-build-next-wind-powered-roro",
+   "published": "2026-12-16T00:12:47+00:00",
+   "summary": "European aerospace company Airbus completed a tender for a new RoRo with wind-assisted propulsion and selected a project designed by France’s Zéphyr &...",
+   "source": "Maritime Executive",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Russian Drones Destroy Historic Cossack Boats at Ukrainian Ship Museum",
+   "link": "https://maritime-executive.com/article/russian-drones-destroy-ukrainian-ship-museum-and-historic-cossack-boats",
+   "published": "2026-12-15T23:01:00+00:00",
+   "summary": "A Russian drone attack has destroyed a maritime museum in Zaporizhzhia, Ukraine, including irreplaceable historic boats from the region's Cossack past...",
+   "source": "Maritime Executive",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Tanker Bringing Russian Diesel to USA Ends Up in Brazil",
+   "link": "https://maritime-executive.com/article/tanker-bringing-russian-diesel-to-usa-ends-up-in-brazil",
+   "published": "2026-12-15T22:47:38+00:00",
+   "summary": "More than seven weeks after departing Russia, the Malta-flagged product tanker Agioi Fanendes has reached Brazil, ending the saga of the ballyhooed Ru...",
+   "source": "Maritime Executive",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "The Metals Company Says Deep-Sea Mining Bid Clears NOAA Certification",
+   "link": "https://gcaptain.com/the-metals-company-says-deep-sea-mining-bid-clears-noaa-certification/",
+   "published": "2026-12-15T22:04:35+00:00",
+   "summary": "The Metals Company said Tuesday that NOAA has certified its application to explore and commercially recover mineral-rich nodules from the Pacific seabed, moving the project into environmental review. The decision...",
+   "source": "gCaptain",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Poseidon Principles sustains climate transparency amid uneven progress",
+   "link": "https://www.hellenicshippingnews.com/poseidon-principles-sustains-climate-transparency-amid-uneven-progress/",
+   "published": "2026-12-15T22:00:59+00:00",
+   "summary": "Amid geopolitical and economic uncertainty, financial institutions continue to demonstrate high levels of climate transparency. Yet progress towards maritime decarbonisation remains uneven. The Poseidon Principles’ seventh Annual Disclosure Report reveals that shipping portfolios are on average slightly less aligned with the International Maritime Organization’s (IMO) minimum and striving trajectories than last year.",
+   "source": "Hellenic Shipping News",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Newbuilding Orders Gain Momentum Across Shipping Sectors Amid Active S&P Market",
+   "link": "https://www.hellenicshippingnews.com/newbuilding-orders-gain-momentum-across-shipping-sectors-amid-active-sp-market/",
+   "published": "2026-12-15T22:00:59+00:00",
+   "summary": "Newbuilding orders expanded across major shipping segments, while secondhand sales remained active, reflecting sustained investment appetite and continued liquidity across dry bulk and tanker markets, alongside containership and LNG commitments. In its latest weekly report, shipbroker Banchero Costa said that “newbuilding orders continued to flow this week, with significant activity reported across the bulk carrier, ",
+   "source": "Hellenic Shipping News",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Nearly nine in 10 ships use pooling for FuelEU Maritime compliance in first year",
+   "link": "https://www.hellenicshippingnews.com/nearly-nine-in-10-ships-use-pooling-for-fueleu-maritime-compliance-in-first-year/",
+   "published": "2026-12-15T22:00:58+00:00",
+   "summary": "DNV’s latest paper “Pooling under FuelEU Maritime: Insights from the emerging compliance market” provides insights from the first FuelEU Maritime compliance period in 2025. It finds that for those required to comply with the regulations* pooling has emerged as the most widely used strategy. Drawing on preliminary data from the European Commission and the European ...",
+   "source": "Hellenic Shipping News",
+   "kind": "market",
+   "nordic": true
+  },
+  {
+   "title": "2027 Shipping Outlook: AI infrastructure an emerging driver of dry bulk demand, says Seanergy CEO",
+   "link": "https://www.hellenicshippingnews.com/2027-shipping-outlook-ai-infrastructure-an-emerging-driver-of-dry-bulk-demand-says-seanergy-ceo/",
+   "published": "2026-12-15T22:00:57+00:00",
+   "summary": "Stamatis Tsantanis, Chairman & CEO of Seanergy and CEO of United Maritime, shares his outlook on the Capesize market and the prospects for another strong year in 2027. The supply outlook for 2027 remains favorable, particularly during the first half of the year, with limited new Capesize deliveries expected. Port congestion and scheduled dry dockings ...",
+   "source": "Hellenic Shipping News",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "A compliant ship can still become commercially uncompetitive",
+   "link": "https://www.hellenicshippingnews.com/a-compliant-ship-can-still-become-commercially-uncompetitive/",
+   "published": "2026-12-15T22:00:57+00:00",
+   "summary": "Here is the uncomfortable truth for shipping in 2027: According to Clarksons Research, the world fleet comprised approximately 110,000 vessels above 100 GT in 2026, with an average age of 22.4 years. In several sectors, vessel ages are significantly higher, creating a widening gap between technical compliance and commercial competitiveness. Shipowners are therefore increasingly confronted ...",
+   "source": "Hellenic Shipping News",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Exclusive: Panama Canal Sells Out Long-Term Slots Through Early April as Drought Risks Mount",
+   "link": "https://gcaptain.com/exclusive-panama-canal-sells-out-long-term-slots-through-early-april-as-drought-risks-mount/",
+   "published": "2026-12-15T21:01:54+00:00",
+   "summary": "The Panama Canal has sold all 558 transit slots offered through its long-term allocation programs for January 3 through April 3, 2027, an ACP official told gCaptain, as shipping companies secure access ahead of a dry season complicated by a powerful El Niño.",
+   "source": "gCaptain",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "SAAM Atalaya Joins SAAM Towage Panama Fleet",
+   "link": "https://www.marinelink.com/news/saam-atalaya-joins-saam-towage-panama-545109",
+   "published": "2026-12-15T20:20:41+00:00",
+   "summary": "SAAM Towage, a towage services provider in the Americas, announced the addition of the SAAM Atalaya to its operations in Panama. Purchased from Turkish shipbuilder Sanmar Shipyards, the vessel is the 19th tug delivered by the shipyard to the company since 2018 and the eighth in the past 12 months.",
+   "source": "MarineLink",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Most Gulf Stock Markets Subdued as Investors Remain Cautious",
+   "link": "https://www.marinelink.com/news/gulf-stock-markets-subdued-investors-545107",
+   "published": "2026-12-15T19:51:59+00:00",
+   "summary": "Most Gulf stock markets were subdued on Tuesday as investors remained cautious amid risks to shipping lanes and escalating hostilities involving Yemen's Houthis.Five tankers caught fire in the Strait of Hormuz on Monday, Iran's navy said in statements carried by state media…",
+   "source": "MarineLink",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "UK Court Rejects Lawsuit by Mercuria Against Baltic Exchange Freight Pricing",
+   "link": "https://www.marinelink.com/news/uk-court-rejects-lawsuit-mercuria-against-545106",
+   "published": "2026-12-15T19:51:00+00:00",
+   "summary": "London’s High Court on Tuesday rejected a lawsuit against the Baltic Exchange brought by Mercuria after the commodity trader challenged the validity of supertanker freight pricing due to disruption caused by the Iran war.Mercuria, one of the world's top energy and commodity traders…",
+   "source": "MarineLink",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Women gain ground on pay but lose ground in the boardroom",
+   "link": "https://splash247.com/women-gain-ground-on-pay-but-lose-ground-in-the-boardroom/",
+   "published": "2026-12-15T19:41:00+00:00",
+   "summary": "New gender pay gap research from Spinnaker reveals encouraging signs of progress on pay equity, yet women remain significantly underrepresented in maritime leadership roles across the globe. Daryna Rozum, a maritime gender pay specialist at Spinnaker, reports. The maritime industry has made measurable strides towards greater gender equality over the past decade, but new data …",
+   "source": "Splash247",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "European Cocaine Seizures Hit Record Levels",
+   "link": "https://www.marinelink.com/news/european-cocaine-seizures-hit-record-545104",
+   "published": "2026-12-15T19:40:03+00:00",
+   "summary": "Criminal networks trafficking cocaine into Europe are deploying increasingly sophisticated vessels, new smuggling routes and advanced technology to unleash a \"tsunami\" of the drug, a European anti-drugs centre warned on Tuesday.The report by the Maritime Analysis and Operations Centre – Narcotics sa",
+   "source": "MarineLink",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Baltic Exchange defeats Mercuria in landmark tanker index battle",
+   "link": "https://splash247.com/baltic-exchange-defeats-mercuria-in-landmark-tanker-index-battle/",
+   "published": "2026-12-15T19:23:08+00:00",
+   "summary": "The Baltic Exchange has won a landmark legal battle with Swiss commodities trading giant Mercuria over its continued publication of a key VLCC freight benchmark following the outbreak of war in the Middle East. London’s High Court on Tuesday dismissed Mercuria’s claim that the Baltic should have suspended its TD3C index in early March following …",
+   "source": "Splash247",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Cosco and CNOOC venture picks GSI for $154m tanker pair",
+   "link": "https://splash247.com/cosco-and-cnooc-venture-picks-gsi-for-154m-tanker-pair/",
+   "published": "2026-12-15T19:15:10+00:00",
+   "summary": "Shanghai Beihai Shipping, the tanker venture backed by Chinese state-owned heavyweights CNOOC and Cosco, has selected Guangzhou Shipyard International (GSI) to build two LNG dual-fuel tankers in a deal worth RMB1.03bn ($154m). The CSSC-controlled shipbuilder emerged as the winner of a competitive tender for the 65,000 dwt newbuildings, beating Dalian Cosco Shipping Heavy Industry. The …",
+   "source": "Splash247",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Klaveness Combination Carriers lines up $53m double ship deal",
+   "link": "https://splash247.com/klaveness-combination-carriers-lines-up-53m-double-ship-deal/",
+   "published": "2026-12-15T19:12:17+00:00",
+   "summary": "Norwegian shipowner Klaveness Combination Carriers (KCC) has tapped the equity market to raise up to $60m to finance the acquisition of two combination carriers backed by long-term cargo commitments. The Oslo-listed company revealed in a filing that it was in advanced negotiations over a deal worth around $53m, including takeover expenses and working capital. The …",
+   "source": "Splash247",
+   "kind": "market",
+   "nordic": true
+  },
+  {
+   "title": "Vafias-backed C3is locks in bumper rates for tanker duo",
+   "link": "https://splash247.com/vafias-backed-c3is-locks-in-bumper-rates-for-tanker-duo/",
+   "published": "2026-12-15T19:08:30+00:00",
+   "summary": "Harry Vafias-backed C3is has secured fresh employment for two of its three tankers, locking in voyage charters at rates of up to $127,000 per day. The Nasdaq-listed Greek shipowner has fixed the 2010-built, 115,804 dwt aframax Afrapearl II at between $92,000 and $127,000 per day for a voyage lasting between 32 and 65 days. Meanwhile, …",
+   "source": "Splash247",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Belships builds up Japanese bulker orderbook",
+   "link": "https://splash247.com/belships-builds-up-japanese-bulker-orderbook/",
+   "published": "2026-12-15T18:51:00+00:00",
+   "summary": "Norwegian bulker owner Belships has returned to Japan’s Imabari Shipbuilding for two more ultramax newbuilds, extending its fleet renewal programme into the next decade. The Ivar Hansson Myklebust-led company has added a pair of 64,000 dwt vessels for delivery in 2030 to its fleet register, corroborating the latest reports by shipbrokers. No price or financing …",
+   "source": "Splash247",
+   "kind": "market",
+   "nordic": true
+  },
+  {
+   "title": "Judge Rejects Mercuria’s Tanker Rate Challenge Despite Flaws in Baltic Benchmark",
+   "link": "https://gcaptain.com/judge-rejects-mercurias-tanker-rate-challenge-despite-flaws-in-baltic-benchmark/",
+   "published": "2026-12-15T18:04:17+00:00",
+   "summary": "Oil trader Mercuria Energy Group lost a pivotal legal battle over the world’s main tanker rate in the wake of the Iran war, even as a London judge rebuked senior executives at the benchmark’s publisher over their handling of a rate they knew to be out of touch with market reality.",
+   "source": "gCaptain",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "EU States Back Indian Shipbreaking Yards After Months of Opposition",
+   "link": "https://gcaptain.com/eu-states-back-indian-shipbreaking-yards-after-months-of-opposition/",
+   "published": "2026-12-15T17:11:34+00:00",
+   "summary": "European Union member states have backed adding two Indian ship recycling operators to the bloc’s approved list, moving ahead despite European Parliament objections and months of opposition from environmental groups,...",
+   "source": "gCaptain",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Qatari LNG Tanker Damaged as Fresh Attacks Hit Hormuz Shipping",
+   "link": "https://gcaptain.com/qatari-lng-tanker-damaged-as-fresh-attacks-hit-hormuz-shipping/",
+   "published": "2026-12-15T17:03:09+00:00",
+   "summary": "A Qatari liquefied natural gas carrier has been damaged in the Strait of Hormuz as UK maritime authorities reported attacks involving an LNG tanker, another tanker and a bulk carrier...",
+   "source": "gCaptain",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "New Co-CEO takes over at Seascale Energy",
+   "link": "https://ship.energy/energy/new-co-ceo-takes-over-at-seascale-energy/",
+   "published": "2026-12-15T16:55:40+00:00",
+   "summary": "Gaetan Perret has officially taken over as co-CEO of Seascale Energy, the marine fuel procurement joint venture between Cargill’s Ocean Transportation business and Hafnia, following the retirement of Olivier ‘OJ’ Josse. As previously reported by ship.energy, Josse’s retirement from Cargill was announced in September. He departs after more than 36 years with the company In addition to confirming the leadership transit",
+   "source": "Bunkerspot",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "DNV and industry welcome Remi Eriksen back to work",
+   "link": "",
+   "published": "2026-12-15T16:41:06+00:00",
+   "summary": "Knut Ørbeck-Nilssen takes on newly created deputy group CEO role as Cristina Saenz de Santa Maria permanently assumes maritime leadership.",
+   "source": "Seatrade Maritime",
+   "kind": "market",
+   "nordic": true
+  },
+  {
+   "title": "Satellite Tracking Exposes Hundreds of Tankers Hiding Their True Locations",
+   "link": "https://gcaptain.com/satellite-images-expose-hundreds-of-tankers-hiding-their-true-locations/",
+   "published": "2026-12-15T16:16:33+00:00",
+   "summary": "Hundreds of tankers have broadcast false positions to conceal their movements, according to a new SkyTruth investigation that also identified a sanctioned crude carrier apparently assuming the identity of a...",
+   "source": "gCaptain",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "AET secures long-term charters for dual-fuel LNG VLCC newbuild pair",
+   "link": "https://ship.energy/energy/aet-secures-long-term-charters-for-dual-fuel-lng-vlcc-newbuild-pair/",
+   "published": "2026-12-15T15:52:54+00:00",
+   "summary": "Tanker owner and operator AET has announced it has signed long-term time charter agreements with an unnamed European oil and gas corporation for two newbuild LNG dual-fuel very large crude carriers (VLCCs) it has on order. The vessels are expected to be delivered in 2029, AET said in a statement issued yesterday (14 December). AET highlighted that this latest agreement follows recent orders for two LNG dual-fuel Suez",
+   "source": "Bunkerspot",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Bunker One’s MT China Spirit barge back in action in Itaqui",
+   "link": "https://ship.energy/energy/bunker-ones-mt-china-spirit-barge-back-in-action-in-itaqui/",
+   "published": "2026-12-15T15:51:54+00:00",
+   "summary": "Bunker One has announced that its MT China Spirit barge has resumed bunkering operations in Itaqui, Brazil after scheduled maintenance. The vessel has storage capacity for 14,200 metric tonnes (mt) of very low sulphur fuel oil (VLSFO) and 1,700 mt of low sulphur marine gas oil (LSMGO). It is able to supply at two anchorage options for vessels calling Itaqui. ‘Itaqui is an important part of our physical supply network",
+   "source": "Bunkerspot",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "COSCO Shipping delivers ‘world’s first’ 114,000 DWT methanol dual-fuel Aframax crude oil tanker",
+   "link": "https://ship.energy/information/cosco-shipping-delivers-worlds-first-114000-dwt-methanol-dual-fuel-aframax-crude-oil-tanker/",
+   "published": "2026-12-15T15:34:43+00:00",
+   "summary": "COSTO Shipping says it has named and delivered the world’s first 114,000 DWTmethanol dual-fuel Aframax crude oil tanker. In a post shared on LinkedIn, the liner shipping company said that the ship Fu Neng Bei Jing was delivered on 8 December, and has two methanol fuel tanks with a combined capacity of 4,000 cubic metres (cbm) as well as a total dual-fuel cruising range of 40,000 nautical miles. It also meets the IMO’",
+   "source": "Bunkerspot",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Red Sea container line redeployment gathers pace",
+   "link": "",
+   "published": "2026-12-15T13:31:25+00:00",
+   "summary": "Carriers are releasing network updates for 2027 with returns to the Red Sea route, as Linerlytica data shows Cape of Good Hope transits are tailing off fast",
+   "source": "Seatrade Maritime",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Venture Global, PetroChina pen 20-year LNG SPA",
+   "link": "https://lngprime.com/americas/venture-global-petrochina-pen-20-year-lng-spa/201613/",
+   "published": "2026-12-15T12:59:55+00:00",
+   "summary": "US LNG exporter Venture Global LNG has signed a 20-year LNG sales and purchase deal with PetroChina International.",
+   "source": "LNG Prime",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "LNG Prime announces collective breaks",
+   "link": "https://lngprime.com/corporate/lng-prime-announces-collective-breaks/201611/",
+   "published": "2026-12-15T12:58:21+00:00",
+   "summary": "US-based LNG Prime, the world’s premier LNG news and marketing platform, will be taking a collective two-week break during the upcoming holiday period, covering the final week of December 2026 and the first full week of January 2027. During this period, we will temporarily suspend all editorial and communication activities. This means there will be […]",
+   "source": "LNG Prime",
+   "kind": "market",
+   "nordic": false
+  },
+  {
    "title": "Kogas reports slightly lower gas sales in November",
    "link": "https://lngprime.com/asia/kogas-reports-slightly-lower-gas-sales-in-november/201579/",
    "published": "2026-12-15T10:27:38+00:00",
@@ -1597,7 +1915,7 @@
    "title": "Second Nakilat LNG carrier struck in Strait of Hormuz",
    "link": "",
    "published": "2026-12-15T07:00:33+00:00",
-   "summary": "The attack on a Nakilat and Teekay jv LNG carrier is the sixth on commercial shipping has been confirmed in the Strait of Hormuz in four-day period",
+   "summary": "The attack on a Nakilat and Teekay jv LNG carrier is the seventh on commercial shipping has been confirmed in the Strait of Hormuz in four-day period",
    "source": "Seatrade Maritime",
    "kind": "market",
    "nordic": false
@@ -12678,105 +12996,6 @@
    "published": "2026-11-16T01:35:00+00:00",
    "summary": "On October 19, US Energy Secretary Chris Wright told an audience in New York that Washington would move some ships from \"the bad-guy fleet to the good...",
    "source": "Maritime Executive",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "The Hardest Part of Maritime Regulation Begins After the Rule Is Written",
-   "link": "https://maritime-executive.com/article/hardest-part-maritime-regulation-after-the-rule",
-   "published": "2026-11-16T01:26:00+00:00",
-   "summary": "Maritime regulation is often discussed in terms of the rules themselves: what has been agreed, when it enters into force, and what ships, owners or op...",
-   "source": "Maritime Executive",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Steering Problem On Tanker Caused Collision In New Orleans",
-   "link": "https://gcaptain.com/steering-problem-on-tanker-caused-collision-in-new-orleans/",
-   "published": "2026-11-16T00:26:49+00:00",
-   "summary": "By Siddharth Cavale Nov 15 (Reuters) – The asphalt tanker vessel that struck a docked paddlewheel cruise boat in the Mississippi River at New Orleans last week experienced a steering problem in which its...",
-   "source": "gCaptain",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Tankers: A Crude Correction, But Rates Remain Well Above Historical Levels",
-   "link": "https://www.hellenicshippingnews.com/tankers-a-crude-correction-but-rates-remain-well-above-historical-levels/",
-   "published": "2026-11-15T22:00:59+00:00",
-   "summary": "A combination of factors have forced the tanker market rates lower this past month, but they still remain quite elevated by historical standards. In its latest weekly report, shipbroker Gibson said that “crude tanker freight rates have taken a beating this month albeit from unprecedented highs, with key benchmarks dropping more than 50%. The rout ...",
-   "source": "Hellenic Shipping News",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "IMO faces challenges in net-zero framework compliance without emissions cost",
-   "link": "https://www.hellenicshippingnews.com/imo-faces-challenges-in-net-zero-framework-compliance-without-emissions-cost/",
-   "published": "2026-11-15T22:00:58+00:00",
-   "summary": "Countries are struggling to design rules to make shipping companies comply with a new bunker regulation designed to reduce greenhouse gas emissions, a senior International Bunker Industry Association official said Nov. 12, as Washington leads opposition to financial punitive measures. International Maritime Organization member states, having failed to adopt the Net-Zero Framework as scheduled in ...",
-   "source": "Hellenic Shipping News",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Dry Bulk Shipping: Capesizes Retain Positive Momentum",
-   "link": "https://www.hellenicshippingnews.com/dry-bulk-shipping-capesizes-retain-positive-momentum-2/",
-   "published": "2026-11-15T22:00:58+00:00",
-   "summary": "Capesize The Capesize market maintained a positive trajectory throughout the week, with the Pacific emerging as the clear driver of overall gains. Despite some midweek volatility, improving miner demand and increasingly competitive fixing levels saw C5 recover strongly, climbing from $13.80 on Monday to $15.20 by Thursday, before easing back to $14.50–$14.60 towards the end ...",
-   "source": "Hellenic Shipping News",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "VLCC Deliveries Rise Fivefold as the Orderbook Builds",
-   "link": "https://www.hellenicshippingnews.com/vlcc-deliveries-rise-fivefold-as-the-orderbook-builds/",
-   "published": "2026-11-15T22:00:57+00:00",
-   "summary": "VLCC supply is starting to arrive. After a sharp rise in ordering, the first of the new tonnage is reaching the water, with deliveries already well ahead of last year. Using VesselsValue data, we look at what is on order, who is building it, and why owners keep ordering at near-record prices. VLCC deliveries have ...",
-   "source": "Hellenic Shipping News",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "VLCCs Remained Under Pressure Last Week",
-   "link": "https://www.hellenicshippingnews.com/vlccs-remained-under-pressure-last-week/",
-   "published": "2026-11-15T22:00:56+00:00",
-   "summary": "Clean LR2 The TC1 75kt MEG/Japan index ultimately ticked up by 8 points this week to WS1016, while the corresponding Baltic round-trip TCE edged up by $3,061 to $298,000/day. For the TC20 90kt MEG/UK-Continent run, the index rose by $264,000 to $19.23 million, corresponding to $297,300/day on Baltic round trip. The TC15 80kt Mediterranean/East index ...",
-   "source": "Hellenic Shipping News",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Imported Goods Keep Surging Through Southern California Ports",
-   "link": "https://gcaptain.com/imported-goods-keep-surging-through-southern-california-ports/",
-   "published": "2026-11-15T21:19:58+00:00",
-   "summary": "By Laura Curtis Nov 15, 2026, (Bloomberg)–Import containers moving through the US’s busiest trade hub passed the one million mark for the second time in October, as some firms bring in...",
-   "source": "gCaptain",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Hong Kong’s five-year clock",
-   "link": "https://splash247.com/hong-kongs-five-year-clock/",
-   "published": "2026-11-15T20:23:00+00:00",
-   "summary": "From tax reform and green bunkering to ship registration and a new partnership with Shanghai, the government in Hong Kong is pursuing an increasingly ambitious maritime strategy. The challenge is turning policy commitments into lasting commercial activity. The latest instalment from our new Hong Kong magazine, which is being distributed across the city’s maritime week. …",
-   "source": "Splash247",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Three Ships Struck By Drones In Black Sea Near Romanian Shipping Canal",
-   "link": "https://gcaptain.com/three-ships-struck-by-drones-in-black-sea-near-romanian-shipping-canal/",
-   "published": "2026-11-15T17:31:34+00:00",
-   "summary": "BUCHAREST, Nov 15 (Reuters) – Drones have struck three commercial ships in the Black Sea near Romania’s Sulina canal, Prime Minister Luca Niculescu said on Sunday, adding that his armed forces had scrambled fighter jets...",
-   "source": "gCaptain",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "American Heritage Captain, Crew and Tug Operators Hailed as Heroes After Mississippi River Capsizing",
-   "link": "https://gcaptain.com/american-heritage-captain-crew-and-tug-operators-hailed-as-heroes-after-mississippi-river-capsizing/",
-   "published": "2026-11-15T16:02:22+00:00",
-   "summary": "The captain and crew of the American Heritage, along with tugboat operators and first responders who rushed to the scene, are being hailed as heroes following Friday’s dramatic collision on...",
-   "source": "gCaptain",
    "kind": "market",
    "nordic": false
   }
