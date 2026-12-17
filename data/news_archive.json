@@ -1200,6 +1200,19 @@
    "nordic": true
   },
   {
+   "title": "Höegh Autoliners ASA: Completion of buy back of own shares to meet obligations arising from share incentive programs",
+   "link": "https://newsweb.oslobors.no/message/689345",
+   "published": "2026-12-17T16:59:33+00:00",
+   "source": "Oslo Børs",
+   "ticker": "HAUTO",
+   "company": "Höegh Autoliners ASA",
+   "category": "Own-share transaction",
+   "kind": "company",
+   "routine": true,
+   "rank": 8,
+   "nordic": true
+  },
+  {
    "title": "The Goldman Sachs Group, Inc. Disclosure in HIMALAYA SHIPPING LTD",
    "link": "https://newsweb.oslobors.no/message/689199",
    "published": "2026-12-17T07:15:55+00:00",
@@ -1493,11 +1506,236 @@
    "nordic": false
   },
   {
+   "title": "Hormuz and Wider Escalations Indicate the IRGC is Still in Charge",
+   "link": "https://maritime-executive.com/article/hormuz-and-wider-escalations-indicate-the-irgc-is-still-in-charge",
+   "published": "2026-12-17T18:08:22+00:00",
+   "summary": "A number of factors are behind the increased number of IRGC attacks on shipping this month. There has been a rise in attacks in the traditional danger...",
+   "source": "Maritime Executive",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Bidding Announcement of 72800t Bulk Carrier “DONG XING HAI TAI”",
+   "link": "https://www.hellenicshippingnews.com/bidding-announcement-of-72800t-bulk-carrier-dong-xing-hai-tai/",
+   "published": "2026-12-17T18:00:59+00:00",
+   "summary": "Entrusted by the transferor (the Seller), our company (the “Bidding Company”) is scheduled to hold an online public bidding (the “Bidding”) on the Shipbid website (www.shipbid.net) from 10:00 to 10:30 (Beijing Time) on January 08th, 2027 (the “Bidding Day”), which is hereby announced as follows: 1. Bidding Target Name: DONG XING HAI TAI (IMO No.: ...",
+   "source": "Hellenic Shipping News",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Wärtsilä to acquire machining operations from Konepaja Häkkinen to support the company growth",
+   "link": "https://www.hellenicshippingnews.com/wartsila-to-acquire-machining-operations-from-konepaja-hakkinen-to-support-the-company-growth/",
+   "published": "2026-12-17T18:00:57+00:00",
+   "summary": "Technology group Wärtsilä has agreed to acquire engine block machining operations from Finland-based Konepaja Häkkinen. This strategic acquisition is part of supporting the company’s growth and securing the additional machining capabilities and expertise needed to successfully deliver the growing volumes of the coming years, following the earlier announced expansion of the industrial capacity. The acquisition ...",
+   "source": "Hellenic Shipping News",
+   "kind": "market",
+   "nordic": true
+  },
+  {
+   "title": "Iran Says Two Tankers Hit Mines during Oil Transfers as Part of New Hormuz Management Phase",
+   "link": "https://www.hellenicshippingnews.com/iran-says-two-tankers-hit-mines-during-oil-transfers-as-part-of-new-hormuz-management-phase/",
+   "published": "2026-12-17T18:00:55+00:00",
+   "summary": "Iran’s Revolutionary Guards navy said on Thursday two oil tankers exploded and caught fire in the east of the Strait of Hormuz after striking naval mines, describing the incident as part of a new phase of maritime traffic management and control in the waterway. It said the two tankers were involved in a ship-to-ship transfer ...",
+   "source": "Hellenic Shipping News",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "The EU Circular Economy Act overlooks the strategic potential of ship recycling",
+   "link": "https://www.hellenicshippingnews.com/the-eu-circular-economy-act-overlooks-the-strategic-potential-of-ship-recycling/",
+   "published": "2026-12-17T18:00:53+00:00",
+   "summary": "On 15 December, the European Commission published the proposal for a Circular Economy Act (CEA). Previously expected to establish a base for material resilience and a more resource-efficient Europe, the current Act is more of a market harmonisation proposal rather than a breakthrough circular economy strategy. The NGO Shipbreaking Platform fully shares the concerns recently ...",
+   "source": "Hellenic Shipping News",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "LSCT: Ravano terminal’s development plan enters a new phase",
+   "link": "https://www.hellenicshippingnews.com/lsct-ravano-terminals-development-plan-enters-a-new-phase/",
+   "published": "2026-12-17T18:00:51+00:00",
+   "summary": "Production of the new equipment gets underway at ZPMC’s facilities in China, with an investment of approximately €90 million. The Ravano quay project is entering a new operational phase, with production now underway on the 22 new cranes for La Spezia Container Terminal (LSCT). The contract, awarded to ZPMC, a leading manufacturer of port handling ...",
+   "source": "Hellenic Shipping News",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "India Joins Search for Missing Crew After Tanker Lilac Attack Off Djibouti",
+   "link": "https://gcaptain.com/india-joins-search-for-missing-crew-after-tanker-lilac-attack-off-djibouti/",
+   "published": "2026-12-17T16:40:10+00:00",
+   "summary": "The Indian Navy is participating in search and rescue operations following the December 16 attack on the tanker Lilac off Djibouti, with two Indian nationals feared missing and officials issuing differing accounts...",
+   "source": "gCaptain",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Iran Hits at Least Eight Oil Tankers in a Day",
+   "link": "https://gcaptain.com/iran-hits-at-least-eight-oil-tankers-in-a-day/",
+   "published": "2026-12-17T16:37:34+00:00",
+   "summary": "Iran hit at least eight oil tankers in incidents across the Middle East in the last 24 hours, marking the biggest number of strikes in a single day since the US-Israeli war with Iran began in February, maritime security sources said on Thursday.",
+   "source": "gCaptain",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Port Hedland Completes Bypass to Guard Against Channel Blockages",
+   "link": "https://gcaptain.com/port-hedland-completes-bypass-to-guard-against-channel-blockages/",
+   "published": "2026-12-17T16:23:42+00:00",
+   "summary": "Australia’s Port Hedland has completed dredging of a 14-kilometer bypass channel designed to keep lightly loaded ships moving if a grounding blocks part of the main shipping route at one...",
+   "source": "gCaptain",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Enterprise Abandons SPOT Offshore Oil Export Project, Surrenders Federal License",
+   "link": "https://gcaptain.com/enterprise-abandons-spot-offshore-oil-export-project-surrenders-federal-license/",
+   "published": "2026-12-17T16:13:46+00:00",
+   "summary": "Enterprise Products Partners has abandoned its proposed Sea Port Oil Terminal off Texas, surrendering the federal license for a facility designed to export up to 2 million barrels of crude...",
+   "source": "gCaptain",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Kate Fineske Named President and CEO of the National Museum of the Great Lakes",
+   "link": "https://www.marinelink.com/news/kate-fineske-named-president-ceo-national-545180",
+   "published": "2026-12-17T15:44:02+00:00",
+   "summary": "The Board of Directors of the National Museum of the Great Lakes (NMGL) has announced that Executive Director Kate Fineske will assume the title of President and Chief Executive Officer, effective January 1, 2027.The change reflects the museum's growth…",
+   "source": "MarineLink",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "NEPTUN WERFT Delivers 75th Viking River Cruise Ship",
+   "link": "https://www.marinelink.com/news/neptun-werft-delivers-th-viking-river-545181",
+   "published": "2026-12-17T15:43:11+00:00",
+   "summary": "On December 15 in Lelystad, the Netherlands, NEPTUN WERFT handed over another river cruise ship to the Viking cruise line, with the official delivery taking place yesterday in Basel. The “Viking Sjofn” is the 75th river cruise ship the shipyard has built for Viking since 2010.",
+   "source": "MarineLink",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Mitsubishi Shipbuilding Receives 30 Orders for LNG Fuel Supply System for Imabari Vessels",
+   "link": "https://www.marinelink.com/news/mitsubishi-shipbuilding-receives-orders-545179",
+   "published": "2026-12-17T15:35:55+00:00",
+   "summary": "Mitsubishi Shipbuilding Co., Ltd., a part of Mitsubishi Heavy Industries (MHI) Group, has achieved a cumulative total of 30 orders for its marine high-pressure LNG Fuel Gas Supply System (FGSS) for vessels being built by Imabari Shipbuilding Co., Ltd.",
+   "source": "MarineLink",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Reach Subsea Vessels Receive First DNV AROS Class Notations",
+   "link": "https://www.marinelink.com/news/reach-subsea-vessels-receive-first-dnv-545177",
+   "published": "2026-12-17T15:28:10+00:00",
+   "summary": "DNV has awarded its first Autonomous and Remotely Operated Ships (AROS) class notations to two Reach Subsea vessels, Reach Remote 1 and 2. The AROS framework provides a flexible pathway for safely bringing autonomous and remotely operated vessel technologies from concept into operation.",
+   "source": "MarineLink",
+   "kind": "market",
+   "nordic": true
+  },
+  {
+   "title": "Flurry of attacks may mark record day in Middle East conflict",
+   "link": "",
+   "published": "2026-12-17T14:23:58+00:00",
+   "summary": "Up to eight tankers targeted in a single day in the Arabian Gulf, Strait of Hormuz and Gulf of Oman.",
+   "source": "Seatrade Maritime",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "EU Reimposes Sanctions on Three LNG Tankers After Russian Gas Deliveries",
+   "link": "https://gcaptain.com/eu-reimposes-sanctions-on-three-lng-tankers-after-russian-gas-deliveries/",
+   "published": "2026-12-17T14:13:44+00:00",
+   "summary": "The European Union has reimposed sanctions on three LNG carriers previously removed from its blacklist after their former owner, Japanese shipping company Mitsui O.S.K. Lines (MOL), assured Brussels they would no longer transport Russian gas.",
+   "source": "gCaptain",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Shearwater adds more time to TotalEnergies seismic campaign off Angola",
+   "link": "https://splash247.com/shearwater-adds-more-time-to-totalenergies-seismic-campaign-off-angola/",
+   "published": "2026-12-17T14:00:00+00:00",
+   "summary": "Norwegian seismic specialist Shearwater has secured additional work from TotalEnergies offshore Angola, extending its previously announced 4D seismic acquisition campaign by approximately two months. The latest award covers two surveys in Block 32, which the seismic vessel Amazon Conqueror will carry out using Shearwater’s Isometrix streamer technology. The new work will follow a four-month campaign …",
+   "source": "Splash247",
+   "kind": "market",
+   "nordic": true
+  },
+  {
+   "title": "China and Houthis Traded Red Sea Safe Passage for Arms Parts",
+   "link": "https://gcaptain.com/china-and-houthis-traded-red-sea-safe-passage-for-arms-parts/",
+   "published": "2026-12-17T13:41:15+00:00",
+   "summary": "China agreed to allow further flows of arms components to be shipped to the Tehran-backed Houthis in Yemen in return for safe passage for oil tankers through the Red Sea, according to Western security officials.",
+   "source": "gCaptain",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Wastewater-to-bio-methanol project receives UK funding boost",
+   "link": "https://ship.energy/information/wastewater-to-bio-methanol-project-receives-uk-funding-boost/",
+   "published": "2026-12-17T13:03:49+00:00",
+   "summary": "Cleantech company PuriFire Energy has been selected to receive £2.9 million in UK government funding to support a project that aims to produce bio-methanol from wastewater and wet organic waste. The funding, which brings Cambridge-based PuriFire Energy’s total funding to nearly £9 million, is part of the seventh round of the UK Government’s Clean Maritime Demonstration Competition (CMDC7), which was announced last we",
+   "source": "Bunkerspot",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Noble jackup lined up for North Sea CO2 well",
+   "link": "https://splash247.com/noble-jackup-lined-up-for-north-sea-co2-well/",
+   "published": "2026-12-17T13:00:00+00:00",
+   "summary": "Noble Corporation’s Noble Intrepid jackup is in line for up to 76 days of drilling and testing at the Northern Endurance Partnership’s carbon storage project in the UK sector of the southern North Sea. An environmental screening decision issued on December 16 names the rig for the EC01 carbon dioxide injection well in 56 m …",
+   "source": "Splash247",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Wood secures fresh work on three Irish Sea gas fields",
+   "link": "https://splash247.com/wood-secures-fresh-work-on-three-irish-sea-gas-fields/",
+   "published": "2026-12-17T12:00:00+00:00",
+   "summary": "Aberdeen-based engineering contractor Wood has secured a $68m deal from Spirit Energy covering three gas fields in the East Irish Sea and the terminal that processes their output. The three-year award covers North Morecambe, South Morecambe and Rhyl, as well as the Barrow Gas Terminal in Cumbria. Wood will support operations and maintenance, modify existing …",
+   "source": "Splash247",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "USTC selling transport and logistics business to Kuehne+Nagel",
+   "link": "https://ship.energy/information/ustc-selling-transport-and-logistics-business-to-kuehnenagel/",
+   "published": "2026-12-17T11:36:09+00:00",
+   "summary": "USTC, parent company of Bunker Holding, has agreed to sell FREJA Transport & Logistics Holding A/S to global transport and logistics group Kuehne+Nagel. FREJA currently sits within the USTC structure as SDK FREJA. In connection with the transaction, the transport and logistics operations will be separated from SDK FREJA, while SDK will ‘intensify its focus’ on developing its shipping business, with established operat",
+   "source": "Bunkerspot",
+   "kind": "market",
+   "nordic": false
+  },
+  {
    "title": "NextDecade’s Rio Grande LNG seeks approval for cooldown cargoes",
    "link": "https://lngprime.com/americas/nextdecades-rio-grande-lng-seeks-approval-for-cooldown-cargoes/201799/",
    "published": "2026-12-17T11:26:13+00:00",
    "summary": "US LNG developer NextDecade is seeking approval from the US Department of Energy to receive cooldown cargoes and re-export LNG from its Rio Grande LNG terminal in Texas as part of the commissioning process.",
    "source": "LNG Prime",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Eastern Pacific linked to Wallenius Wilhelmsen’s six-ship deal",
+   "link": "https://splash247.com/eastern-pacific-linked-to-wallenius-wilhelmsens-six-ship-deal/",
+   "published": "2026-12-17T11:26:00+00:00",
+   "summary": "Idan Ofer-controlled Eastern Pacific Shipping (EPS) has emerged as the counterparty behind Norwegian car carrier giant Wallenius Wilhelmsen’s latest fleet expansion deal involving six newbuilds. The Singapore-based shipowner has been linked to the sale of three 7,050 ceu vessels under construction, alongside an agreement to charter out three more ships of the same size for …",
+   "source": "Splash247",
+   "kind": "market",
+   "nordic": true
+  },
+  {
+   "title": "Port of London Authority to explore green shipping corridor for Ford automotive factory",
+   "link": "https://ship.energy/energy/port-of-london-authority-to-explore-green-shipping-corridor-for-ford-automotive-factory/",
+   "published": "2026-12-17T11:19:03+00:00",
+   "summary": "The Port of London Authority has announced it is to lead a consortium with Ford Motor Company and Arup to explore how an existing short-sea shipping route serving the car manufacturer’s Dagenham operations could transition towards a low- or zero-emission Green Shipping Corridor. The project is one of several to have received UK Government funding through the seventh round of the country’s Clean Maritime Demonstration",
+   "source": "Bunkerspot",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Maritime tech developer JJ&Companies raises $3.5 million in Series A funding",
+   "link": "https://ship.energy/energy/maritime-tech-developer-jjcompanies-raises-3-5-million-in-series-a-funding/",
+   "published": "2026-12-17T11:10:18+00:00",
+   "summary": "South Korea-based JJ&Companies – the developer of the J-IAS integrated control solution for alternative marine fuel gas supply systems (FGSS) – has announced that it will be using the KRW 4.7 billion ($3.5 million) raised in a Series A funding round to accelerate its expansion into the US market. In a statement issued yesterday (16 December) Joungho Jeon, the CEO of JJ&Companies, said: ‘With this funding, we will acc",
+   "source": "Bunkerspot",
    "kind": "market",
    "nordic": false
   },
@@ -1554,6 +1792,24 @@
    "source": "LNG Prime",
    "kind": "market",
    "nordic": false
+  },
+  {
+   "title": "Shell taps Halliburton for Malaysian deepwater expansion",
+   "link": "https://splash247.com/shell-taps-halliburton-for-malaysian-deepwater-expansion/",
+   "published": "2026-12-17T11:00:00+00:00",
+   "summary": "US oilfield services giant Halliburton has landed a multi-year contract from Shell for the third phase of the Malikai deepwater development offshore Malaysia. Sabah Shell Petroleum has picked Halliburton to supply well completion systems and sand control equipment, with engineering and project management also included in the deal. The Houston-based contractor has worked on Malikai …",
+   "source": "Splash247",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Nordic American Tankers pockets more than $100m for 16-year-old suezmax",
+   "link": "https://splash247.com/nordic-american-tankers-pockets-more-than-100m-for-16-year-old-suezmax/",
+   "published": "2026-12-17T10:40:00+00:00",
+   "summary": "Herbjørn Hansson-led Nordic American Tankers (NAT) has netted more than $100m from the sale of a 16-year-old suezmax, providing another striking illustration of the strength of the secondhand tanker market. The New York-listed owner revealed that the 2010-built Nordic Vega had changed hands for a net sum in excess of $100m. The identity of the …",
+   "source": "Splash247",
+   "kind": "market",
+   "nordic": true
   },
   {
    "title": "Has the Oil Industry Found a Way Around the Hormuz Crisis?",
@@ -1647,6 +1903,15 @@
   },
   {
    "title": "Saudi operated tanker sunk in attack off Djibouti",
+   "link": "",
+   "published": "2026-12-17T01:11:23+00:00",
+   "summary": "Four of 23 crew are missing and others injured are Dominica-flagged vessel struck by unknown projectile",
+   "source": "Seatrade Maritime",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Saudi operated tanker struck in attack off Djibouti",
    "link": "",
    "published": "2026-12-17T01:11:23+00:00",
    "summary": "Four of 23 crew are missing and others injured are Dominica-flagged vessel struck by unknown projectile",
@@ -12750,159 +13015,6 @@
    "source": "gCaptain",
    "kind": "market",
    "nordic": false
-  },
-  {
-   "title": "NTSB Warned of Mississippi River Passenger Vessel Collision Risks Nearly 30 Years Ago",
-   "link": "https://gcaptain.com/ntsb-warned-of-mississippi-river-passenger-vessel-collision-risks-nearly-30-years-ago/",
-   "published": "2026-11-17T18:10:55+00:00",
-   "summary": "Nearly three decades before a tanker slammed into a docked river cruise ship in New Orleans, the National Transportation Safety Board warned that passenger vessels along the Mississippi River waterfront...",
-   "source": "gCaptain",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "China Encourages AI, Exploration Cooperation With Chile",
-   "link": "https://www.marinelink.com/news/china-encourages-ai-exploration-544425",
-   "published": "2026-11-17T17:56:12+00:00",
-   "summary": "China and Chile should expand emerging cooperation in artificial intelligence, polar scientific expeditions and deep-sea exploration, Chinese President Xi Jinping told Chilean President Jose Antonio Kast on Tuesday, state media reported.Xi and…",
-   "source": "MarineLink",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Norway Backs Nuclear-Powered Offshore Vessel Project",
-   "link": "https://gcaptain.com/norway-backs-nuclear-powered-offshore-vessel-project/",
-   "published": "2026-11-17T16:29:00+00:00",
-   "summary": "Norway is moving a step closer to testing nuclear propulsion for commercial ships, with a consortium including shipbuilder VARD and offshore vessel operator Island Offshore securing NOK 20 million ($2...",
-   "source": "gCaptain",
-   "kind": "market",
-   "nordic": true
-  },
-  {
-   "title": "Hanwha Test-Fires Palletized Missile Launcher from Ship Off Mississippi Coast",
-   "link": "https://gcaptain.com/hanwha-test-fires-palletized-missile-launcher-from-ship-off-mississippi-coast/",
-   "published": "2026-11-17T15:52:39+00:00",
-   "summary": "South Korea’s Hanwha Aerospace and its U.S. subsidiary have successfully test-fired a Chunmoo guided missile from a vessel off the Mississippi coast, marking another step toward deploying precision-strike weapons aboard...",
-   "source": "gCaptain",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Seafarers injured as two vessels struck in Black Sea off Bulgaria",
-   "link": "",
-   "published": "2026-11-17T14:08:22+00:00",
-   "summary": "Two merchant vessels have sunk following reported drone attacks in the Black Sea, with several seafarers injured and 31 crew rescued.",
-   "source": "Seatrade Maritime",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Ethanol–biodiesel–diesel blends run reliably in pilot marine engine trial",
-   "link": "https://ship.energy/information/ethanol-biodiesel-diesel-blends-run-reliably-in-pilot-marine-engine-trial/",
-   "published": "2026-11-17T14:04:09+00:00",
-   "summary": "A Singapore pilot-scale trial of ethanol blends on a four-stroke marine diesel engine of harbour-craft size showed reliable operations, although the blends tested ‘are not yet a drop-in fuel under current rules’. This was one of the key findings published this week (16 November), alongside the executive summary to a new report, Feasibility Study on Adopting Ethanol as a Sustainable Marine Fuel for Ships in Singapore,",
-   "source": "Bunkerspot",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Interferry2026: Global Ferry Leaders Convened in Bangkok for 50th Annual Conference",
-   "link": "https://www.marinelink.com/news/interferry-global-ferry-leaders-convened-544413",
-   "published": "2026-11-17T13:07:03+00:00",
-   "summary": "The global ferry industry convened on the banks of the Chao Phraya River in Bangkok, Thailand, for the 50th annual Interferry conference. Half a century after its founding, the trade association brought together executives from major ferry groups…",
-   "source": "MarineLink",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Baltic Dry Index falls to 2893 down 28 points",
-   "link": "https://www.hellenicshippingnews.com/baltic-dry-index-falls-to-2893-down-28-points/",
-   "published": "2026-11-17T13:00:14+00:00",
-   "summary": "Today, Tuesday, November 17 2026, the Baltic Dry Index decreased by 28 points, reaching 2893 points. Baltic Dry Index is compiled by the London-based Baltic Exchange and covers prices for transported cargo such as coal, grain and iron ore. The index is based on a daily survey of agents all over the world. Baltic Dry ...",
-   "source": "Hellenic Shipping News",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Semco Maritime and PTSC bag Taiwan offshore wind deal",
-   "link": "https://splash247.com/semco-maritime-and-ptsc-bag-taiwan-offshore-wind-deal/",
-   "published": "2026-11-17T13:00:00+00:00",
-   "summary": "Denmark’s Semco Maritime and Vietnam’s PTSC Mechanical & Construction have secured an offshore substation contract for Copenhagen Infrastructure Partners’ (CIP) 600MW Fengmiao II offshore wind project in Taiwan. The agreement covers engineering, procurement, fabrication, and installation of the substation, which will form part of the wind farm’s electricity transmission infrastructure. Semco Maritime will handle engi",
-   "source": "Splash247",
-   "kind": "market",
-   "nordic": true
-  },
-  {
-   "title": "Independent investigation refutes $250m X-Press Pearl bribery allegation",
-   "link": "",
-   "published": "2026-11-17T12:53:13+00:00",
-   "summary": "A Sigma7 report found no evidence of allegations that $250m was paid to influence the Sri Lankan authorities in relation to compensation claims",
-   "source": "Seatrade Maritime",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Vietnam eyes more Russian LNG supplies",
-   "link": "https://lngprime.com/asia/vietnam-eyes-more-russian-lng-supplies/200110/",
-   "published": "2026-11-17T12:48:05+00:00",
-   "summary": "State-owned Petrovietnam is interested in buying liquefied natural gas (LNG) supplies from the Ust-Luga project in Russia's northwest Leningrad region.",
-   "source": "LNG Prime",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Frontera plans Colombian LNG power plant",
-   "link": "https://lngprime.com/americas/frontera-plans-colombian-lng-power-plant/200128/",
-   "published": "2026-11-17T12:47:11+00:00",
-   "summary": "Canadian firm Frontera Energy is evaluating entry into power generation, anchored by its FSRU-based LNG import facility in Cartagena, Colombia, which is expected to start operations in 2027.",
-   "source": "LNG Prime",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Neptune Robotics to Test AI Hull Cleaning on Louis Dreyfus Vessels",
-   "link": "https://www.marinelink.com/news/neptune-robotics-test-ai-hull-cleaning-544412",
-   "published": "2026-11-17T12:36:15+00:00",
-   "summary": "Louis Dreyfus Company (LDC) and Neptune Robotics have agreed to collaborate on robotic vessel hull cleaning trials in Singapore under an innovation program run by the Maritime and Port Authority of Singapore (MPA).The 18-month program will evaluate in-water hull inspection and cleaning technologies…",
-   "source": "MarineLink",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Incat Crowther to Design New Canadian Fast Response Workboat",
-   "link": "https://www.marinelink.com/news/incat-crowther-design-new-canadian-fast-544410",
-   "published": "2026-11-17T12:20:01+00:00",
-   "summary": "Incat Crowther has been selected by Canadian marine transportation company West Coast Launch to design a new fast response workboat and crew transfer vessel (CTV), with construction assigned to Canadian shipyard Bracewell Marine.The new 25.8-metre vessel will be based on the design of Aurora…",
-   "source": "MarineLink",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Fincantieri's WASS, Bharat Dynamics Partner on Underwater Defense Systems in India",
-   "link": "https://www.marinelink.com/news/fincantieris-wass-bharat-dynamics-partner-544409",
-   "published": "2026-11-17T12:14:52+00:00",
-   "summary": "Fincantieri subsidiary WASS Submarine Systems and India's Bharat Dynamics Limited (BDL) have signed a Memorandum of Understanding (MoU) to explore industrial cooperation in heavyweight torpedoes and underwater countermeasure systems, supporting…",
-   "source": "MarineLink",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Bangladesh seeks adviser for Matarbari LNG terminal",
-   "link": "https://lngprime.com/asia/bangladesh-seeks-adviser-for-matarbari-lng-terminal/200117/",
-   "published": "2026-11-17T12:04:34+00:00",
-   "summary": "Bangladesh is seeking to hire advisers or consultants for the planned onshore liquefied natural gas (LNG) import terminal at Matarbari, Cox’s",
-   "source": "LNG Prime",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "TechnipFMC extends charter of DOF CSV",
-   "link": "https://splash247.com/technipfmc-extends-charter-of-dof-csv/",
-   "published": "2026-11-17T12:00:00+00:00",
-   "summary": "Norwegian offshore vessel owner DOF has secured a new contract from TechnipFMC for its subsea construction vessel (CSV) Skandi Africa, extending a partnership that dates back more than a decade. DOF has classified the agreement as very large, valued at between $100m and $200m, and it will commence immediately after the vessel’s existing commitment. Built …",
-   "source": "Splash247",
-   "kind": "market",
-   "nordic": true
   }
  ]
 }
