@@ -902,57 +902,6 @@
    "nordic": true
   },
   {
-   "title": "Key information relating to the cash dividend to be paid by Golar LNG Limited (Ticker: GLNG)",
-   "link": "https://newsweb.oslobors.no/message/686815",
-   "published": "2026-11-18T12:01:36+00:00",
-   "source": "Oslo Børs",
-   "ticker": "GLNG",
-   "company": "Golar LNG Limited",
-   "category": "Regulated information",
-   "kind": "company",
-   "routine": false,
-   "rank": 2,
-   "nordic": true
-  },
-  {
-   "title": "BULK CARRIERS CORP. REPORTS NET PROFIT OF $141.9 MILLION FOR THE THIRD QUARTER OF 2026,",
-   "summary": "DECLARES QUARTERLY DIVIDEND OF $1.00 PER SHARE, THE HIGHEST SINCE THE THIRD QUARTER OF 2022",
-   "link": "https://www.sec.gov/Archives/edgar/data/1386716/000095015726001277/form6-k.htm",
-   "published": "2026-11-18T12:00:00+00:00",
-   "source": "SEC EDGAR",
-   "ticker": "SBLK",
-   "company": "Star Bulk Carriers",
-   "category": "6-K",
-   "kind": "company",
-   "rank": 2
-  },
-  {
-   "title": "Golar LNG Limited Interim results for the period ended September 30, 2026",
-   "link": "https://newsweb.oslobors.no/message/686812",
-   "published": "2026-11-18T11:59:19+00:00",
-   "source": "Oslo Børs",
-   "ticker": "GLNG",
-   "company": "Golar LNG Limited",
-   "category": "Regulated information",
-   "kind": "company",
-   "routine": false,
-   "rank": 2,
-   "nordic": true
-  },
-  {
-   "title": "Key information relating to the cash dividend to be paid by Golar LNG Limited (Ticker: GLNG)",
-   "link": "https://newsweb.oslobors.no/message/686811",
-   "published": "2026-11-18T11:57:51+00:00",
-   "source": "Oslo Børs",
-   "ticker": "GLNG",
-   "company": "Golar LNG Limited",
-   "category": "Regulated information",
-   "kind": "company",
-   "routine": false,
-   "rank": 2,
-   "nordic": true
-  },
-  {
    "title": "Capital Tankers Corp.   Approval and publication of prospectus and transfer of listing from Euronext Growth Oslo to Euronext Oslo Børs",
    "link": "https://newsweb.oslobors.no/message/687310",
    "published": "2026-11-24T14:59:06+00:00",
@@ -1432,19 +1381,6 @@
    "routine": true,
    "rank": 8,
    "nordic": true
-  },
-  {
-   "title": "NOTIFICATION OF MAJOR HOLDINGS",
-   "link": "https://newsweb.oslobors.no/message/686853",
-   "published": "2026-11-18T13:16:16+00:00",
-   "source": "Oslo Børs",
-   "ticker": "HSHP",
-   "company": "Himalaya Shipping Ltd",
-   "category": "Shareholding disclosure",
-   "kind": "company",
-   "routine": true,
-   "rank": 8,
-   "nordic": true
   }
  ],
  "market": [
@@ -1467,6 +1403,141 @@
    "nordic": false
   },
   {
+   "title": "Agora Shipbroking Corporation: Snapshot of Commercial Indicators Report – Week 51 2026",
+   "link": "https://www.hellenicshippingnews.com/agora-shipbroking-corporation-snapshot-of-commercial-indicators-report-week-51-2026/",
+   "published": "2026-12-18T18:00:00+00:00",
+   "summary": "Source: AGORA SHIPBROKING CORPORATION",
+   "source": "Hellenic Shipping News",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Romania Searches for Missing Cargo Ship Captain",
+   "link": "https://www.marinelink.com/news/romania-searches-missing-cargo-ship-545219",
+   "published": "2026-12-18T17:05:11+00:00",
+   "summary": "Romanian authorities were searching on Friday for the missing captain of an oil and chemical tanker that caught fire in the Black Sea near the country's coast, the Romanian Naval Authority said.The Panama-flagged ORIS SOFI caught fire six nautical miles south of Romania's Sulina Canal…",
+   "source": "MarineLink",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Eight Countries Meet in Berlin to Discuss Shipping Security",
+   "link": "https://www.marinelink.com/news/eight-countries-meet-berlin-discuss-545218",
+   "published": "2026-12-18T17:04:35+00:00",
+   "summary": "Foreign ministers from eight countries met in Berlin on Friday in search of ways to end conflicts threatening vital shipping routes and driving up energy and food prices.The closed-door talks from midday were intended to focus on threats to shipping in the Black Sea…",
+   "source": "MarineLink",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Gulf Shipping Attacks Reach Wartime High",
+   "link": "https://gcaptain.com/gulf-shipping-attacks-reach-wartime-high/",
+   "published": "2026-12-18T16:37:20+00:00",
+   "summary": "Iranian attacks on merchant shipping in the Gulf have reached their highest intensity since the war began, according to Orbital Risk Intelligence, with 14 ships struck over four days and...",
+   "source": "gCaptain",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Fincantieri Wins $1.2 Billion Contract to Build Four U.S. Navy Landing Ships",
+   "link": "https://gcaptain.com/fincantieri-wins-1-2-billion-contract-to-build-four-u-s-navy-landing-ships/",
+   "published": "2026-12-18T16:22:31+00:00",
+   "summary": "Fincantieri Marine Group has won a contract worth approximately $1.2 billion to build four landing ships for the U.S. Navy, securing the lead shipyard role in a program that could...",
+   "source": "gCaptain",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "VEER Norway to build two LH2 bulk carriers following NOK 600 million Enova funding injection",
+   "link": "https://ship.energy/information/veer-norway-to-build-two-lh2-bulk-carriers-following-nok-600-million-enova-funding-injection/",
+   "published": "2026-12-18T15:59:03+00:00",
+   "summary": "VEER Norway AS has unveiled plans to build two self-unloading, hydrogen-powered bulk carriers after having received NOK 600 million (approximately $60 million) funding from Norwegian state funding enterprise Enova. According to a statement issued today (18 December) via the Zero Emissions Ship Technology Association (ZESTAs), VEER said the 26,000 DWT SPARSTONE vessels will be designed to transport minerals and other ",
+   "source": "Bunkerspot",
+   "kind": "market",
+   "nordic": true
+  },
+  {
+   "title": "Greek operator fined $2m over concealed oily-waste discharges",
+   "link": "",
+   "published": "2026-12-18T15:53:53+00:00",
+   "summary": "Interunity Management sentenced for APPS violations aboard tanker Symi after USCG found false oil record book",
+   "source": "Seatrade Maritime",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Christine Duffy to retire as Carnival Cruise Line President",
+   "link": "https://ship.energy/information/christine-duffy-to-retire-as-carnival-cruise-line-president/",
+   "published": "2026-12-18T15:43:51+00:00",
+   "summary": "Carnival Corporation has announced that Christine Duffy is to retire as President of Carnival Cruise Line. Duffy, who has led Carnival Cruise Line for 12 years, will step down from her role on 2 February, the cruise company said in a statement today (18 December). Duffy will be succeeded by the president of Princess Cruises, Gus Antorcha. The chief commercial officer of Princess, Jim Berra, will be promoted to presid",
+   "source": "Bunkerspot",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "EU Forces Board Tanker in Gulf of Aden for Flag Verification",
+   "link": "https://maritime-executive.com/article/eu-forces-board-tanker-in-gulf-of-aden-for-flag-verification",
+   "published": "2026-12-18T14:49:25+00:00",
+   "summary": "The EU is continuing its efforts to confirm the identity of stateless vessels, with EUNAVFOR Atalanta reporting a boarding operation in the Gulf of Ad...",
+   "source": "Maritime Executive",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "UK-backed project to measure fuel savings from energy saving devices on three vessels",
+   "link": "https://ship.energy/technology/uk-backed-project-to-measure-fuel-savings-from-energy-saving-devices-on-three-vessels/",
+   "published": "2026-12-18T14:18:24+00:00",
+   "summary": "Glasgow-based EcoNavis Solutions is to lead a UK consortium that will fit energy-saving devices to three working ships and measure the fuel they save in service. The ECO-VORTEX project is part of the Clean Maritime Demonstration Competition Round 7 (CMDC7), funded by UK Government through the UK Shipping Office for Reducing Emissions (UK SHORE). It will measure the in-service performance of EcoNavis Solutions’ Eco Bo",
+   "source": "Bunkerspot",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Europe to Cut Off No. 2 LNG Supplier Russia in Middle of Winter",
+   "link": "https://gcaptain.com/europe-to-cut-off-no-2-lng-supplier-russia-in-middle-of-winter/",
+   "published": "2026-12-18T13:44:26+00:00",
+   "summary": "Europe is about to cut off its second-largest source of liquefied natural gas at a particularly precarious moment, with gas reserves running low, energy bills set to rise and the coldest months of winter still ahead.",
+   "source": "gCaptain",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Eight Nations Discuss Shipping Security in Berlin",
+   "link": "https://gcaptain.com/eight-nations-discuss-shipping-security-in-berlin/",
+   "published": "2026-12-18T13:42:13+00:00",
+   "summary": "Foreign ministers from eight countries will meet in Berlin on Friday to discuss diplomatic efforts to end conflicts threatening vital shipping routes and driving up energy and food prices.",
+   "source": "gCaptain",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Italian Navy Taps Fincantieri-Leonardo JV for New AGS Vessel",
+   "link": "https://www.marinelink.com/news/italian-navy-taps-fincantierileonardo-jv-545211",
+   "published": "2026-12-18T12:23:19+00:00",
+   "summary": "Orizzonte Sistemi Navali (OSN), a joint venture between Fincantieri and Leonardo, has signed a contract with Italy's Directorate of Naval Armaments (NAVARM) to develop and build a next-generation Auxiliary General Survey (AGS) vessel for the Italian Navy…",
+   "source": "MarineLink",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Fincantieri Bags $1.2B Deal for Four US Navy Landing Ships",
+   "link": "https://www.marinelink.com/news/fincantieri-bags-b-deal-four-us-navy-545210",
+   "published": "2026-12-18T12:13:57+00:00",
+   "summary": "Italian shipbuilding group Fincantieri has secured a contract worth approximately $1.2 billion to build four McClung-class Landing Ship Medium (LSM) vessels for the U.S. Navy, with options for three additional ships that could lift the total…",
+   "source": "MarineLink",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Sing Fuels launches new environmental services offering",
+   "link": "https://ship.energy/information/sing-fuels-launches-new-environmental-services-offering-including-emissions-trading-and-alternative-fuels-sourcing/",
+   "published": "2026-12-18T11:40:14+00:00",
+   "summary": "Singapore based bunker trader Sing Fuels has announced the launch of Maritime Environmental Markets, a new initiative that brings together EU ETS and UK ETS emissions trading, FuelEU Maritime pooling; including compliance surplus and deficit matching and biofuels, bio-LNG, bio-methanol and renewable fuel of non-biological origin (RFNBOs) sourcing. In a statement sent to ship.energy yesterday (17 December), Tom Stany,",
+   "source": "Bunkerspot",
+   "kind": "market",
+   "nordic": false
+  },
+  {
    "title": "Atlantic LNG rates down, Pacific rates up this week",
    "link": "https://lngprime.com/americas/atlantic-lng-rates-down-pacific-rates-up-this-week/201836/",
    "published": "2026-12-18T11:12:58+00:00",
@@ -1485,13 +1556,40 @@
    "nordic": false
   },
   {
+   "title": "European bunker demand under pressure as policy reshapes buying",
+   "link": "https://www.hellenicshippingnews.com/european-bunker-demand-under-pressure-as-policy-reshapes-buying/",
+   "published": "2026-12-18T11:00:59+00:00",
+   "summary": "European conventional bunker fuel demand could weaken in 2027 as emissions regulations weigh on consumption, although shifting compliance costs and relatively cheap alternatives to biofuels could reshape fuel purchasing patterns, according to market watchers and industry participants. S&P Global Energy CERA projects European consumption of marine gasoil falling 2.4% year over year to around 315,000 ...",
+   "source": "Hellenic Shipping News",
+   "kind": "market",
+   "nordic": false
+  },
+  {
    "title": "Ageing fleet increases need for ship recycling capacity",
    "link": "https://www.hellenicshippingnews.com/ageing-fleet-increases-need-for-ship-recycling-capacity/",
-   "published": "2026-12-18T11:00:51+00:00",
+   "published": "2026-12-18T11:00:57+00:00",
    "summary": "New analysis from Danish Shipping shows that the global fleet is ageing while the number of ships being recycled has fallen sharply. As new, more energy-efficient ships enter service, the need for responsible ship recycling capacity is growing rapidly. Danish Shipping therefore welcomes the EU’s decision to approve two ship recycling facilities in India, the ...",
    "source": "Hellenic Shipping News",
    "kind": "market",
    "nordic": true
+  },
+  {
+   "title": "LNG and biofuels fuelled FuelEU’s first-year surplus market – DNV",
+   "link": "https://www.hellenicshippingnews.com/lng-and-biofuels-fuelled-fueleus-first-year-surplus-market-dnv/",
+   "published": "2026-12-18T11:00:55+00:00",
+   "summary": "LNG and biofuels generated most of the compliance surplus in the first year of FuelEU Maritime despite accounting for a small share of the energy consumed by ships, according to classification society DNV. DNV’s findings are based on the 2025 FuelEU Maritime compliance year, for which compliance balances were settled in 2026. Fossil fuels accounted ...",
+   "source": "Hellenic Shipping News",
+   "kind": "market",
+   "nordic": true
+  },
+  {
+   "title": "AI is not the hero. Data quality is",
+   "link": "https://www.hellenicshippingnews.com/ai-is-not-the-hero-data-quality-is/",
+   "published": "2026-12-18T11:00:53+00:00",
+   "summary": "Everybody is talking about AI. But far fewer people are asking about the data that feeds it. For me, that is the story of 2026. This is my fourth year writing Miros’ annual recap, and the biggest shift I saw this year was not in technology. It was in mindset. Operators are realizing that AI ...",
+   "source": "Hellenic Shipping News",
+   "kind": "market",
+   "nordic": false
   },
   {
    "title": "Avenir LNG signs shipbuilding contract for two LNG bunker and supply vessels",
@@ -12857,114 +12955,6 @@
    "published": "2026-11-18T17:59:29+00:00",
    "summary": "Most Gulf stocks closed lower on Wednesday following Iran's strike on Kuwait, the first since September, targeting US drone and missile sites and raising fears of further escalation after Washington hit Qeshm Island.Iran's army said it targeted US installations at Kuwait’s Ali Al Salem base…",
    "source": "MarineLink",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "More U.S. LNG Cargoes Divert to Europe in Relief for Tight Market",
-   "link": "https://gcaptain.com/more-u-s-lng-cargoes-divert-to-europe-in-relief-for-tight-market/",
-   "published": "2026-11-18T17:58:30+00:00",
-   "summary": "More liquefied natural gas vessels have diverted toward Europe in recent days, bolstering supplies in a tight market and pressuring prices.",
-   "source": "gCaptain",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Houston Ship Pilot Faces Historic Manslaughter Charge After Fatal Collision",
-   "link": "https://gcaptain.com/houston-ship-pilot-faces-historic-manslaughter-charge-after-fatal-collision/",
-   "published": "2026-11-18T17:18:41+00:00",
-   "summary": "A Houston ship pilot has been indicted on a federal seaman’s manslaughter charge over a deadly 2024 collision in the Houston Ship Channel, in what federal officials describe as the...",
-   "source": "gCaptain",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Dr Grahaeme Henderson calls for 'zero suicides' in shipping",
-   "link": "",
-   "published": "2026-11-18T13:52:02+00:00",
-   "summary": "Addressing delegates in Dubai and seafarers worldwide, Henderson urges maritime leaders to adopt a new industry-wide framework to tackle mental health stigma at sea.",
-   "source": "Seatrade Maritime",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "One missing, 11 injured in attack on ADNOC tanker in Hormuz",
-   "link": "",
-   "published": "2026-11-18T12:31:38+00:00",
-   "summary": "An ADNOC product tanker Navig8 Messi has been attacked for the second time in four months in the Strait of Hormuz",
-   "source": "Seatrade Maritime",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Crestal Group subsidiary looking to build up bunkering activities in Africa and North America",
-   "link": "https://ship.energy/energy/crestal-group-subsidiary-looking-to-build-up-bunkering-activities-in-africa-and-north-america/",
-   "published": "2026-11-18T12:23:24+00:00",
-   "summary": "The Nigeria-based diversified business group Crestal Group Ltd has informed ship.energy that it is looking to develop new physical bunker supply infrastructure in West Africa, while also focusing on petroleum trading activities in North America. In an email sent to ship.energy today (18 November), the company said that its Nigerian-based energy subsidiary, JuWonEnergies Ltd, West Africa, is focused on oil and gas tra",
-   "source": "Bunkerspot",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Golar secures long-lead items for fifth FLNG",
-   "link": "https://lngprime.com/europe/golar-secures-long-lead-items-for-fifth-flng/200206/",
-   "published": "2026-11-18T12:01:10+00:00",
-   "summary": "Floating LNG player Golar LNG said it had reserved long-lead items for a potential fifth FLNG due to strong demand.",
-   "source": "LNG Prime",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Neo Next+ snaps up EnQuest’s North Sea business in $960m deal",
-   "link": "https://splash247.com/neo-next-snaps-up-enquests-north-sea-business-in-960m-deal/",
-   "published": "2026-11-18T12:00:00+00:00",
-   "summary": "UK offshore producer Neo Next+ Energy has agreed to acquire EnQuest’s entire UK upstream oil and gas business in a deal worth up to $960m, further consolidating its position as the largest producer on the UK Continental Shelf. The transaction involves acquiring EnQuest Britain Limited for $840m in upfront cash, with a further $120m potentially …",
-   "source": "Splash247",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Acta Marine marks completion of fourth methanol dual fuel CSOV",
-   "link": "https://ship.energy/energy/acta-marine-marks-completion-of-fourth-methanol-dual-fuel-csov/",
-   "published": "2026-11-18T11:56:53+00:00",
-   "summary": "Acta Marine has announced the delivery of Acta Aquarius, the fourth and final vessel in its series of next-generation Walk-to-Work (W2W) DP2 Construction Service Operation Vessels (CSOVs), built by Tersan Shipyard in Yalova, Turkey. The Acta Aquarius joins sister ships Acta Pegasus, Acta Hercules and Acta Gemini, and the delivery completes a key fleet expansion programme for Acta Marine. The vessels also feature batt",
-   "source": "Bunkerspot",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "DWE and BASF team up to accelerate deployment of modular methanol production facilities",
-   "link": "https://ship.energy/energy/dwe-and-basf-team-up-to-accelerate-deployment-of-modular-methanol-production-facilities/",
-   "published": "2026-11-18T11:46:43+00:00",
-   "summary": "DWE GmbH and BASF have announced a collaboration that they say will support sustainable methanol production By combining DWE’s Power-to-Liquid (PtL) process technology with BASF’s advanced SYNSPIRE methanol synthesis catalysts, the two companies aim to boost the growth of synthetic methanol as an alternative to fossil-based methanol. DWE has developed a standardised modular sustainable methanol synthesis concept. ‘Th",
-   "source": "Bunkerspot",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Eiffage secures offshore converter platform contract in Germany",
-   "link": "https://splash247.com/eiffage-secures-offshore-converter-platform-contract-in-germany/",
-   "published": "2026-11-18T11:45:00+00:00",
-   "summary": "French construction group Eiffage has secured a contract to fabricate the jacket foundation for the LanWin beta offshore converter platform in the German North Sea. Dragados Offshore awarded the contract to Eiffage’s Belgian subsidiary, Smulders, as part of TenneT’s 2 GW LanWin2 offshore grid connection project. Smulders will manufacture the steel jacket at its production …",
-   "source": "Splash247",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "ExxonMobil’s Rovuma LNG gets OK from Mozambique",
-   "link": "https://lngprime.com/lng-terminals/exxonmobils-rovuma-lng-gets-ok-from-mozambique/200197/",
-   "published": "2026-11-18T11:44:55+00:00",
-   "summary": "The government of Mozambique has approved the amended plan of development for the ExxonMobil-led Rovuma LNG project.",
-   "source": "LNG Prime",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Nine shipping industry member associations press IMO to reach consensus on Net Zero Framework",
-   "link": "https://ship.energy/information/nine-shipping-industry-member-associations-press-imo-to-reach-consensus-on-net-zero-framework/",
-   "published": "2026-11-18T11:38:23+00:00",
-   "summary": "Nine shipping industry member associations have released a joint statement ahead of the 85th Marine Environment Protection Committee (MEPC 85) meeting calling on International Maritime Organization (IMO) member states ‘to agree on a global framework of practical, effective and fit for purpose regulations to help decarbonise international shipping’. The joint statement issued today (18 November) by BIMCO, CLIA, IBIA, ",
-   "source": "Bunkerspot",
    "kind": "market",
    "nordic": false
   }
