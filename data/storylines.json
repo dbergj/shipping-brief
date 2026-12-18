@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T11:55:19+00:00",
+ "updated": "2026-12-18T11:35:27+00:00",
  "stories": [
   {
    "id": "lng-freight-slide",
@@ -19,14 +19,14 @@
     "LNG Shipping Market Under Pressure"
    ],
    "first_seen": "2026-12-06",
-   "last_update": "2026-12-17",
-   "days_running": 12,
+   "last_update": "2026-12-18",
+   "days_running": 13,
    "days_since_update": 0
   },
   {
    "id": "hormuz-vessel-attacks",
    "title": "Attacks and escalation around Hormuz",
-   "status": "watch",
+   "status": "closed",
    "what": "Attacks on commercial shipping in and around the Strait of Hormuz continue. A tanker was struck by an unidentified projectile 18 nautical miles east of Fujairah, and disruption to Qatari LNG shipments is reshaping gas trade flows.",
    "why_it_matters": "Hull strikes raise war-risk premiums for Arabian Gulf liftings, slow transits and shrink the pool of willing owners, reshaping crude, product and gas ton-miles.",
    "latest": null,
@@ -43,8 +43,8 @@
    ],
    "first_seen": "2026-10-30",
    "last_update": "2026-12-06",
-   "days_running": 49,
-   "days_since_update": 11
+   "days_running": 50,
+   "days_since_update": 12
   },
   {
    "id": "imo-netzero-framework",
@@ -66,8 +66,8 @@
     "UK Government investing £121 million to advance cleaner shipping"
    ],
    "first_seen": "2026-11-24",
-   "last_update": "2026-12-17",
-   "days_running": 24,
+   "last_update": "2026-12-18",
+   "days_running": 25,
    "days_since_update": 0
   },
   {
@@ -88,8 +88,8 @@
     "MSC Buys Former ‘Newnew Polar Bear’, Vessel With Arctic and Baltic Sea Incident History"
    ],
    "first_seen": "2026-12-02",
-   "last_update": "2026-12-17",
-   "days_running": 16,
+   "last_update": "2026-12-18",
+   "days_running": 17,
    "days_since_update": 0
   },
   {
@@ -111,8 +111,8 @@
    ],
    "first_seen": "2026-11-19",
    "last_update": "2026-12-04",
-   "days_running": 29,
-   "days_since_update": 13
+   "days_running": 30,
+   "days_since_update": 14
   },
   {
    "id": "us-blockade-iran-ports",
@@ -132,8 +132,8 @@
    ],
    "first_seen": "2026-11-28",
    "last_update": "2026-11-29",
-   "days_running": 20,
-   "days_since_update": 18
+   "days_running": 21,
+   "days_since_update": 19
   }
  ]
 }
