@@ -837,71 +837,6 @@
    "nordic": true
   },
   {
-   "title": "Euronext Oslo Børs - Vedtak om opptak til handel - Capital Tankers Corp.",
-   "link": "https://newsweb.oslobors.no/message/686914",
-   "published": "2026-11-19T10:28:10+00:00",
-   "source": "Oslo Børs",
-   "ticker": "CAPT",
-   "company": "Capital Tankers Corp.",
-   "category": "Regulated information",
-   "kind": "company",
-   "routine": false,
-   "rank": 2,
-   "nordic": true
-  },
-  {
-   "title": "Euronext Oslo Børs - Decision on admission to trading - Capital Tankers Corp.",
-   "link": "https://newsweb.oslobors.no/message/686913",
-   "published": "2026-11-19T10:28:10+00:00",
-   "source": "Oslo Børs",
-   "ticker": "CAPT",
-   "company": "Capital Tankers Corp.",
-   "category": "Regulated information",
-   "kind": "company",
-   "routine": false,
-   "rank": 2,
-   "nordic": true
-  },
-  {
-   "title": "Navios Maritime Partners L.P. Q3 2026 Form 6-K",
-   "link": "https://newsweb.oslobors.no/message/686901",
-   "published": "2026-11-19T08:23:31+00:00",
-   "source": "Oslo Børs",
-   "ticker": "NMMP",
-   "company": "Navios Maritime Partners L.P.",
-   "category": "Regulated information",
-   "kind": "company",
-   "routine": false,
-   "rank": 2,
-   "nordic": true
-  },
-  {
-   "title": "Key information relating to the cash dividend to be paid by Höegh Autoliners ASA",
-   "link": "https://newsweb.oslobors.no/message/686885",
-   "published": "2026-11-19T06:35:00+00:00",
-   "source": "Oslo Børs",
-   "ticker": "HAUTO",
-   "company": "Höegh Autoliners ASA",
-   "category": "Regulated information",
-   "kind": "company",
-   "routine": false,
-   "rank": 2,
-   "nordic": true
-  },
-  {
-   "title": "Höegh Autoliners ASA: Third quarter results and distribution of dividends",
-   "link": "https://newsweb.oslobors.no/message/686882",
-   "published": "2026-11-19T06:30:00+00:00",
-   "source": "Oslo Børs",
-   "ticker": "HAUTO",
-   "company": "Höegh Autoliners ASA",
-   "category": "Regulated information",
-   "kind": "company",
-   "routine": false,
-   "rank": 2,
-   "nordic": true
-  },
-  {
    "title": "Capital Tankers Corp.   Approval and publication of prospectus and transfer of listing from Euronext Growth Oslo to Euronext Oslo Børs",
    "link": "https://newsweb.oslobors.no/message/687310",
    "published": "2026-11-24T14:59:06+00:00",
@@ -1403,11 +1338,137 @@
    "nordic": false
   },
   {
+   "title": "Japan’s Defense Budget Increased 54% as It Ponders Nuclear Submarines",
+   "link": "https://maritime-executive.com/article/japan-s-defense-budget-increased-54-as-it-ponders-nuclear-submarines",
+   "published": "2026-12-19T00:11:42+00:00",
+   "summary": "Japan’s cabinet has formally adopted a new National Security Strategy, and with it a Defense Buildup Program and budget for the next five years. Over...",
+   "source": "Maritime Executive",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Carnival Cruise Line President Christine Duffy to Retire",
+   "link": "https://maritime-executive.com/article/carnival-cruise-line-president-christine-duffy-to-retire",
+   "published": "2026-12-18T23:54:11+00:00",
+   "summary": "Carnival Corporation, the world's largest cruise company, announced the planned February 2027 retirement of Christine Duffy and a planned leadership t...",
+   "source": "Maritime Executive",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Photos: Tanker is Drifting off Djibouti as Firefight Continues",
+   "link": "https://maritime-executive.com/article/photos-tanker-is-drifting-off-djibouti-as-firefight-continues",
+   "published": "2026-12-18T23:09:04+00:00",
+   "summary": "International authorities revised their earlier reports that the tanker struck off Djibouti had sunk and are now warning the vessel is drifting. Djibo...",
+   "source": "Maritime Executive",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Rheinmetall and Port Tampa Bay Plan Shipyard as Part of USN Frigate Pitch",
+   "link": "https://maritime-executive.com/article/rheinmetall-and-port-tampa-bay-plan-shipyard-as-part-of-usn-frigate-pitch",
+   "published": "2026-12-18T22:16:16+00:00",
+   "summary": "German defense firm Rheinmetall is proposing the development of a new shipyard with the Port of Tampa Bay, Florida, as part of its pitch presented to...",
+   "source": "Maritime Executive",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Bunker fuel demand, supply constraints to support Asian HSFO",
+   "link": "https://www.hellenicshippingnews.com/bunker-fuel-demand-supply-constraints-to-support-asian-hsfo/",
+   "published": "2026-12-18T22:00:59+00:00",
+   "summary": "The Asian high sulfur fuel oil market in 2027 is expected to draw support from structurally tight supply from the Middle East and Russia, alongside steady downstream bunker fuel demand, thanks to a persistent rise in the scrubber-equipped fleet of vessels. Rising crude availability and steep HSFO refining margins, however, would likely pose headwinds to ...",
+   "source": "Hellenic Shipping News",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Tanker Market Down in November",
+   "link": "https://www.hellenicshippingnews.com/tanker-market-down-in-november/",
+   "published": "2026-12-18T22:00:59+00:00",
+   "summary": "The tanker market has retreated during the month of November, OPEC said in its latest monthly report. Dirty tanker spot freight rates declined in November following a spike to record levels the month before. Tanker demand was slowed by rates reaching unprecedented levels in October, making some long-haul routes uneconomical, allowing availability to build. On ...",
+   "source": "Hellenic Shipping News",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Beyond the Pipeline: Fujairah’s Observed Crude Loadings Reach 4–5 Times Pipeline Capacity",
+   "link": "https://www.hellenicshippingnews.com/beyond-the-pipeline-fujairahs-observed-crude-loadings-reach-4-5-times-pipeline-capacity/",
+   "published": "2026-12-18T22:00:58+00:00",
+   "summary": "Observed crude loadings at Fujairah reached 237.2 million barrels in November, almost six times the year-earlier level, after peaking at 286.6 million barrels in October. Monthly volumes rose more than sixfold between February (45.2 million barrels) and October, while January–November loadings totalled 1.62 billion barrels, up 277% year-on-year. November loadings averaged 7.9 million b/d, around ...",
+   "source": "Hellenic Shipping News",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Baltic Dry Index at Over 2-Week Low",
+   "link": "https://www.hellenicshippingnews.com/baltic-dry-index-at-over-2-week-low-3/",
+   "published": "2026-12-18T22:00:57+00:00",
+   "summary": "The Baltic Exchange’s dry bulk freight index, which tracks shipping rates for vessels carrying dry bulk commodities, continued to ease for the seventh consecutive session on Friday, shedding 1 point to 3,172 points, a fresh low since December 2. The panamax index, which tracks vessels generally used to transport 60,000 to 70,000 tons of coal ...",
+   "source": "Hellenic Shipping News",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Global economy faces AI reality check",
+   "link": "https://www.hellenicshippingnews.com/global-economy-faces-ai-reality-check/",
+   "published": "2026-12-18T22:00:57+00:00",
+   "summary": "The global economy is heading for a transition in 2027 as the tailwinds from falling energy prices and artificial intelligence investment begin to fade, prompting slower growth, lower inflation and ultimately a shift towards monetary easing across much of the world, according to Capital Economics. In its latest global outlook, the consultancy argues that financial ...",
+   "source": "Hellenic Shipping News",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Fincantieri Selected by TOTE as Lead Shipyard for USN Landing Ship Program",
+   "link": "https://maritime-executive.com/article/fincantieri-selected-by-tote-as-lead-shipyard-for-usn-landing-ship-program",
+   "published": "2026-12-18T21:01:07+00:00",
+   "summary": "The effort to fast-track construction of the new Medium Landing Ship for the U.S. Navy and Marines continues to move forward as TOTE Services announce...",
+   "source": "Maritime Executive",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "COSCO Approves Construction of Nine Giant Car Carriers",
+   "link": "https://gcaptain.com/cosco-approves-construction-of-nine-giant-car-carriers/",
+   "published": "2026-12-18T19:04:22+00:00",
+   "summary": "COSCO Shipping Specialized Carriers has approved plans to build nine LNG dual-fuel car carriers, each capable of transporting 11,000 vehicles, in an investment of up to 8.1 billion yuan. Guangzhou...",
+   "source": "gCaptain",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Greek Tanker Operator Fined $2 Million for Concealing Oily Waste Discharges",
+   "link": "https://gcaptain.com/greek-tanker-operator-fined-2-million-for-concealing-oily-waste-discharges/",
+   "published": "2026-12-18T18:59:29+00:00",
+   "summary": "Greek shipmanager Interunity Management Company was fined $2 million and placed on four years’ probation Thursday after pleading guilty to concealing oily waste discharges from the tanker Symi, the U.S. Justice...",
+   "source": "gCaptain",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Rheinmetall Eyes Tampa Frigate Shipyard, Contingent on U.S. Navy Selection",
+   "link": "https://gcaptain.com/rheinmetall-eyes-tampa-frigate-shipyard-contingent-on-u-s-navy-selection/",
+   "published": "2026-12-18T18:49:19+00:00",
+   "summary": "American Rheinmetall and Port Tampa Bay announced an agreement Friday to pursue a new Florida shipyard for GMF140 frigates, with development dependent on procurement decisions and the design’s selection by...",
+   "source": "gCaptain",
+   "kind": "market",
+   "nordic": false
+  },
+  {
    "title": "Agora Shipbroking Corporation: Snapshot of Commercial Indicators Report – Week 51 2026",
    "link": "https://www.hellenicshippingnews.com/agora-shipbroking-corporation-snapshot-of-commercial-indicators-report-week-51-2026/",
    "published": "2026-12-18T18:00:00+00:00",
    "summary": "Source: AGORA SHIPBROKING CORPORATION",
    "source": "Hellenic Shipping News",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Hormuz War Insurance Costs Rise After Latest Wave of Attacks",
+   "link": "https://gcaptain.com/hormuz-war-insurance-costs-rise-after-latest-wave-of-attacks/",
+   "published": "2026-12-18T17:06:54+00:00",
+   "summary": "(Bloomberg) — The cost of insuring tankers to haul oil cargoes from the Persian Gulf is rising from already-elevated levels as Iran widens attacks on vessels in the region. War...",
+   "source": "gCaptain",
    "kind": "market",
    "nordic": false
   },
@@ -1426,6 +1487,15 @@
    "published": "2026-12-18T17:04:35+00:00",
    "summary": "Foreign ministers from eight countries met in Berlin on Friday in search of ways to end conflicts threatening vital shipping routes and driving up energy and food prices.The closed-door talks from midday were intended to focus on threats to shipping in the Black Sea…",
    "source": "MarineLink",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "EU Naval Forces Board Second Sanctioned Tanker in Gulf of Aden",
+   "link": "https://gcaptain.com/eu-naval-forces-board-second-sanctioned-tanker-in-gulf-of-aden/",
+   "published": "2026-12-18T17:00:56+00:00",
+   "summary": "European Union naval forces boarded the sanctioned tanker MD Miranda in the Gulf of Aden on December 16 and confirmed it was operating without nationality, marking Operation Atalanta’s second flag-verification boarding this...",
+   "source": "gCaptain",
    "kind": "market",
    "nordic": false
   },
@@ -12712,249 +12782,6 @@
    "published": "2026-11-19T11:00:00+00:00",
    "summary": "Paratus Energy Services and Malaysia’s Vantris Energy are looking into a potential sale of their jointly owned Brazilian subsea services business, Seagems, as part of a strategic review. The two companies, which each hold a 50% stake in Seagems, said they are jointly assessing third-party interest in acquiring the business as a whole. Seagems owns …",
    "source": "Splash247",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "ALNG locks in LNG duo with oil major",
-   "link": "https://splash247.com/alng-locks-in-lng-duo-with-oil-major/",
-   "published": "2026-11-19T10:41:00+00:00",
-   "summary": "Norwegian LNG carrier owner ALNG has secured period charters for both its vessels with an unnamed international oil major, taking its entire fleet out of the spot market after a difficult third quarter. The Oslo-listed company, formerly known as Awilco LNG, disclosed that it entered into contracts in October for the 2013-built, 156,000 cu m …",
-   "source": "Splash247",
-   "kind": "market",
-   "nordic": true
-  },
-  {
-   "title": "Golar expects Argentina’s SESA to conclude LNG offtake deals in Q1 2027",
-   "link": "https://lngprime.com/americas/golar-expects-argentinas-sesa-to-conclude-lng-offtake-deals-in-q1-2027/200249/",
-   "published": "2026-11-19T09:49:56+00:00",
-   "summary": "Floating LNG player Golar LNG said Argentina's Southern Energy (SESA), in which it holds a 10 percent stake, is in \"very advanced\" discussions to sell the next 3 million tonnes of production.",
-   "source": "LNG Prime",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "SEFE, Tourmaline seal eight-year gas supply deal",
-   "link": "https://lngprime.com/americas/sefe-tourmaline-seal-eight-year-gas-supply-deal/200251/",
-   "published": "2026-11-19T09:08:46+00:00",
-   "summary": "German gas and LNG importer Securing Energy for Europe (SEFE) has signed an eight-year gas supply contract with Canada’s largest natural gas producer Tourmaline.",
-   "source": "LNG Prime",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "DP World boosts Maputo port investment to $200m",
-   "link": "",
-   "published": "2026-11-19T08:11:33+00:00",
-   "summary": "DP World boosts Maputo port investment to $200m, nearly tripling capacity to 650,000 teu by 2027",
-   "source": "Seatrade Maritime",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Cosco Shipping inaugurates China Southwest regional HQ",
-   "link": "",
-   "published": "2026-11-19T06:59:13+00:00",
-   "summary": "Two landmark cooperation agreements signed in Chongqing to bolster the New International Land-Sea Trade Corridor",
-   "source": "Seatrade Maritime",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Weekly tanker and dry bulk time charter rates - 18 November",
-   "link": "",
-   "published": "2026-11-19T06:45:03+00:00",
-   "summary": "Dry bulk and tanker shipping time charter rates",
-   "source": "Seatrade Maritime",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "US panel urges FMC probe into China’s PSC vessel detentions",
-   "link": "",
-   "published": "2026-11-19T05:57:21+00:00",
-   "summary": "Commission requests sanctions, IMO referrals, and federal investigation into Beijing’s targeted detentions of Panama-flagged ships",
-   "source": "Seatrade Maritime",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Wreck of Australia's First Home-Built Warship Discovered",
-   "link": "https://maritime-executive.com/article/wreck-of-australias-first-home-built-navy-warship-discovered",
-   "published": "2026-11-19T04:17:00+00:00",
-   "summary": "Maritime archaeologists in Australia have discovered the wreck of a warship that is synonymous with the country’s naval history and one that boasts of...",
-   "source": "Maritime Executive",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Key Senate Committee Casts Doubt on White House \"Battleship\" Plans",
-   "link": "https://maritime-executive.com/article/key-senate-committee-casts-doubt-on-white-house-battleship-plans",
-   "published": "2026-11-19T03:37:00+00:00",
-   "summary": "The White House's plans for growing the U.S. Navy's fleet appear to be headed for some swift changes on Capitol Hill, starting with a proposed cut to...",
-   "source": "Maritime Executive",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "LA-Long Beach port complex braces for strike",
-   "link": "",
-   "published": "2026-11-19T02:12:01+00:00",
-   "summary": "Employers warn of severe supply chain disruption if last-ditch talks fail at US West Coast gateway ports",
-   "source": "Seatrade Maritime",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Newly Built Ferry Runs Into Rock Outcropping On Lake Victoria",
-   "link": "https://maritime-executive.com/article/newly-built-ferry-runs-into-rock-spires-on-lake-victoria",
-   "published": "2026-11-19T01:30:57+00:00",
-   "summary": "One of the largest passenger ferries on Lake Victoria has hit a rock outcropping, causing unspecified damage. At about 1030 hours on Wednesday morning...",
-   "source": "Maritime Executive",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "U.S. Naval Blockade Now Covers Vessels That Load Iranian Cargo at Sea",
-   "link": "https://maritime-executive.com/article/u-s-naval-blockade-now-covers-vessels-that-load-iranian-cargo-at-sea",
-   "published": "2026-11-19T00:52:14+00:00",
-   "summary": "The U.S. Central Command-based Joint Maritime Information Center (JMIC) for Mideast shipping has released updated guidance for the U.S. blockade on Ir...",
-   "source": "Maritime Executive",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "The ITF Endorses a Global Seafarer Certification Network",
-   "link": "https://maritime-executive.com/article/the-itf-endorses-a-global-seafarer-certification-network",
-   "published": "2026-11-19T00:24:00+00:00",
-   "summary": "The International Transport Workers' Federation (ITF) has joined the ISF Verify platform developed by the International Chamber of Shipping and Lloyd'...",
-   "source": "Maritime Executive",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "PortMiami Sets Global Cruise Record Reaching 10.5 Million Passengers",
-   "link": "https://maritime-executive.com/article/portmiami-sets-global-cruise-record-reaching-10-5-million-passengers",
-   "published": "2026-11-19T00:04:47+00:00",
-   "summary": "PortMiami is celebrating what is being hailed as a landmark year for the cruise industry and its operations as the “Cruise Capital of the World.” The...",
-   "source": "Maritime Executive",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Coast Guard Awards Contracts for Coast Guard Academy Construction, Renovation",
-   "link": "https://www.marinelink.com/news/coast-guard-awards-contracts-coast-guard-544457",
-   "published": "2026-11-18T22:02:42+00:00",
-   "summary": "The U.S. Coast Guard awarded a $155 million contract to The Whiting-Turner Contracting Co., of Greenbelt, Maryland, to construct a new Science, Technology, Engineering and Mathematics facility at the U.S. Coast Guard Academy. The contract, awarded Nov.",
-   "source": "MarineLink",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Clean tankers freight slumps as Persian Gulf transits slow amid attacks",
-   "link": "https://www.hellenicshippingnews.com/clean-tankers-freight-slumps-as-persian-gulf-transits-slow-amid-attacks/",
-   "published": "2026-11-18T22:00:59+00:00",
-   "summary": "Medium Range, or MR, tanker freight across Asia-Pacific slumped Nov. 18, falling w125 on a benchmark route from the Middle East due to slower oil flows through the risky waters of the Strait of Hormuz, market participants said. “Cargo flows are limited; there are hardly any refined products coming out from the Persian Gulf. Several ...",
-   "source": "Hellenic Shipping News",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Ship Recycling Markets Looking Stronger",
-   "link": "https://www.hellenicshippingnews.com/ship-recycling-markets-looking-stronger/",
-   "published": "2026-11-18T22:00:59+00:00",
-   "summary": "The ship recycling markets have regained momentum over the past week. In its latest weekly report, Best Oasis (www.best-oasis.com), a leading cash buyer of ships said that “the Indian ship recycling market has started to regain momentum following the five-day Diwali holiday break, with market activity gradually picking up.Local steel demand is expected to improve ...",
-   "source": "Hellenic Shipping News",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Shipping industry urges governments to agree on global GHG regulations to provide regulatory certainty and incentivize maritime decarbonization",
-   "link": "https://www.hellenicshippingnews.com/shipping-industry-urges-governments-to-agree-on-global-ghg-regulations-to-provide-regulatory-certainty-and-incentivize-maritime-decarbonization/",
-   "published": "2026-11-18T22:00:58+00:00",
-   "summary": "In advance of the UN International Maritime Organization (IMO) Marine Environment Protection Committee (MEPC 85), which meets in London from 30 November to 4 December 2026, this statement is made jointly by BIMCO, CLIA, IBIA, ICS, INTERCARGO, INTERFERRY, INTERTANKO, IPTA and WSC representing the global commercial shipping fleet. The global shipping industry welcomes continuing efforts ...",
-   "source": "Hellenic Shipping News",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Baltic Dry Index Recovers",
-   "link": "https://www.hellenicshippingnews.com/baltic-dry-index-recovers/",
-   "published": "2026-11-18T22:00:57+00:00",
-   "summary": "The Baltic Exchange’s dry bulk freight index, which tracks rates for ships carrying dry bulk commodities, rose by 0.7% to 2,914 points on Wednesday, after a 1% decrease in the prior session. The main support came from larger vessel segments. The capesize index, which typically transports 150,000-ton cargoes, including iron ore and coal, went up ...",
-   "source": "Hellenic Shipping News",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Guinea climbs to third-largest iron ore exporter as shipments surpass 5m tonnes",
-   "link": "https://www.hellenicshippingnews.com/guinea-climbs-to-third-largest-iron-ore-exporter-as-shipments-surpass-5m-tonnes/",
-   "published": "2026-11-18T22:00:57+00:00",
-   "summary": "“In October 2026, Guinea became the world’s third-largest iron ore exporter, with exports surpassing 5m tonnes for the first time and accounting for 3% of global iron ore volumes. The country has gradually ramped up shipments following the start of mining operations at Simandou in December 2025. More than 22m tonnes have been shipped so ...",
-   "source": "Hellenic Shipping News",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Steer Acquires Mercator International",
-   "link": "https://www.marinelink.com/news/steer-acquires-mercator-international-544458",
-   "published": "2026-11-18T22:00:23+00:00",
-   "summary": "Steer has completed the acquisition of Mercator International, a specialist ports, maritime and freight consultancy, as it continues to expand its international advisory business.Headquartered in Kirkland, Washington, Mercator provides strategic…",
-   "source": "MarineLink",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Shipping Industry Presses for Global IMO Climate Deal as Divisions Over Rules Persist",
-   "link": "https://gcaptain.com/shipping-industry-presses-for-global-imo-climate-deal-as-divisions-over-rules-persist/",
-   "published": "2026-11-18T21:32:01+00:00",
-   "summary": "Nine major shipping associations are urging governments to reach an agreement on global greenhouse gas regulations, warning that continued uncertainty threatens investment in cleaner ships and alternative fuels ahead of...",
-   "source": "gCaptain",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "TARA GAS Burning Off Oman as Another Tanker Attack Leaves 11 Injured",
-   "link": "https://gcaptain.com/tara-gas-burning-off-oman-as-another-tanker-attack-leaves-11-injured/",
-   "published": "2026-11-18T19:12:14+00:00",
-   "summary": "The LPG tanker TARA GAS remained on fire and adrift in the Strait of Hormuz on Wednesday, according to a new navigational warning, as independently verified video showed the vessel...",
-   "source": "gCaptain",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "China Oilfield Services Orders 59 Offshore Vessels in $1.6 Billion Shipbuilding Deal",
-   "link": "https://gcaptain.com/china-oilfield-services-orders-59-offshore-vessels-in-1-6-billion-shipbuilding-deal/",
-   "published": "2026-11-18T18:42:39+00:00",
-   "summary": "China Oilfield Services Limited (COSL) has signed contracts worth approximately $1.64 billion to build 59 offshore support vessels at three Chinese shipyards, marking a major investment in the country’s offshore...",
-   "source": "gCaptain",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "U.S. Targets Ship-to-Ship Transfers in Expanded Iran Maritime Blockade",
-   "link": "https://gcaptain.com/u-s-targets-ship-to-ship-transfers-in-expanded-iran-maritime-blockade/",
-   "published": "2026-11-18T18:38:45+00:00",
-   "summary": "The US military will treat ships that receive cargo at sea from vessels loaded in Iran as attempting to evade its blockade of Iranian ports and could take action against them, according to an advisory issued by US Central Command (CENTCOM) on Wednesday.",
-   "source": "gCaptain",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Ukrainian Drone Attacks Halve Russian Oil Refining in November",
-   "link": "https://www.marinelink.com/news/ukrainian-drone-attacks-halve-russian-oil-544455",
-   "published": "2026-11-18T18:02:30+00:00",
-   "summary": "Ukrainian drone attacks have slashed Russian oil refineries' combined crude processing volumes by 45% since late October, according to estimates from two industry sources, as Kyiv ramps up strikes on energy infrastructure.Russia is already facing…",
-   "source": "MarineLink",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Gulf Stocks Lower as US-Iran Hostilities Escalate Further",
-   "link": "https://www.marinelink.com/news/gulf-stocks-lower-usiran-hostilities-544454",
-   "published": "2026-11-18T17:59:29+00:00",
-   "summary": "Most Gulf stocks closed lower on Wednesday following Iran's strike on Kuwait, the first since September, targeting US drone and missile sites and raising fears of further escalation after Washington hit Qeshm Island.Iran's army said it targeted US installations at Kuwait’s Ali Al Salem base…",
-   "source": "MarineLink",
    "kind": "market",
    "nordic": false
   }
