@@ -761,43 +761,6 @@
    "nordic": true
   },
   {
-   "title": "FRO - Q3 2026 Presentation",
-   "link": "https://newsweb.oslobors.no/message/687093",
-   "published": "2026-11-20T13:10:11+00:00",
-   "source": "Oslo Børs",
-   "ticker": "FRO",
-   "company": "Frontline plc",
-   "category": "Regulated information",
-   "kind": "company",
-   "routine": false,
-   "rank": 2,
-   "nordic": true
-  },
-  {
-   "title": "Frontline filed a 6-K (periodic report)",
-   "summary": "",
-   "link": "https://www.sec.gov/Archives/edgar/data/913290/000091957426008221/p15160196_6-k.htm",
-   "published": "2026-11-20T12:00:00+00:00",
-   "source": "SEC EDGAR",
-   "ticker": "FRO",
-   "company": "Frontline",
-   "category": "6-K",
-   "kind": "company",
-   "rank": 2
-  },
-  {
-   "title": "Nordic American Tankers filed a 6-K (periodic report)",
-   "summary": "",
-   "link": "https://www.sec.gov/Archives/edgar/data/1000177/000091957426008223/p15160361_6-k.htm",
-   "published": "2026-11-20T12:00:00+00:00",
-   "source": "SEC EDGAR",
-   "ticker": "NAT",
-   "company": "Nordic American Tankers",
-   "category": "6-K",
-   "kind": "company",
-   "rank": 2
-  },
-  {
    "title": "Capital Tankers Corp.   Approval and publication of prospectus and transfer of listing from Euronext Growth Oslo to Euronext Oslo Børs",
    "link": "https://newsweb.oslobors.no/message/687310",
    "published": "2026-11-24T14:59:06+00:00",
@@ -1225,19 +1188,6 @@
    "routine": true,
    "rank": 8,
    "nordic": true
-  },
-  {
-   "title": "Shareholder Disclosure Notification",
-   "link": "https://newsweb.oslobors.no/message/687097",
-   "published": "2026-11-20T13:32:04+00:00",
-   "source": "Oslo Børs",
-   "ticker": "HSHP",
-   "company": "Himalaya Shipping Ltd",
-   "category": "Shareholding disclosure",
-   "kind": "company",
-   "routine": true,
-   "rank": 8,
-   "nordic": true
   }
  ],
  "market": [
@@ -1256,6 +1206,24 @@
    "published": "2027-03-16T15:00:00+00:00",
    "summary": "",
    "source": "Seatrade Maritime",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "House Panel Urges Criminal Probe Of Coast Guard Shipbuilder",
+   "link": "https://gcaptain.com/house-panel-urges-criminal-probe-of-coast-guard-shipbuilder/",
+   "published": "2026-12-20T15:34:06+00:00",
+   "summary": "By Myles Miller Dec 16, 2026, (Bloomberg) –A shipbuilder that has received almost $1.5 billion from taxpayers to build US Coast Guard cutters hasn’t delivered a single vessel. Now a House...",
+   "source": "gCaptain",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Two Oil Tankers Struck By Drone At Iraq’s Basra Ports",
+   "link": "https://gcaptain.com/two-oil-tankers-struck-by-drone-at-iraqs-basra-ports/",
+   "published": "2026-12-20T15:13:55+00:00",
+   "summary": "Dec 20 (Reuters) – Two oil tankers were struck by a drone in the ship-to-ship loading area at Iraq’s Basra ports, security and port sources said on Sunday. An unidentified drone hit the SHT2, a Marshall Islands-flagged...",
+   "source": "gCaptain",
    "kind": "market",
    "nordic": false
   },
@@ -12011,141 +11979,6 @@
    "published": "2026-11-20T17:43:53+00:00",
    "summary": "Another tanker was struck by a projectile and caught fire in the Strait of Hormuz on Friday, extending a wave of attacks on commercial shipping that has pushed maritime security...",
    "source": "gCaptain",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Houthis Order Ships to Leave Saudi Red Sea Ports After Hodeidah Airstrikes",
-   "link": "https://gcaptain.com/houthis-order-ships-to-leave-saudi-red-sea-ports-after-hodeidah-airstrikes/",
-   "published": "2026-11-20T17:19:31+00:00",
-   "summary": "The Saudi-led coalition fighting Yemen's Iran-aligned Houthis said it had struck the Red Sea port of Hodeidah to destroy Houthi capabilities on Friday, as the militants warned airlines to avoid Saudi airspace, pledging new air strikes within hours.",
-   "source": "gCaptain",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "South Korean Shipbuilder Advances Plans for Nuclear-Powered LNG Carrier",
-   "link": "https://gcaptain.com/south-korean-shipbuilder-advances-plans-for-nuclear-powered-lng-carrier/",
-   "published": "2026-11-20T17:14:46+00:00",
-   "summary": "South Korean shipbuilder Samsung Heavy Industries and U.S. nuclear technology company Tesser Atomics have signed an exclusive agreement to develop a nuclear-powered LNG carrier intended for commercial service between the...",
-   "source": "gCaptain",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "US Treasury Presses Singapore and Malaysia on Iran Sanctions Compliance",
-   "link": "https://gcaptain.com/us-treasury-presses-singapore-and-malaysia-on-iran-sanctions-compliance/",
-   "published": "2026-11-20T17:12:46+00:00",
-   "summary": "US Treasury Department officials met with government authorities in Singapore and Malaysia this week, including regulators and national security bodies, to warn of potential risks they could face if they do not comply with US sanctions on Iran.",
-   "source": "gCaptain",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "UK/EU summit ends with deal to link UK and EU carbon markets alongside new maritime security commitments",
-   "link": "https://ship.energy/information/uk-eu-summit-ends-with-deal-to-link-uk-and-eu-carbon-markets-alongside-new-maritime-security-commitments/",
-   "published": "2026-11-20T17:03:24+00:00",
-   "summary": "Following the conclusion of the second UK/EU Summit, held today (20 November) in Brussels, the UK and EU have reached an agreement to link the UK Emissions Trading Scheme and the EU Emissions Trading System. In statement issued today (20 November), the UK government said the legal agreement linking the two carbon markets would be published ‘in due course’, with the aim of completing the relevant legislative and techn",
-   "source": "Bunkerspot",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Navig8 reflects on one of shipping’s biggest tanker booms",
-   "link": "",
-   "published": "2026-11-20T16:36:29+00:00",
-   "summary": "Strong tanker earnings have rewarded owners able to hold assets through market cycles, but Navig8 warns that exceptional rates often accompany global disruption.",
-   "source": "Seatrade Maritime",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Container shipping rate tactics draw competition criticism",
-   "link": "",
-   "published": "2026-11-20T16:26:06+00:00",
-   "summary": "Shippers rue the lack of regulatory oversight in container shipping as carriers look to boost earnings with peak season surcharges while limiting capacity.",
-   "source": "Seatrade Maritime",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "FAME B100 prices up to $700 higher outside the Netherlands – Dan-Bunkering",
-   "link": "https://ship.energy/information/fame-b100-prices-up-to-700-higher-outside-the-netherlands-dan-bunkering/",
-   "published": "2026-11-20T16:14:30+00:00",
-   "summary": "The price of fatty acid methyl ester (FAME) B100 goes up by $400–$700 per tonne once you move out of the Netherlands, according to fuel price data presented by Dan-Bunkering at ship.energy’s Marine Energy Transition Forum. The figures were presented during the panel discussion ‘Energy highs – and lows: a progress report on developing a multi-fuel pathway’, at the event held in London earlier this month (11 November).",
-   "source": "Bunkerspot",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Port Authority of Santa Cruz de Tenerife joins marine LNG coalition",
-   "link": "https://ship.energy/energy/port-authority-of-santa-cruz-de-tenerife-joins-marine-lng-coalition/",
-   "published": "2026-11-20T14:53:10+00:00",
-   "summary": "The Port Authority of Santa Cruz de Tenerife has joined marine LNG coalition, SEA-LNG. The port authority, which manages six ports across the Canary Islands, is SEA-LNG’s first member based in the Mid-Atlantic. In 2018, in what was said to be the first commercial (STS) LNG bunkering operation for a cruise ship, AIDA Cruises’ gas-powered AIDAnova was bunkered by the Cardissa LNG bunker barge in the Port of Santa Cruz ",
-   "source": "Bunkerspot",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Energy-Saving System for Marine Generators Touts 10% Fuel Savings",
-   "link": "https://www.marinelink.com/news/energysaving-system-marine-generators-544501",
-   "published": "2026-11-20T13:57:30+00:00",
-   "summary": "NYK Line, MTI Co., Oshima Shipbuilding, Terasaki Electric and Daihatsu Infinearth have verified the energy-saving performance and operational safety of the Hz Controller System, an energy-saving system for marine generators developed through joint testing.",
-   "source": "MarineLink",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "London P&I Welcomes Sigma7 Findings on X-Press Pearl Incident",
-   "link": "https://maritime-executive.com/article/london-pi-welcomes-sigma7-findings-on-x-press-pearl-incident",
-   "published": "2026-11-20T13:51:00+00:00",
-   "summary": "London P&I today welcomed the findings of an independent investigation by Sigma7 Business Intelligence, a leading investigations firm, which confirmed...",
-   "source": "Maritime Executive",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "US Coast Guard Commissions New Cutter for Caribbean Ops",
-   "link": "https://www.marinelink.com/news/us-coast-guard-commissions-new-cutter-544499",
-   "published": "2026-11-20T13:19:43+00:00",
-   "summary": "The U.S. Coast Guard has commissioned its newest Sentinel-class fast response cutter, USCGC Marvin Perrett (WPC 1164), during a ceremony in New Orleans, ahead of the vessel's deployment to its homeport in San Juan, Puerto Rico.The commissioning…",
-   "source": "MarineLink",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Houthis Warn of Attacks on Saudi Red Sea Ports",
-   "link": "https://www.marinelink.com/news/houthis-warn-attacks-saudi-red-sea-ports-544498",
-   "published": "2026-11-20T12:45:54+00:00",
-   "summary": "Yemen's Iran-aligned Houthis threatened on Friday to attack Saudi Arabia's Red Sea ports if Saudi-led coalition forces struck the strategic Red Sea port of Hodeidah.\"We warn all employees, workers, and those in the vicinity of these ports to evacuate them immediately and stay away.",
-   "source": "MarineLink",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Subsea 7 seeks buyer for pipelay vessel ahead of Saipem merger",
-   "link": "https://splash247.com/subsea-7-seeks-buyer-for-pipelay-vessel-ahead-of-saipem-merger/",
-   "published": "2026-11-20T12:00:00+00:00",
-   "summary": "Norwegian offshore engineering contractor Subsea 7 has begun identifying a buyer for its pipelay and heavy-lift vessel Seven Borealis, which it must divest as part of its planned merger with Saipem. The company confirmed the move in its third-quarter results, after Brazil’s competition authority, CADE, conditionally approved the merger earlier this month. The regulator required …",
-   "source": "Splash247",
-   "kind": "market",
-   "nordic": true
-  },
-  {
-   "title": "METF 26: What should a roadmap for maritime start-ups and innovators look like?",
-   "link": "https://ship.energy/information/metf-26-what-should-a-roadmap-for-maritime-start-ups-and-innovators-look-like/",
-   "published": "2026-11-20T11:46:16+00:00",
-   "summary": "Panellists at the recent Marine Energy Transition Forum in London highlighted the actions and decisions that start-up companies and tech innovators might take as they make the leap from concept to business scale up and commercialisation, with Chris Bull, Executive Director at RINA’s Open Innovation Hub in the UK, advising: ‘Don’t treat regulation as a hurdle at the end – approach it early in the journey.’ In a sessio",
-   "source": "Bunkerspot",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "EnQuest Sells its UK North Sea Business, Including Sullom Voe",
-   "link": "https://maritime-executive.com/article/enquest-sells-its-uk-north-sea-business-including-sullom-voe",
-   "published": "2026-11-20T11:43:02+00:00",
-   "summary": "The offshore energy company EnQuest has decided to sell its entire UK North Sea portfolio, including its operating stake in the iconic Sullom Voe Oil...",
-   "source": "Maritime Executive",
    "kind": "market",
    "nordic": false
   }
