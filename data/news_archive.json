@@ -798,45 +798,6 @@
    "rank": 2
   },
   {
-   "title": "Golar LNG Limited Q3 2026 6K",
-   "link": "https://newsweb.oslobors.no/message/687063",
-   "published": "2026-11-20T10:15:45+00:00",
-   "source": "Oslo Børs",
-   "ticker": "GLNG",
-   "company": "Golar LNG Limited",
-   "category": "Regulated information",
-   "kind": "company",
-   "routine": false,
-   "rank": 2,
-   "nordic": true
-  },
-  {
-   "title": "Key information relating to the dividend to be paid by Frontline plc for the third quarter, 2026",
-   "link": "https://newsweb.oslobors.no/message/687050",
-   "published": "2026-11-20T07:31:34+00:00",
-   "source": "Oslo Børs",
-   "ticker": "FRO",
-   "company": "Frontline plc",
-   "category": "Regulated information",
-   "kind": "company",
-   "routine": false,
-   "rank": 2,
-   "nordic": true
-  },
-  {
-   "title": "FRO - Third Quarter and Nine Months 2026 Results",
-   "link": "https://newsweb.oslobors.no/message/687036",
-   "published": "2026-11-20T06:30:05+00:00",
-   "source": "Oslo Børs",
-   "ticker": "FRO",
-   "company": "Frontline plc",
-   "category": "Regulated information",
-   "kind": "company",
-   "routine": false,
-   "rank": 2,
-   "nordic": true
-  },
-  {
    "title": "Capital Tankers Corp.   Approval and publication of prospectus and transfer of listing from Euronext Growth Oslo to Euronext Oslo Børs",
    "link": "https://newsweb.oslobors.no/message/687310",
    "published": "2026-11-24T14:59:06+00:00",
@@ -999,32 +960,6 @@
    "source": "Oslo Børs",
    "ticker": "HAUTO",
    "company": "Höegh Autoliners ASA",
-   "category": "Ex Date",
-   "kind": "company",
-   "routine": false,
-   "rank": 4,
-   "nordic": true
-  },
-  {
-   "title": "Himalaya Shipping Ltd.(HSHP) Ex cash Dividends US$0.20 today on Euronext",
-   "link": "https://newsweb.oslobors.no/message/687044",
-   "published": "2026-11-20T07:00:03+00:00",
-   "source": "Oslo Børs",
-   "ticker": "HSHP",
-   "company": "Himalaya Shipping Ltd",
-   "category": "Ex Date",
-   "kind": "company",
-   "routine": false,
-   "rank": 4,
-   "nordic": true
-  },
-  {
-   "title": "Okeanis Eco Tankers Corp. - Ex Dividend Date",
-   "link": "https://newsweb.oslobors.no/message/687027",
-   "published": "2026-11-20T05:00:00+00:00",
-   "source": "Oslo Børs",
-   "ticker": "OET",
-   "company": "Okeanis Eco Tankers Corp.",
    "category": "Ex Date",
    "kind": "company",
    "routine": false,
@@ -1303,19 +1238,6 @@
    "routine": true,
    "rank": 8,
    "nordic": true
-  },
-  {
-   "title": "The Goldman Sachs Group, Inc. Disclosure in HIMALAYA SHIPPING LTD",
-   "link": "https://newsweb.oslobors.no/message/687046",
-   "published": "2026-11-20T07:06:38+00:00",
-   "source": "Oslo Børs",
-   "ticker": "HSHP",
-   "company": "Himalaya Shipping Ltd",
-   "category": "Shareholding disclosure",
-   "kind": "company",
-   "routine": true,
-   "rank": 8,
-   "nordic": true
   }
  ],
  "market": [
@@ -1334,6 +1256,87 @@
    "published": "2027-03-16T15:00:00+00:00",
    "summary": "",
    "source": "Seatrade Maritime",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Three People Survive US Strike On Suspected Drug-Smuggling Boat",
+   "link": "https://gcaptain.com/three-people-survive-us-strike-on-suspected-drug-smuggling-boat/",
+   "published": "2026-12-20T02:58:37+00:00",
+   "summary": "By Judy Lagrou Dec 19, 2026 (Bloomberg) –Three people were rescued alive after a US military strike on a suspected drug-smuggling boat in the eastern Pacific on Friday, an unusual outcome...",
+   "source": "gCaptain",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Yemen’s Houthis Threaten Saudi Ports After Ras Isa Operation",
+   "link": "https://gcaptain.com/yemens-houthis-threaten-saudi-ports-after-ras-isa-operation/",
+   "published": "2026-12-20T02:39:09+00:00",
+   "summary": "Dec 19 (Reuters) – Yemen’s Iran-aligned Houthis threatened to strike Saudi Arabia’s Red Sea ports on Saturday after Saudi-led forces targeted Yemen’s port of Ras Isa. The Saudi-led coalition said it took action against three...",
+   "source": "gCaptain",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "HII’s Newport News Shipbuilding Delivers Arkansas (SSN 800) to the U.S. Nav",
+   "link": "https://maritime-executive.com/article/hii-s-newport-news-shipbuilding-delivers-arkansas-ssn-800-to-the-u-s-nav",
+   "published": "2026-12-19T20:14:22+00:00",
+   "summary": "HII’s (NYSE: HII) Newport News Shipbuilding division delivered Virginia-class submarine Arkansas (SSN 800) to the U.S. Navy today. The delivery follow...",
+   "source": "Maritime Executive",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Southampton Charity Launches Campaign Highlighting Seafarers",
+   "link": "https://maritime-executive.com/article/southampton-charity-launches-campaign-highlighting-seafarers",
+   "published": "2026-12-19T20:14:05+00:00",
+   "summary": "[By Merchant Navy Welfare Board }As families across the UK prepare for Christmas, a new campaign is asking people to think about those who help make t...",
+   "source": "Maritime Executive",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "DFDS Appoints New Head of Ferry Division",
+   "link": "https://maritime-executive.com/article/dfds-appoints-new-head-of-ferry-division",
+   "published": "2026-12-19T19:58:54+00:00",
+   "summary": "DFDS has appointed Maximilian Rothkopf as Executive Vice President, Head of Ferry Division, and member of the Executive Management Team. He will join...",
+   "source": "Maritime Executive",
+   "kind": "market",
+   "nordic": true
+  },
+  {
+   "title": "US Treasury Lifts Sanctions On Six Companies And Nine Tankers",
+   "link": "https://gcaptain.com/us-treasury-lifts-sanctions-on-six-companies-and-nine-tankers/",
+   "published": "2026-12-19T18:55:49+00:00",
+   "summary": "DUBAI, Dec 19 (Reuters) – The US Treasury Department on Friday lifted sanctions on six companies and nine tankers it had linked to a network accused of smuggling Iranian oil disguised as...",
+   "source": "gCaptain",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Search For Missing Captain Continues After Black Sea Drone Strikes",
+   "link": "https://gcaptain.com/search-for-missing-captain-continues-after-black-sea-drone-strikes/",
+   "published": "2026-12-19T17:05:06+00:00",
+   "summary": "By Luiza Ilie BUCHAREST, Dec 19 (Reuters) – Two more merchant vessels were struck by drones in Romania’s territorial waters in the Black Sea late on Friday, Deputy Interior Minister Raed Arafat...",
+   "source": "gCaptain",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Wärtsilä to Acquire Machining Operations From Konepaja Häkkinen",
+   "link": "https://maritime-executive.com/article/wartsila-to-acquire-machining-operations-from-konepaja-hakkinen",
+   "published": "2026-12-19T15:39:00+00:00",
+   "summary": "Technology group Wärtsilä has agreed to acquire engine block machining operations from Finland-based Konepaja Häkkinen. This strategic acquisition is...",
+   "source": "Maritime Executive",
+   "kind": "market",
+   "nordic": true
+  },
+  {
+   "title": "Birdon Applauds $50M Federal Award to Support Advanced Ship Manufacturing",
+   "link": "https://maritime-executive.com/article/birdon-applauds-50m-federal-award-to-support-advanced-ship-manufacturing",
+   "published": "2026-12-19T15:16:28+00:00",
+   "summary": "Birdon today welcomed the announcement that the U.S. Department of Commerce’s Economic Development Administration (EDA) intends to award $48.9 million...",
+   "source": "Maritime Executive",
    "kind": "market",
    "nordic": false
   },
@@ -12143,420 +12146,6 @@
    "published": "2026-11-20T11:43:02+00:00",
    "summary": "The offshore energy company EnQuest has decided to sell its entire UK North Sea portfolio, including its operating stake in the iconic Sullom Voe Oil...",
    "source": "Maritime Executive",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "TEN, Ltd. Reports Record Profits for the Nine Months and Third Quarter of 2026",
-   "link": "https://www.hellenicshippingnews.com/ten-ltd-reports-record-profits-for-the-nine-months-and-third-quarter-of-2026/",
-   "published": "2026-11-20T11:00:59+00:00",
-   "summary": "TEN, Ltd. reported results (unaudited) for the nine months and the third quarter ended September 30, 2026. NINE MONTHS 2026 SUMMARY RESULTS During the first nine months of 2026, TEN, with an average in-the-water fleet of 63 vessels, generated gross revenues of $851 million, a near $274 million increase from the nine months of 2025. ...",
-   "source": "Hellenic Shipping News",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Decision time on carbon pricing for global shipping at the UN",
-   "link": "https://www.hellenicshippingnews.com/decision-time-on-carbon-pricing-for-global-shipping-at-the-un/",
-   "published": "2026-11-20T11:00:57+00:00",
-   "summary": "Governments are set to decide on the future of the Net-Zero Framework (NZF) for global shipping, a landmark climate agreement introducing the world’s first global carbon pricing on any industry. The negotiations are planned to take place at the International Maritime Organization (IMO) as a three-part summit: technical working group talks (ISWG-GHG-23) on 23-27 November, ...",
-   "source": "Hellenic Shipping News",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "LR approves new Rules for nuclear-powered ships and offshore units",
-   "link": "https://www.hellenicshippingnews.com/lr-approves-new-rules-for-nuclear-powered-ships-and-offshore-units/",
-   "published": "2026-11-20T11:00:55+00:00",
-   "summary": "Lloyd’s Register (LR) has approved Rules for the Classification of Ships and Offshore Units Integrated with Nuclear Power, providing a common classification framework to support the assessment of nuclear technologies for maritime use. They are believed to be the first Rules developed by a class society that are suitable for all types of ship and ...",
-   "source": "Hellenic Shipping News",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "UK-EU reset must reduce costs for trade and shipping",
-   "link": "https://www.hellenicshippingnews.com/uk-eu-reset-must-reduce-costs-for-trade-and-shipping/",
-   "published": "2026-11-20T11:00:53+00:00",
-   "summary": "The UK Chamber of Shipping is calling on the UK and EU to use the reset talks on 20 November to reduce barriers to trade, minimise unnecessary regulatory costs and support shipping’s transition to net zero while protecting vital connectivity. Shipping is the physical link between the UK and its largest trading partner. For ship ...",
-   "source": "Hellenic Shipping News",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Econowind Turns Ten As Maritime Players Embrace Wind-Assisted Ship Propulsion To Tackle Rising Fuel Costs",
-   "link": "https://www.hellenicshippingnews.com/econowind-turns-ten-as-maritime-players-embrace-wind-assisted-ship-propulsion-to-tackle-rising-fuel-costs/",
-   "published": "2026-11-20T11:00:51+00:00",
-   "summary": "From wooden prototypes on a car roof to more than 170 VentoFoil units sold, the Dutch wind-assisted ship propulsion (WASP) specialist looks back on a decade of practical engineering and a changing industry. ZEEWOLDE, 19 November 2026 – Econowind is celebrating its tenth anniversary, with more than 170 VentoFoil units sold to shipping companies around ...",
-   "source": "Hellenic Shipping News",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Tesser Atomics and Samsung Heavy Industries partnering on nuclear-powered LNG carrier concept",
-   "link": "https://ship.energy/energy/tesser-atomics-and-samsung-heavy-industries-partnering-on-nuclear-powered-lng-carrier-concept/",
-   "published": "2026-11-20T11:00:06+00:00",
-   "summary": "Samsung Heavy Industries (SHI) and Tesser Atomics have entered into an exclusive strategic collaboration on a demonstration project for a nuclear-powered LNG carrier. Texas-based Tesser’s reactor, Triton, is a compact fluoride-salt-cooled high-temperature reactor (FHR) designed for ships. It pairs TRISO fuel with low-pressure molten salt coolant and online refuelling, in a nuclear module small enough to fit the ship ",
-   "source": "Bunkerspot",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Seaway 7 lines up vessel trio for Scottish offshore wind project",
-   "link": "https://splash247.com/seaway-7-lines-up-vessel-trio-for-scottish-offshore-wind-project/",
-   "published": "2026-11-20T11:00:00+00:00",
-   "summary": "Offshore construction contractor Seaway 7 is preparing to deploy three vessels on SSE Renewables’ proposed 1.4GW Berwick Bank B offshore wind development in Scotland. The planned installation fleet comprises the Seaway Alfa Lift, Seaway Strashnov, and Seaway Phoenix, with offshore work expected during 2029 and 2030. The vessels form part of Seaway 7’s proposed engineering, …",
-   "source": "Splash247",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "EIB lending Nordic Ren-Gas €60 million to help build Finnish e-methane plant",
-   "link": "https://ship.energy/energy/eib-lending-nordic-ren-gas-e60-million-to-help-build-finnish-e-methane-plant/",
-   "published": "2026-11-20T10:55:07+00:00",
-   "summary": "The European Investment Bank (EIB) has announced that it is lending the Finnish renewable energy producer Nordic Ren-Gas €60 million to help finance its plans to build an e-methane production plant in Finland’s southern city of Tampere. In a statement issued today (20 November), the EIB said it is the largest debt financier of the project, covering around a fifth of the total investment of more than €300 million. The",
-   "source": "Bunkerspot",
-   "kind": "market",
-   "nordic": true
-  },
-  {
-   "title": "Tyndall Centre: Japan’s NZF methodology could lead to 10% emissions increase on 2008 levels by 2030",
-   "link": "https://ship.energy/information/tyndall-centre-japans-nzf-methodology-could-lead-to-10-emissions-increase-on-2008-levels-by-2030/",
-   "published": "2026-11-20T10:30:11+00:00",
-   "summary": "A new briefing note from the Tyndall Centre for Climate Change Research at the University of Manchester finds that Japan’s proposal to lower the ‘Z-factors’ – the required percentage cuts, relative to 2008, in the greenhouse gas fuel intensity (GFI) of marine fuels – and to abolish the proposed IMO Net-Zero Fund would weaken the draft IMO Net-Zero Framework, which is up for discussion at the next meeting of the Marin",
-   "source": "Bunkerspot",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "FMC warns container lines of 1 March export policy deadline",
-   "link": "",
-   "published": "2026-11-20T10:28:02+00:00",
-   "summary": "Carriers face daily fines of up to $74,943 if they fail to submit annual policies on equipment, blank sailings, and vessel space.",
-   "source": "Seatrade Maritime",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Carnival Orders Two LNG-Powered Cruise Ships from Fincantieri",
-   "link": "https://www.marinelink.com/news/carnival-orders-two-lngpowered-cruise-544494",
-   "published": "2026-11-20T10:11:26+00:00",
-   "summary": "Italian shipbuilder Fincantieri has signed a contract with Carnival Corporation to design and build two dual-fuel cruise ships for Carnival Cruise Line, with deliveries scheduled for 2033 and 2035.The contract, subject to financing and other customary terms and conditions…",
-   "source": "MarineLink",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Atlantic and Pacific LNG rates continue to decrease",
-   "link": "https://lngprime.com/americas/atlantic-and-pacific-lng-rates-continue-to-decrease/200364/",
-   "published": "2026-11-20T10:08:24+00:00",
-   "summary": "Atlantic and Pacific spot liquefied natural gas (LNG) shipping rates dropped for the second week in a row, according to Spark Commodities.",
-   "source": "LNG Prime",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "PV Gas seeks fresh spot LNG shipment",
-   "link": "https://lngprime.com/asia/pv-gas-seeks-fresh-spot-lng-shipment/200394/",
-   "published": "2026-11-20T10:07:45+00:00",
-   "summary": "Petrovietnam Gas, a unit of state-owned Petrovietnam, is seeking another spot LNG cargo for delivery to the Thi Vai LNG import terminal.",
-   "source": "LNG Prime",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Scotland greenlights 1 GW floating offshore wind project",
-   "link": "https://splash247.com/scotland-greenlights-1-gw-floating-offshore-wind-project/",
-   "published": "2026-11-20T10:00:00+00:00",
-   "summary": "The Scottish Government has granted offshore planning consent for the 1GW Muir Mhòr floating wind farm being developed by Fred. Olsen Seawind off the Aberdeenshire coast. Located approximately 63 km east of Peterhead, the project will comprise up to 67 floating wind turbines capable of generating enough electricity to meet the equivalent annual consumption of …",
-   "source": "Splash247",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Tanker rates bounce amid heightened Hormuz hostilities",
-   "link": "",
-   "published": "2026-11-20T09:58:34+00:00",
-   "summary": "IEA sees no return to pre-war confidence in the Strait of Hormuz as a safe, reliable energy corridor.",
-   "source": "Seatrade Maritime",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Panama files criminal complaints against former maritime officials, Hutchison’s Panama Ports",
-   "link": "",
-   "published": "2026-11-20T09:22:22+00:00",
-   "summary": "Lawsuits take aim at those involved in alleged irregularities related to Balboa and Cristobal concession extensions.",
-   "source": "Seatrade Maritime",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Cheniere’s Sabine Pass LNG expansion project gets OK from FERC",
-   "link": "https://lngprime.com/americas/chenieres-sabine-pass-lng-expansion-project-gets-ok-from-ferc/200353/",
-   "published": "2026-11-20T09:17:25+00:00",
-   "summary": "The US Federal Energy Regulatory Commission (FERC) has approved Cheniere’s planned Sabine Pass Stage 5 LNG expansion project in Louisiana.",
-   "source": "LNG Prime",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Hunter makes offshore move with Jacktel buyout offer",
-   "link": "https://splash247.com/hunter-makes-offshore-move-with-jacktel-buyout-offer/",
-   "published": "2026-11-20T08:25:49+00:00",
-   "summary": "Oslo-listed Hunter Group has launched a NOK1.63bn ($168m) takeover bid for Norwegian offshore accommodation player Jacktel, looking to put its windfall from lucrative VLCC charter contracts into a longer-term business. The Erik Mathiesen-led investment company has offered NOK6.30 per share in cash through wholly owned subsidiary HG Projectco 1, valuing Jacktel at an 8.6% premium …",
-   "source": "Splash247",
-   "kind": "market",
-   "nordic": true
-  },
-  {
-   "title": "Yangzijiang revives $500m Chinese shipyard project",
-   "link": "https://splash247.com/yangzijiang-revives-500m-chinese-shipyard-project/",
-   "published": "2026-11-20T08:15:05+00:00",
-   "summary": "Chinese shipbuilding heavyweight Yangzijiang has brought a previously stalled shipyard expansion back onto the table, signing an investment agreement for a RMB3.38bn ($504m) construction project at Taicang in Jiangsu province. The Singapore-listed group’s wholly owned subsidiary, Jiangsu Yangzijiang Shipbuilding Group, signed the deal with the Taicang Port Economic and Technological Development Zone this week. The …",
-   "source": "Splash247",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Vinci scores LNG Canada tank gig",
-   "link": "https://lngprime.com/americas/vinci-scores-lng-canada-tank-gig/200348/",
-   "published": "2026-11-20T08:02:23+00:00",
-   "summary": "A unit of French construction company Vinci has secured a contract from a joint venture of US engineer Fluor and Japan’s JGC to build one 225,000-cbm LNG storage tank for the Shell-led LNG Canada Phase 2 project in Kitimat, British Columbia.",
-   "source": "LNG Prime",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "SplashTech latest: Time to dust off the fax machine?",
-   "link": "https://splash247.com/splashtech-latest-time-to-dust-off-the-fax-machine/",
-   "published": "2026-11-20T08:00:36+00:00",
-   "summary": "What can shipping learn from all the Big Tech outages over the past week that have suddenly brought the venerable fax machine back into play? SplashTech sought out experts throughout the week to provide readers plenty of advice on this issue, as well as issuing a podcast on this urgent matter. Caravel Group chief executive …",
-   "source": "Splash247",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Rethinking marine war risk insurance",
-   "link": "https://splash247.com/rethinking-marine-war-risk-insurance/",
-   "published": "2026-11-20T05:59:21+00:00",
-   "summary": "Alex Fielding, co-founder and CEO of Privateer, writes for Splash today, discussing insurance and GPS spoofing. Last year, a tanker owner reportedly spent 45 days with its bank transactions frozen after its broadcast position jumped from Fujairah to Iran’s Kharg Island, triggering US sanctions scrutiny. The ship never went to Iran. Its reported position said …",
-   "source": "Splash247",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Ecuadorian Fishermen Sue U.S. Government Over Drone Strike on Their Vessel",
-   "link": "https://maritime-executive.com/article/ecuadorian-fishermen-sue-u-s-government-over-drone-strike-on-their-vessel",
-   "published": "2026-11-20T03:38:51+00:00",
-   "summary": "The crew of an Ecuadorian fishing boat are suing the U.S. government for attacking them in an airstrike, injuring at least two people and destroying t...",
-   "source": "Maritime Executive",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "US contractors win subsea package on Australian LNG megaproject",
-   "link": "https://splash247.com/us-contractors-win-subsea-package-on-australian-lng-megaproject/",
-   "published": "2026-11-20T02:40:00+00:00",
-   "summary": "A consortium comprising US offshore contractors McDermott and Baker Hughes has secured a subsea engineering, procurement, construction and installation (EPCI) contract from Japan’s Inpex for the next development phase of the Ichthys LNG project offshore Western Australia. The award was made under the consortium’s existing subsea development framework agreement with Inpex and includes commissioning new …",
-   "source": "Splash247",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "ExxonMobil hands TechnipFMC fresh Guyana subsea work",
-   "link": "https://splash247.com/exxonmobil-hands-technipfmc-fresh-guyana-subsea-work/",
-   "published": "2026-11-20T02:30:00+00:00",
-   "summary": "Offshore engineering company TechnipFMC has secured two contracts from ExxonMobil for subsea equipment on the $12.5bn Longtail gas-condensate development in Guyana’s Stabroek block. The first award covers project management, engineering and manufacturing of the project’s subsea production systems, including Subsea 2.0 trees, manifolds and associated controls. TechnipFMC classifies the contract as large, representing ",
-   "source": "Splash247",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Borr declares Prospector 5 total loss with $200m insurance cover",
-   "link": "https://splash247.com/borr-declares-prospector-5-total-loss-with-200m-insurance-cover/",
-   "published": "2026-11-20T02:20:00+00:00",
-   "summary": "Norwegian offshore drilling contractor Borr Drilling has formally declared its Prospector 5 jackup a total loss following the rig’s sinking offshore Gabon last month, with the company expecting an insurance payment of $200m. The disclosure came alongside Borr’s third-quarter results, which confirmed the rig was insured for $200m under its hull and machinery policy, with …",
-   "source": "Splash247",
-   "kind": "market",
-   "nordic": true
-  },
-  {
-   "title": "Large Vehicle Carrier Added to Support US Maritime Security Program",
-   "link": "https://maritime-executive.com/article/large-vehicle-carrier-added-to-support-us-maritime-security-program",
-   "published": "2026-11-20T02:11:16+00:00",
-   "summary": "Florida-based American Roll-on/Roll-Off Carrier Group is highlighting the second vehicle carrier it transferred to the U.S. flag in recent months. The...",
-   "source": "Maritime Executive",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Boskalis secures subsea decom work across two UK fields",
-   "link": "https://splash247.com/boskalis-secures-subsea-decom-work-across-two-uk-fields/",
-   "published": "2026-11-20T02:10:00+00:00",
-   "summary": "Dutch marine contractor Boskalis has secured a long-term offshore decommissioning contract from Apache North Sea covering subsea infrastructure at the Forties and Beryl fields in the UK North Sea. The award, secured through its Boskalis Subsea Services business following a competitive tender, includes flushing, disconnection, recovery and disposal of subsea infrastructure associated with wells, structures, …",
-   "source": "Splash247",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "US Committee Urges Sanctions Over China’s Detention of Panama-Flagged Ships",
-   "link": "https://maritime-executive.com/article/us-committee-urges-sanctions-over-china-s-detention-of-panama-flagged-ships",
-   "published": "2026-11-20T01:39:29+00:00",
-   "summary": "A U.S. Congressional committee charged with monitoring the economic and national security implications of trade and economic ties between the United S...",
-   "source": "Maritime Executive",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "MAIB Issues Final Report on Fatal Sinking of the Superyacht Bayesian",
-   "link": "https://maritime-executive.com/article/maib-issues-final-report-on-fatal-sinking-of-the-superyacht-bayesian",
-   "published": "2026-11-20T01:36:00+00:00",
-   "summary": "The UK Marine Accident Investigation Branch has completed its final report on the knockdown and sinking of the superyacht Bayesian, the luxury sailing...",
-   "source": "Maritime Executive",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "U.S. Will Not Use Former Training Ship for Mass Deportations",
-   "link": "https://maritime-executive.com/article/u-s-will-not-use-former-training-ship-for-mass-deportations",
-   "published": "2026-11-20T00:53:10+00:00",
-   "summary": "United States officials responsible for the ongoing deportations of migrants under the Trump administration confirmed they will not be using ships as...",
-   "source": "Maritime Executive",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "GenFlat & Ramps Logistics Launch Commercial Trial of GenFlat Containers",
-   "link": "https://maritime-executive.com/article/genflat-ramps-logistics-launch-commercial-trial-of-genflat-containers",
-   "published": "2026-11-20T00:25:13+00:00",
-   "summary": "GenFlat Holdings, Inc. (OTCQB: GFLT), a developer of innovative collapsible shipping containers, today announced a 90-day commercial trial beginning i...",
-   "source": "Maritime Executive",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Greece Has The Most To Lose From Delays In Shipping’s Green Transition, New Analysis Finds",
-   "link": "https://www.hellenicshippingnews.com/greece-has-the-most-to-lose-from-delays-in-shippings-green-transition-new-analysis-finds/",
-   "published": "2026-11-19T22:00:59+00:00",
-   "summary": "Greek shipowners hold around USD 78bn of assets exposed to the global energy transition, twice the exposure of Japan, the next most exposed ship owning nation. The risk relates to declining demand for fossil fuel cargoes which could reduce the need for vessels such as LNG carriers. It is separate but related to the risks ...",
-   "source": "Hellenic Shipping News",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Dry Bulk Market: Kamsarmax Rebounds, Soybeans Set Records",
-   "link": "https://www.hellenicshippingnews.com/dry-bulk-market-kamsarmax-rebounds-soybeans-set-records/",
-   "published": "2026-11-19T22:00:59+00:00",
-   "summary": "While the larger Capesize ship class continues to act as a benchmark for the broader dry bulk market, smaller sizes have shown significant diversion over the past few days. In its latest weekly report, shipbroker Xclusiv commented that “the dry bulk market continues to demonstrate contrasting dynamics across the Kamsarmax and Ultramax segments, although the ...",
-   "source": "Hellenic Shipping News",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Dry Bulk Shipping: Asian Vessel Availability Tightens Despite Softer Freight",
-   "link": "https://www.hellenicshippingnews.com/dry-bulk-shipping-asian-vessel-availability-tightens-despite-softer-freight/",
-   "published": "2026-11-19T22:00:58+00:00",
-   "summary": "Capesize and Panamax led the weekly freight gains, with the BCI rising 8.6% and the BPI 5.7%, compared with more modest increases of 1.2% for Supramax and 2.3% for Handysize. The improvement was largely concentrated on Atlantic routes, particularly for the larger vessel segments. However, forward vessel availability as of 16 November points to a ...",
-   "source": "Hellenic Shipping News",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Baltic Dry Index Edges Down",
-   "link": "https://www.hellenicshippingnews.com/baltic-dry-index-edges-down-3/",
-   "published": "2026-11-19T22:00:57+00:00",
-   "summary": "The Baltic Exchange’s dry bulk freight index, which tracks rates for ships carrying dry bulk commodities, fell by 0.5% to 2,901 points on Thursday, after increasing by 0.7% in the prior session. The capesize index, which typically transports 150,000-ton cargoes, including iron ore and coal, decreased by 0.8% to 4,514 points; and the supramax index ...",
-   "source": "Hellenic Shipping News",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Get your data in order and set a course for greener shipping",
-   "link": "https://www.hellenicshippingnews.com/get-your-data-in-order-and-set-a-course-for-greener-shipping/",
-   "published": "2026-11-19T22:00:57+00:00",
-   "summary": "There is cause for optimism in the shipping sector, and we are seeing more and more initiatives aimed at making shipping greener. Shipowners are now far more willing to reduce emissions from ships than they were just a few years ago. That said, we must also acknowledge that the shipping industry has a data problem, ...",
-   "source": "Hellenic Shipping News",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Court Ruling Threatens License for $2.1 Billion Texas Offshore Oil Export Project",
-   "link": "https://gcaptain.com/court-ruling-threatens-license-for-2-1-billion-texas-offshore-oil-export-project/",
-   "published": "2026-11-19T21:48:20+00:00",
-   "summary": "A court ruling has jeopardized a license for Sentinel Midstream’s $2.1 billion deepwater crude oil export project off the Texas coast, an environmental group that petitioned the court said this week.",
-   "source": "gCaptain",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Svitzer Welcomes Additional TRAnsverse Tug to if Fleet",
-   "link": "https://www.marinelink.com/news/svitzer-welcomes-additional-transverse-544485",
-   "published": "2026-11-19T21:41:04+00:00",
-   "summary": "Svitzer has accepted delivery of an additional TRAnsverse 2900 tug from Cheoy Lee’s Hin Lee shipyard in China this week, adding to the tug company’s growing fleet of vessels to enter markets globally. The delivery of the vessel comes as Svitzer…",
-   "source": "MarineLink",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "ARC United Large Car, Truck Carrier Joins US Fleet for Military Support",
-   "link": "https://www.marinelink.com/news/arc-united-large-car-truck-carrier-joins-544487",
-   "published": "2026-11-19T21:35:10+00:00",
-   "summary": "American Roll-On Roll-Off Carrier Group Inc. (ARC Group) has welcomed ARC United to its U.S.-flagged fleet, expanding the company’s ability to transport vehicles, heavy equipment and military cargo in support of American commerce and national…",
-   "source": "MarineLink",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Who calls the shots when it comes to ship finance in Hong Kong?",
-   "link": "https://splash247.com/who-calls-the-shots-when-it-comes-to-ship-finance-in-hong-kong/",
-   "published": "2026-11-19T21:00:00+00:00",
-   "summary": "Tax incentives, Chinese leasing capital and a deep banking network are keeping Hong Kong relevant to global shipping. But the industry’s biggest question is whether deals are genuinely made in the city, or merely booked there. A major containership financing this autumn illustrates both Hong Kong’s reach and its limitations. Global Ship Lease’s new $1bn …",
-   "source": "Splash247",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "ARC Adds Another U.S.-Flag Ro/Ro Ship to Strengthen Military Sealift Capacity",
-   "link": "https://gcaptain.com/arc-adds-another-u-s-flag-ro-ro-ship-to-strengthen-military-sealift-capacity/",
-   "published": "2026-11-19T20:41:10+00:00",
-   "summary": "American Roll-On/Roll-Off Carrier Group (ARC) has added another large vehicle carrier to its U.S.-flag fleet, strengthening its ability to transport heavy military equipment and commercial cargo overseas. The 757-foot ARC...",
-   "source": "gCaptain",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "FabTek Industries to Manufacture Doors for Washington State Ferries",
-   "link": "https://www.marinelink.com/news/fabtek-industries-manufacture-doors-544484",
-   "published": "2026-11-19T20:32:02+00:00",
-   "summary": "FabTek Industries, LLC, a Washington-based metal fabricator specializing in marine doors, windows and hatches, has been awarded a contract to manufacture doors for Washington State Ferries' new vessels. The company is also introducing a new sliding door system…",
-   "source": "MarineLink",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "U.S. Holds Historic Deep-Sea Mining Lease Sale",
-   "link": "https://gcaptain.com/u-s-holds-historic-deep-sea-mining-lease-sale/",
-   "published": "2026-11-19T20:24:21+00:00",
-   "summary": "The Trump administration on Thursday completed the first-ever U.S. offshore critical minerals lease auction, drawing $6 million in high bids for more than 31.5 million acres of seabed off American...",
-   "source": "gCaptain",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Port of Los Angeles Releases Environmental Impact Draft for Proposed Terminal Improvements",
-   "link": "https://www.marinelink.com/news/port-los-angeles-releases-environmental-544483",
-   "published": "2026-11-19T20:02:55+00:00",
-   "summary": "The Port of Los Angeles has released a Draft Environmental Impact Report (DEIR) for a proposed Marine Oil Terminal and Wharf Improvements Project, located at Berths 148-151 in Wilmington, a terminal operated by Phillips 66.Phillips 66 proposes to construct a new berthing facility at Berths 150-151…",
-   "source": "MarineLink",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Wood Mackenzie gas and LNG conference returns in June 2027",
-   "link": "https://lngprime.com/events/wood-mackenzie-gas-and-lng-conference-returns-in-june-2027/200313/",
-   "published": "2026-11-19T19:18:06+00:00",
-   "summary": "Join us at the 5th annual edition of this specialist conference for the latest geopolitical risk, energy security, investment and project updates for the global gas and LNG value chain. In attendance will be European gas aggregators and utilities, Asian LNG buyers and traders, international energy companies, investment bankers and project financiers as well as, […]",
-   "source": "LNG Prime",
    "kind": "market",
    "nordic": false
   }
