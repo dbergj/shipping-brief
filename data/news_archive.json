@@ -92,6 +92,19 @@
    "nordic": true
   },
   {
+   "title": "BW LPG Limited announces sale of BW Breeze",
+   "link": "https://newsweb.oslobors.no/message/689480",
+   "published": "2026-12-21T08:20:09+00:00",
+   "source": "Oslo Børs",
+   "ticker": "BWLPG",
+   "company": "BW LPG Limited",
+   "category": "Press release",
+   "kind": "company",
+   "routine": false,
+   "rank": 2,
+   "nordic": true
+  },
+  {
    "title": "BW LPG Limited announces acquisition of Gas Gabriela",
    "link": "https://newsweb.oslobors.no/message/689371",
    "published": "2026-12-18T08:23:05+00:00",
@@ -930,6 +943,19 @@
    "nordic": true
   },
   {
+   "title": "The Goldman Sachs Group, Inc. Disclosure in HIMALAYA SHIPPING LTD",
+   "link": "https://newsweb.oslobors.no/message/689478",
+   "published": "2026-12-21T07:49:39+00:00",
+   "source": "Oslo Børs",
+   "ticker": "HSHP",
+   "company": "Himalaya Shipping Ltd",
+   "category": "Shareholding disclosure",
+   "kind": "company",
+   "routine": true,
+   "rank": 8,
+   "nordic": true
+  },
+  {
    "title": "NOTIFICATION OF MAJOR HOLDINGS",
    "link": "https://newsweb.oslobors.no/message/689370",
    "published": "2026-12-18T08:18:51+00:00",
@@ -1206,6 +1232,312 @@
    "published": "2027-03-16T15:00:00+00:00",
    "summary": "",
    "source": "Seatrade Maritime",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Aktor seals deal to buy 50 percent stake in Greek FSRU project",
+   "link": "https://lngprime.com/europe/aktor-seals-deal-to-buy-50-percent-stake-in-greek-fsru-project/201950/",
+   "published": "2026-12-21T12:48:26+00:00",
+   "summary": "Greece’s Aktor has signed a share purchase agreement with compatriot Motor Oil for a 50 percent stake in the latter's planned Dioriga Gas FSRU-based LNG import project in Greece’s Saronic Gulf.",
+   "source": "LNG Prime",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Avenir LNG Orders Two Bunkering Vessels, Secures Nine-Year Axpo Charter",
+   "link": "https://www.marinelink.com/news/avenir-lng-orders-two-bunkering-vessels-545246",
+   "published": "2026-12-21T12:44:47+00:00",
+   "summary": "Avenir LNG, jointly owned by NYK and Stolt-Nielsen Limited, has signed contracts with China's Nantong CIMC Sinopacific Offshore & Engineering for two new LNG bunkering vessels, including one secured under a nine-year charter with Swiss energy…",
+   "source": "MarineLink",
+   "kind": "market",
+   "nordic": true
+  },
+  {
+   "title": "Go With the Flow Part 3: Proper Use of Current to Save Time and Money",
+   "link": "https://www.marinelink.com/news/go-flow-part-proper-current-save-time-545244",
+   "published": "2026-12-21T12:44:07+00:00",
+   "summary": "How Following Current Can Keep a Sailboat SailingConsider a sailboat with a 120-nautical-mile passage. To arrive in 24 hours, it must average five knots over the ground.In light wind, the boat may only be able to sail at four knots through the water.",
+   "source": "MarineLink",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Carpentaria Marine Expands Fleet with New Offshore Support Vessel",
+   "link": "https://www.marinelink.com/news/carpentaria-marine-expands-fleet-new-545245",
+   "published": "2026-12-21T12:39:56+00:00",
+   "summary": "Australian marine services company Carpentaria Marine Services has taken delivery of Strait Shooter II, a new 37.5-metre multi-purpose offshore support vessel designed by Incat Crowther and built by Richardson Devine Marine, ahead of its entry…",
+   "source": "MarineLink",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Baker Hughes scores Rio Grande LNG work",
+   "link": "https://lngprime.com/americas/baker-hughes-scores-rio-grande-lng-work/201956/",
+   "published": "2026-12-21T12:08:16+00:00",
+   "summary": "US energy services firm Baker Hughes has secured a \"significant\" long-term lifecycle services agreement with compatriot LNG developer NextDecade covering primary liquefaction equipment across Trains 4 and 5 of the Rio Grande LNG facility in the port of Brownsville, Texas.",
+   "source": "LNG Prime",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "BW LPG cashes in on strong VLGC values with fleet renewal",
+   "link": "",
+   "published": "2026-12-21T11:50:40+00:00",
+   "summary": "Singapore-based gas carrier owner sells 11-year-old VLGC for over $100m, acquires a vessel six years younger for $74m.",
+   "source": "Seatrade Maritime",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Ground broken on 300,000-tonnes-per-year green methanol project in Foshan",
+   "link": "https://ship.energy/energy/ground-broken-on-300000-tonnes-per-year-green-methanol-project-in-foshan/",
+   "published": "2026-12-21T11:20:02+00:00",
+   "summary": "A groundbreaking ceremony has been held in Foshan, China for a 300,000-tonne-per-year green methanol project that will support the shipping sector. The VENEX Foshan Green Fuels Project is a joint investment, exceeding RMB 2.4 billion ($357.9 million), by The Hong Kong and China Gas Company Limited (Towngas) and Foran Energy Group Co. (Foran Energy). Located in the Datang Chemical Industrial Park, part of the Strategi",
+   "source": "Bunkerspot",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Container shipping’s 7-Up still fizzing",
+   "link": "",
+   "published": "2026-12-21T11:10:37+00:00",
+   "summary": "Our correspondent Nick Savvides charts the rapid growth in container ship size since 1998 in an unconventional manner",
+   "source": "Seatrade Maritime",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Container Ships Return to the Suez, Now Using it as Often as the Cape",
+   "link": "https://www.hellenicshippingnews.com/container-ships-return-to-the-suez-now-using-it-as-often-as-the-cape/",
+   "published": "2026-12-21T11:00:59+00:00",
+   "summary": "Since the Houthis began attacking merchant ships in the Red Sea in late 2023, most container lines have sailed around Africa’s Cape of Good Hope instead of using the Suez Canal. This change started in late September. Windward MIOC reported that container ships were increasingly returning to the Suez. The fourth quarter so far shows ...",
+   "source": "Hellenic Shipping News",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Gas Shipping Rates Under Pressure",
+   "link": "https://www.hellenicshippingnews.com/gas-shipping-rates-under-pressure-2/",
+   "published": "2026-12-21T11:00:57+00:00",
+   "summary": "LNG The LNG market remained under pressure this week, with competition from shipowners and subletters continuing to weigh on freight rates. Despite an increase in requirements ahead of the Christmas holidays, ample vessel availability and limited arbitrage opportunities have prevented any significant recovery in fixing levels. On the BLNG1 Gladstone–Tokyo route, rates increased by $2,000 ...",
+   "source": "Hellenic Shipping News",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Drewry: Cancelled Sailings Tracker Reached 7%",
+   "link": "https://www.hellenicshippingnews.com/drewry-cancelled-sailings-tracker-reached-7/",
+   "published": "2026-12-21T11:00:55+00:00",
+   "summary": "Our weekly tracker provides a snapshot of blank sailings announced by each Alliance versus the total number of scheduled sailings. For an in-depth, weekly assessment of cancelled sailings and schedules by main trade and alliance – subscribe to Container Capacity Insight. This service includes effective capacity, port congestion, dwell time, utilisation and service reliability insights ...",
+   "source": "Hellenic Shipping News",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Pacific countries bring regional maritime priorities to IMO",
+   "link": "https://www.hellenicshippingnews.com/pacific-countries-bring-regional-maritime-priorities-to-imo/",
+   "published": "2026-12-21T11:00:53+00:00",
+   "summary": "Pacific delegations attending the International Maritime Organization’s (IMO) Marine Environment Protection Committee (MEPC 85) have presented the Pacific One-Maritime Framework (POMF) 2026-2035 to IMO, highlighting regional priorities for a safer, cleaner and more connected maritime sector. The POMF 2026–2035 is a regional initiative that aims to address the needs, priorities and emerging challenges in the ...",
+   "source": "Hellenic Shipping News",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Glasgow’s EcoNavis leads £3.5m UK trial to measure ship fuel savings at sea",
+   "link": "https://www.hellenicshippingnews.com/glasgows-econavis-leads-3-5m-uk-trial-to-measure-ship-fuel-savings-at-sea/",
+   "published": "2026-12-21T11:00:51+00:00",
+   "summary": "A UK consortium led by Glasgow’s EcoNavis Solutions will fit energy-saving devices to three working ships and measure the fuel they save in service, giving shipowners the evidence they ask for before investing across a fleet. ECO-VORTEX is funded by UK Government through the UK Shipping Office for Reducing Emissions (UK SHORE) programme in the ...",
+   "source": "Hellenic Shipping News",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Two Ships Catch Fire After Projectile Strikes in Strait of Hormuz",
+   "link": "https://www.marinelink.com/news/two-ships-catch-fire-projectile-strikes-545239",
+   "published": "2026-12-21T10:48:32+00:00",
+   "summary": "A bulk carrier and a tanker were struck by unknown projectiles in separate incidents in the Strait of Hormuz, causing fires on board both vessels, the United Kingdom Maritime Trade Operations (UKMTO) said on Monday.The master of a bulk carrier in the Strait of Hormuz reported being struck by an unkn",
+   "source": "MarineLink",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Atlas Maritime marks launch of scrubber-equipped Suezmax tanker Olympic Star",
+   "link": "https://ship.energy/information/atlas-maritime-marks-launch-of-scrubber-equipped-suezmax-tanker-olympic-star/",
+   "published": "2026-12-21T10:38:56+00:00",
+   "summary": "Atlas Maritime has announced the launch its new 157,000 DWT, scrubber-equipped Suezmax tanker vessel Olympic Star. In a statement issued on LinkedIn last week, the tanker and pure car and truck carrier owner and manager said the vessel was the 17th ship ordered, supervised and delivered from Daehan Shipbuilding, South Korea, over the past five years. ‘Seeing this Suezmax tanker safely afloat in the dock is a testamen",
+   "source": "Bunkerspot",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Langh Ship orders additional LNG-fuelled dry cargo vessels",
+   "link": "https://ship.energy/energy/langh-ship-orders-additional-lng-fuelled-dry-cargo-vessels/",
+   "published": "2026-12-21T10:32:49+00:00",
+   "summary": "Finland’s Langh Ship has announced it has ordered three multipurpose dry cargo vessels that will be equipped with 4500 kW Wärtsilä dual fuel LNG main engines. The vessels, which will operate mainly on LNG, will serve stainless steel producer Outokumpu on the route between Finland and the Netherlands, operating between Tornio, Finland, where Outokumpu’s major production facilities are located, and its continental hub ",
+   "source": "Bunkerspot",
+   "kind": "market",
+   "nordic": true
+  },
+  {
+   "title": "Enova awards NOK 753.3 million for the construction of hydrogen- and ammonia-powered vessels",
+   "link": "https://ship.energy/information/enova-awards-nok-753-3-million-for-the-construction-of-hydrogen-and-ammonia-powered-vessels/",
+   "published": "2026-12-21T10:29:46+00:00",
+   "summary": "Norwegian state funding enterprise Enova has awarded NOK 753.3 million (approximately $75.6 million) to two shipping companies, with the cash set to be spent on the construction of two hydrogen-powered vessels and two gas tankers that will use ammonia as a fuel. In an email to ship.energy on Friday (18 December), Enova confirmed the new funding had been awarded to Norwegian firms Romy Shipping AS and Færder Tankers N",
+   "source": "Bunkerspot",
+   "kind": "market",
+   "nordic": true
+  },
+  {
+   "title": "China’s LNG imports down 4.2 percent in November",
+   "link": "https://lngprime.com/asia/chinas-lng-imports-down-4-2-percent-in-november/201918/",
+   "published": "2026-12-21T09:15:22+00:00",
+   "summary": "China, the world’s largest importer of liquefied natural gas, reported a 4.2 percent year-on-year decrease in LNG imports in November.",
+   "source": "LNG Prime",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Edison says QatarEnergy extends force majeure until early May 2027",
+   "link": "https://lngprime.com/middle-east/edison-says-qatarenergy-extends-force-majeure-until-early-may-2027/201903/",
+   "published": "2026-12-21T07:32:09+00:00",
+   "summary": "Italian energy firm Edison, a unit of EDF, said it received a new force majeure notification from state-owned LNG giant QatarEnergy, affecting supplies scheduled for delivery at the Adriatic LNG terminal in Italy until early May 2027.",
+   "source": "LNG Prime",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Decoding Product-Market Fit in maritime tech",
+   "link": "",
+   "published": "2026-12-21T07:18:00+00:00",
+   "summary": "Building scalable for the sector requires navigating the Business-to-Maritime-Business landscape",
+   "source": "Seatrade Maritime",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Tanker and bulk carrier rates ease as year-end approaches",
+   "link": "",
+   "published": "2026-12-21T06:50:47+00:00",
+   "summary": "The Baltic Exchange’s final market 2026 report shows rates mostly down across dry and liquid bulk markets with some exceptions.",
+   "source": "Seatrade Maritime",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Cosco Shipping Specialized Carriers in $1.2bn ultra-large PCTC order",
+   "link": "",
+   "published": "2026-12-21T05:58:22+00:00",
+   "summary": "Newbuild programme of nine 11,000 ceu capacity vessels supports China’s booming auto export demand",
+   "source": "Seatrade Maritime",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Port of Churchill Could Create Opportunity for Canadian Shipyards",
+   "link": "https://maritime-executive.com/article/future-opportunity-for-eastern-canadian-shipbuilders",
+   "published": "2026-12-21T04:20:00+00:00",
+   "summary": "A Canadian initiative to develop the Port of Churchill on Hudson Bay for year-round operation requires bulk carrier ships and possibly container ships...",
+   "source": "Maritime Executive",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Boluda Towage Buys Ukraine's Biggest Tug Company",
+   "link": "https://maritime-executive.com/article/boluda-towage-buys-ukraine-s-biggest-tug-company",
+   "published": "2026-12-21T03:05:44+00:00",
+   "summary": "Spanish towing giant Boluda has acquired the largest towage operator in Ukraine, LBSH. The purchase gives the rapidly-growing global leader in towage...",
+   "source": "Maritime Executive",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Two Vessels Struck By Projectiles In Strait Of Hormuz",
+   "link": "https://gcaptain.com/two-vessels-struck-by-projectiles-in-strait-of-hormuz/",
+   "published": "2026-12-21T03:03:56+00:00",
+   "summary": "Dec 21 (Reuters) – A bulk carrier and a tanker were struck by unknown projectiles in separate incidents in the Strait of Hormuz, causing fires on board both vessels, the United Kingdom...",
+   "source": "gCaptain",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Good Samaritans Rescue 23 From Burning Product Tanker in Bay of Bengal",
+   "link": "https://maritime-executive.com/article/good-samaritans-rescue-23-from-burning-product-tanker-in-bay-of-bengal",
+   "published": "2026-12-21T02:52:00+00:00",
+   "summary": "A good Samaritan vessel has rescued the crew of a small product tanker in the Bay of Bengal, and is delivering them to safety. On December 8, the 20,...",
+   "source": "Maritime Executive",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "U.S. Can't Destroy Iran's Missiles. China's Will Be a Far Greater Challenge",
+   "link": "https://maritime-executive.com/article/us-cant-destroy-irans-missiles-chinas-will-be-a-far-greater-challenge",
+   "published": "2026-12-21T02:11:00+00:00",
+   "summary": "A U.S. intelligence assessment should be setting off alarm bells in capitals across the Indo-Pacific. According to a November 15 report in The Wall St...",
+   "source": "Maritime Executive",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Ukrainian Antarctic Scientist Sentenced to 14 Years in a Russian Prison",
+   "link": "https://maritime-executive.com/article/ukrainian-antarctic-scientist-sentenced-to-14-years-in-a-russian-prison",
+   "published": "2026-12-21T01:03:00+00:00",
+   "summary": "A Russian court has jailed Ukrainian marine biologist Leonid Pshenichnov for 14 years, drawing wide condemnation from Antarctic researchers. Pshenichn...",
+   "source": "Maritime Executive",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "COSCO moves to pool multipurpose fleets",
+   "link": "https://splash247.com/cosco-moves-to-pool-multipurpose-fleets/",
+   "published": "2026-12-20T20:14:48+00:00",
+   "summary": "China’s COSCO Shipping Group is moving to consolidate the commercial operations of its multipurpose fleets through a new shipping pool that could eventually bring third-party owners into the fold. Shanghai-listed COSCO Shipping Specialized Carriers has secured board approval to establish the operation with sister company COSCO Shipping Bulk under an initial two-year agreement. The specialised …",
+   "source": "Splash247",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Ernst Russ triples bulker fleet with Cargill-backed double",
+   "link": "https://splash247.com/ernst-russ-triples-bulker-fleet-with-cargill-backed-double/",
+   "published": "2026-12-20T20:12:49+00:00",
+   "summary": "German shipowner Ernst Russ has stepped up its diversification into dry bulk with the acquisition of two modern handymax bulkers, both fixed to commodities giant Cargill for five years. The Hamburg-based outfit has struck deals for two 2024-built, 40,500 dwt vessels, taking its bulker fleet to three ships alongside the handysize Rubina. The acquisitions are …",
+   "source": "Splash247",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Karpowership lands two-vessel deal in Venezuela",
+   "link": "https://splash247.com/karpowership-lands-two-vessel-deal-in-venezuela/",
+   "published": "2026-12-20T20:09:09+00:00",
+   "summary": "Turkey’s Karpowership has secured a deal to deploy two of its floating power plants in Venezuela, expanding its presence in South America. The Istanbul-based outfit, part of Karadeniz Holding, has signed agreements with Venezuelan state-owned electricity utility Corpoelec to supply a combined 200 MW of generating capacity in the western state of Zulia. The two …",
+   "source": "Splash247",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Peter Döhle picks up modern handy bulker",
+   "link": "https://splash247.com/peter-dohle-picks-up-modern-handy-bulker/",
+   "published": "2026-12-20T20:04:21+00:00",
+   "summary": "German shipowner Peter Döhle Schiffahrts has emerged as the buyer of a modern Japanese-built handymax previously operated by Greece’s DryDel Shipping, according to shipping market reports. The Hamburg-based outfit has taken over the 2026-built Super Dry, now trading as the Stellar Warrior under the Portuguese flag. Classification society ClassNK lists Peter Döhle as the manager …",
+   "source": "Splash247",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "COSCO lines up $1.2bn car carrier spree",
+   "link": "https://splash247.com/cosco-lines-up-1-2bn-car-carrier-spree/",
+   "published": "2026-12-20T19:51:06+00:00",
+   "summary": "China’s COSCO Shipping Specialized Carriers has set aside up to RMB8.1bn ($1.21bn) for nine of the largest car carriers on the market. The Shanghai-listed arm of state-owned shipping giant COSCO has secured board approval for a series of LNG dual-fuel 11,000 ceu newbuildings at two domestic shipyards. Guangzhou Shipyard International will build six of the …",
+   "source": "Splash247",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Keppel nets $470m from first leg of rig sell-off",
+   "link": "https://splash247.com/keppel-nets-470m-from-first-leg-of-rig-sell-off/",
+   "published": "2026-12-20T19:50:19+00:00",
+   "summary": "Singapore’s Keppel has completed the $957m sale of six working jackups to an offshore fund backed by US investment giant Apollo. Keppel subsidiary RigCo received about $940m at closing, with a further payment of up to $16m tied to the charter status of the rigs. Keppel and Apollo put up equal amounts of cash for …",
+   "source": "Splash247",
    "kind": "market",
    "nordic": false
   },
@@ -11843,141 +12175,6 @@
    "link": "https://gcaptain.com/southern-california-port-employers-watchmen-union-reach-tentative-deal/",
    "published": "2026-11-21T13:58:36+00:00",
    "summary": "Nov 21 (Reuters) – The Pacific Maritime Association (PMA) employers group at the Los Angeles and Long Beach ports said on Saturday it had reached a tentative agreement with the union for security...",
-   "source": "gCaptain",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Russian Navy Back in the Mediterranean Escorting a Cargo Flotilla",
-   "link": "https://maritime-executive.com/article/russian-navy-back-in-the-mediterranean-escorting-a-cargo-flotilla",
-   "published": "2026-11-21T00:06:00+00:00",
-   "summary": "The Russian Navy is under increasing pressure, having lost ships in the Black Sea, and stretched further by having to escort sanctioned dark fleet tan...",
-   "source": "Maritime Executive",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Turkish Seismic Research Ship to Restart Pakistan’s Oil Exploration Efforts",
-   "link": "https://maritime-executive.com/article/turkish-seismic-research-ship-to-restart-pakistan-s-oil-exploration-efforts",
-   "published": "2026-11-20T23:25:17+00:00",
-   "summary": "After nearly two decades, Pakistan is set to restart its oil exploration efforts through a new partnership with Turkey. The Turkish seismic research v...",
-   "source": "Maritime Executive",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Skiff Shoots at Bulker as Pirates Renewed Efforts in Gulf of Aden",
-   "link": "https://maritime-executive.com/article/skiff-shoots-at-bulker-as-pirates-renewed-efforts-in-gulf-of-aden",
-   "published": "2026-11-20T22:40:17+00:00",
-   "summary": "Security monitors are reporting another incident of piracy and an apparent attempt to board a commercial vessel underway in the Gulf of Aden. For the...",
-   "source": "Maritime Executive",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "More Than 110 Trade Groups Urge Deal as LA-Long Beach Port Strike Deadline Nears",
-   "link": "https://gcaptain.com/more-than-110-trade-groups-urge-deal-as-la-long-beach-port-strike-deadline-nears/",
-   "published": "2026-11-20T22:33:04+00:00",
-   "summary": "More than 110 U.S. trade associations are urging waterfront employers and union leaders to reach a labor agreement and avert a potentially crippling strike at the ports of Los Angeles...",
-   "source": "gCaptain",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Vassilis Kikilias at the EPP: “We Cannot Afford to Lose Any More Time – Joint European Action Is Needed on Competitiveness and Shipping”",
-   "link": "https://www.hellenicshippingnews.com/vassilis-kikilias-at-the-epp-we-cannot-afford-to-lose-any-more-time-joint-european-action-is-needed-on-competitiveness-and-shipping/",
-   "published": "2026-11-20T22:00:59+00:00",
-   "summary": "The need for joint European action to strengthen competitiveness, through the effective implementation of the Draghi Report, was highlighted by Greece’s Minister of Maritime Affairs and Insular Policy, Vassilis Kikilias, in a speech following the conference of the European People’s Party (EPP) Group. The conference was held in Athens at the initiative of Eliza Vozemberg, ...",
-   "source": "Hellenic Shipping News",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Tanker Market: Arabian Gulf Crude Oil Exports Down 27.6% This Year",
-   "link": "https://www.hellenicshippingnews.com/tanker-market-arabian-gulf-crude-oil-exports-down-27-6-this-year/",
-   "published": "2026-11-20T22:00:59+00:00",
-   "summary": "The war in Iran has dealt a significant blow to the Gulf oil export markets, with crude oil loading significantly lower over the 10-month period (Jan.-Oct.). In its latest weekly report, shipbroker Banchero Costa said that “in Jan-Dec 2025, global crude oil loadings went up by +1.8% y-o-y to 2,221.1 mln tonnes, excluding all cabotage ...",
-   "source": "Hellenic Shipping News",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "MEPC 85 to confront net-zero divide",
-   "link": "https://www.hellenicshippingnews.com/mepc-85-to-confront-net-zero-divide/",
-   "published": "2026-11-20T22:00:58+00:00",
-   "summary": "The International Maritime Organization’s Marine Environment Protection Committee (MEPC 85) will convene in London from Nov 30-Dec 3 against a backdrop of intensifying pressure to deliver a landmark agreement on shipping decarbonisation, with delegates facing what many observers see as a defining moment for the sector’s climate transition. The meeting follows a year of difficult ...",
-   "source": "Hellenic Shipping News",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Baltic Dry Index Eases For 2nd Day",
-   "link": "https://www.hellenicshippingnews.com/baltic-dry-index-eases-for-2nd-day/",
-   "published": "2026-11-20T22:00:57+00:00",
-   "summary": "The Baltic Exchange’s dry bulk freight index, which tracks rates for ships carrying dry bulk commodities, was down for a second session on Friday, falling by 0.1% to 2,898 points. The capesize index, which typically transports 150,000-ton cargoes, including iron ore and coal, decreased by 0.3% to 4,502 points; and the supramax index fell by ...",
-   "source": "Hellenic Shipping News",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "How SAL and DNV are strengthening heavy-lift shipping",
-   "link": "https://www.hellenicshippingnews.com/how-sal-and-dnv-are-strengthening-heavy-lift-shipping/",
-   "published": "2026-11-20T22:00:57+00:00",
-   "summary": "From classification and newbuilding support to operational tools and advisory expertise, SAL and DNV have been collaborating for decades. The partnership supports both the development of SAL’s Orca Class vessels and day-to-day operations, including more efficient cargo planning using DNV’s Route-Specific Cargo Calculator. With a current fleet of 22 DNV-classed heavy-lift vessels, SAL Heavy Lift ...",
-   "source": "Hellenic Shipping News",
-   "kind": "market",
-   "nordic": true
-  },
-  {
-   "title": "Iran War Oil Premium Evaporates as Global Crude Supplies Surge",
-   "link": "https://gcaptain.com/iran-war-oil-premium-evaporates-as-global-crude-supplies-surge/",
-   "published": "2026-11-20T19:35:22+00:00",
-   "summary": "The price of US sour oil has plunged, as a surge in crude supply from Venezuela, Canada and the Middle East gives refiners ample barrels to choose from.",
-   "source": "gCaptain",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Tanker On Fire After Struck By Projectile Near Strait of Hormuz",
-   "link": "https://www.marinelink.com/news/tanker-fire-struck-projectile-near-strait-544511",
-   "published": "2026-11-20T18:08:47+00:00",
-   "summary": "A tanker caught fire after being struck by an unknown projectile while sailing outbound through the Strait of Hormuz, the United Kingdom Maritime Trade Operations (UKMTO) agency said on Friday.The British navy-affiliated agency UKMTO said that the incident occurred 8 nautical miles north of the Oman",
-   "source": "MarineLink",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Oil Prices Drop for Third Week Straight",
-   "link": "https://www.marinelink.com/news/oil-prices-drop-third-week-straight-544510",
-   "published": "2026-11-20T18:06:50+00:00",
-   "summary": "Oil prices fell on Friday and were set for a weekly decline on strong exports from the Middle East despite Houthi attacks on Saudi Arabia's capital Riyadh and reports of tanker disruptions in the Strait of Hormuz.Brent crude futures were down 67 cents, or 0.7%, at $91.31 a barrel at 1414 GMT.",
-   "source": "MarineLink",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "US Treasury Urges Singapore, Malaysia of Compliance With Iran Sanctions",
-   "link": "https://www.marinelink.com/news/us-treasury-urges-singapore-malaysia-544507",
-   "published": "2026-11-20T18:03:01+00:00",
-   "summary": "US Treasury Department officials met with government authorities in Singapore and Malaysia this week, including regulators and national security bodies, to warn of potential risks they could face if they do not comply with US sanctions on Iran.Washington is urging the countries…",
-   "source": "MarineLink",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Saudi Forces Strike Hodeidah Port as Houthis Warn Airlines Away From Airspace",
-   "link": "https://www.marinelink.com/news/saudi-forces-strike-hodeidah-port-houthis-544509",
-   "published": "2026-11-20T18:00:47+00:00",
-   "summary": "The Saudi-led coalition fighting Yemen's Iran-aligned Houthis said it had struck the Red Sea port of Hodeidah to destroy Houthi capabilities on Friday, as the militants warned airlines to avoid Saudi airspace, pledging new air strikes within hours.The developments…",
-   "source": "MarineLink",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Another Tanker Hit in Strait of Hormuz as Maritime Attacks Surge Worldwide",
-   "link": "https://gcaptain.com/another-tanker-hit-in-strait-of-hormuz-as-maritime-attacks-surge-worldwide/",
-   "published": "2026-11-20T17:43:53+00:00",
-   "summary": "Another tanker was struck by a projectile and caught fire in the Strait of Hormuz on Friday, extending a wave of attacks on commercial shipping that has pushed maritime security...",
    "source": "gCaptain",
    "kind": "market",
    "nordic": false
