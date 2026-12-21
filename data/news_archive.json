@@ -92,6 +92,19 @@
    "nordic": true
   },
   {
+   "title": "Diana Shipping Inc. Announces Release of its 2025 Environmental, Social and Governance Report",
+   "link": "https://newsweb.oslobors.no/message/689534",
+   "published": "2026-12-21T14:19:30+00:00",
+   "source": "Oslo Børs",
+   "ticker": "DIASH",
+   "company": "Diana Shipping Inc",
+   "category": "Press release",
+   "kind": "company",
+   "routine": false,
+   "rank": 2,
+   "nordic": true
+  },
+  {
    "title": "BW LPG Limited announces sale of BW Breeze",
    "link": "https://newsweb.oslobors.no/message/689480",
    "published": "2026-12-21T08:20:09+00:00",
@@ -943,6 +956,19 @@
    "nordic": true
   },
   {
+   "title": "Shareholder Disclosure Notification",
+   "link": "https://newsweb.oslobors.no/message/689533",
+   "published": "2026-12-21T14:16:37+00:00",
+   "source": "Oslo Børs",
+   "ticker": "HSHP",
+   "company": "Himalaya Shipping Ltd",
+   "category": "Shareholding disclosure",
+   "kind": "company",
+   "routine": true,
+   "rank": 8,
+   "nordic": true
+  },
+  {
    "title": "The Goldman Sachs Group, Inc. Disclosure in HIMALAYA SHIPPING LTD",
    "link": "https://newsweb.oslobors.no/message/689478",
    "published": "2026-12-21T07:49:39+00:00",
@@ -1231,6 +1257,267 @@
    "link": "",
    "published": "2027-03-16T15:00:00+00:00",
    "summary": "",
+   "source": "Seatrade Maritime",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Video: Saltwater Flooding Sparks Massive Electric Car Fire at Port of Gijon",
+   "link": "https://maritime-executive.com/article/video-saltwater-flooding-sparks-massive-electric-car-fire-at-port-of-gijon",
+   "published": "2026-12-21T21:04:00+00:00",
+   "summary": "A heavy storm demolished part of a breakwater at the north end of the port complex at Gijon, Spain on Sunday, resulting in flooding at a ro/ro termina...",
+   "source": "Maritime Executive",
+   "kind": "market",
+   "nordic": true
+  },
+  {
+   "title": "Bahrain’s ASRY expands into Oman with shipyard deal",
+   "link": "https://splash247.com/bahrains-asry-expands-into-oman-with-shipyard-deal/",
+   "published": "2026-12-21T20:46:43+00:00",
+   "summary": "Bahrain’s Arab Shipbuilding and Repair Yard (ASRY) is expanding into Oman through a joint venture with local industrial and maritime services player Seven Seas Group. The two companies have signed a pair of agreements covering the establishment of ASRY Oman and the management, operation and development of the Al Musannah Shipbuilding and Repair Yard. The …",
+   "source": "Splash247",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Lebanon Arrests Ex-Government and Military in 2020 Port Explosion Probe",
+   "link": "https://maritime-executive.com/article/lebanon-arrests-ex-government-and-military-in-2020-port-explosion-probe",
+   "published": "2026-12-21T20:37:48+00:00",
+   "summary": "Nearly six and a half years after the Port of Beirut and much of the capital city were destroyed by a blast, reports indicate that a widespread wave o...",
+   "source": "Maritime Executive",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Langh Ship returns to China for MPP trio",
+   "link": "https://splash247.com/langh-ship-returns-to-china-for-mpp-trio/",
+   "published": "2026-12-21T20:23:21+00:00",
+   "summary": "Finnish shipowner Langh Ship has booked three multipurpose vessels at China’s Guangji shipyard, extending its longstanding partnership with compatriot stainless steel producer Outokumpu. The 7,800 dwt newbuildings are scheduled to enter service in the summer of 2029, replacing three older vessels trading between Tornio in Finland and Terneuzen in the Netherlands. No price or charter …",
+   "source": "Splash247",
+   "kind": "market",
+   "nordic": true
+  },
+  {
+   "title": "More Than 250 Souls Cast Adrift on Thailand's Islands",
+   "link": "https://maritime-executive.com/article/more-than-250-souls-cast-adrift-on-desert-islands",
+   "published": "2026-12-21T20:10:00+00:00",
+   "summary": "In a coordinated campaign, park rangers and police in Thailand have mounted search operations on uninhabited islands off Thailand’s Krabi and Satun pr...",
+   "source": "Maritime Executive",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Court Upholds FMC Enforcement Powers in $18 Million Shipping Retaliation Case",
+   "link": "https://gcaptain.com/court-upholds-fmc-enforcement-powers-in-18-million-shipping-retaliation-case/",
+   "published": "2026-12-21T20:04:24+00:00",
+   "summary": "A U.S. federal appeals court has upheld a $17.6 million award against Maersk’s Hamburg Süd, rejecting a constitutional challenge to the Federal Maritime Commission’s authority to adjudicate complaints against ocean...",
+   "source": "gCaptain",
+   "kind": "market",
+   "nordic": true
+  },
+  {
+   "title": "MSC Cruises Finalizes €1B Order With Meyer as Investment Talks Continue",
+   "link": "https://maritime-executive.com/article/msc-cruises-finalizes-1b-order-with-meyer-as-investment-talks-continue",
+   "published": "2026-12-21T19:36:08+00:00",
+   "summary": "MSC Cruises and Germany’s Meyer Werft signed finalized shipbuilding and financing agreements for a new class of cruise ship, which the company is call...",
+   "source": "Maritime Executive",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "IMO Sets Course for Mandatory Autonomous Shipping Rules by 2032",
+   "link": "https://gcaptain.com/imo-sets-course-for-mandatory-autonomous-shipping-rules-by-2032/",
+   "published": "2026-12-21T18:10:41+00:00",
+   "summary": "The International Maritime Organization (IMO) has taken another step toward establishing mandatory international safety regulations for autonomous and remotely operated commercial ships, with binding rules targeted to enter into force...",
+   "source": "gCaptain",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Knutsen NYK sweetens bid to take KNOT Offshore Partners private",
+   "link": "https://splash247.com/knutsen-nyk-sweetens-bid-to-take-knot-offshore-partners-private/",
+   "published": "2026-12-21T18:08:31+00:00",
+   "summary": "Knutsen NYK Offshore Tankers has returned with a 25% higher offer to take its New York-listed shuttle tanker arm private, nine months after its previous takeover attempt fell through. The joint venture between Trygve Seglem’s TS Shipping Invest and Japan’s NYK has tabled a fresh unsolicited, non-binding proposal to acquire all publicly held common units …",
+   "source": "Splash247",
+   "kind": "market",
+   "nordic": true
+  },
+  {
+   "title": "IMO Chief Demands Action After 15 Ships Attacked in a Single Week",
+   "link": "https://gcaptain.com/imo-chief-demands-action-after-15-ships-attacked-in-a-single-week/",
+   "published": "2026-12-21T18:07:13+00:00",
+   "summary": "International Maritime Organization (IMO) Secretary-General Arsenio Dominguez has issued a renewed call for governments to take concrete action to protect merchant shipping after 15 vessels were attacked worldwide last week,...",
+   "source": "gCaptain",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "BW LPG to pocket $103m from VLGC sale",
+   "link": "https://splash247.com/bw-lpg-to-pocket-103m-from-vlgc-sale/",
+   "published": "2026-12-21T18:01:50+00:00",
+   "summary": "Oslo- and New York-listed BW LPG is set to pocket more than $100m from the sale of one of the very large gas carriers picked up in its landmark fleet deal with Avance Gas. The Andreas Sohmen-Pao-led BW Group company has struck a deal to offload the 2015-built BW Breeze to an undisclosed buyer, with …",
+   "source": "Splash247",
+   "kind": "market",
+   "nordic": true
+  },
+  {
+   "title": "Nord Gas Solutions teams up with Hanwha Power to deliver regasification module for Energos Infrastructure FSRU conversion project",
+   "link": "https://www.hellenicshippingnews.com/nord-gas-solutions-teams-up-with-hanwha-power-to-deliver-regasification-module-for-energos-infrastructure-fsru-conversion-project/",
+   "published": "2026-12-21T18:00:59+00:00",
+   "summary": "Nord Gas Solutions (NGS) has signed a contract with Hanwha Power to deliver the regasification plant for an LNG carrier which is being converted into a floating storage and regasification unit (FSRU). This project is Hanwha Power’s second FSRU Conversion project. The vessel is owned by affiliates of Energos Infrastructure (Energos), a global LNG infrastructure ...",
+   "source": "Hellenic Shipping News",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Hong Kong Maritime Week 2026 Draws Record Attendance as Green Shipping and Global Partnerships Take Centre Stage",
+   "link": "https://www.hellenicshippingnews.com/hong-kong-maritime-week-2026-draws-record-attendance-as-green-shipping-and-global-partnerships-take-centre-stage/",
+   "published": "2026-12-21T18:00:57+00:00",
+   "summary": "Hong Kong Maritime Week (HKMW) 2026 marked its 10th anniversary with record attendance, bringing together an estimated 19,000 participants from across the global maritime industry. Held from 15 to 21 November under the theme “Trusted Resilience Powering Global Maritime Trade”, the event focused on international cooperation, maritime decarbonisation, supply chain resilience and the development of ...",
+   "source": "Hellenic Shipping News",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Bidding Announcement of 44999t Chemical Tanker / Oil Tanker “NENG YUAN 39”",
+   "link": "https://www.hellenicshippingnews.com/bidding-announcement-of-44999t-chemical-tanker-oil-tanker-neng-yuan-39/",
+   "published": "2026-12-21T18:00:55+00:00",
+   "summary": "Entrusted by the transferor (the Sellers), our company (the “Bidding Company”) is scheduled to hold an online public bidding (the “Bidding”) on the website (www.shipbid.net) from 16:00 to 16:30 on January 21st, 2027 (the “Bidding Day”), which is hereby announced as follows: 1. Bidding Target: Name: NENG YUAN 39 (IMO No: 9411290); Type: Chemical Tanker ...",
+   "source": "Hellenic Shipping News",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Drone strike halts oil pumping in Basra as IRGC reports tanker blasts in the Strait of Hormuz",
+   "link": "https://www.hellenicshippingnews.com/drone-strike-halts-oil-pumping-in-basra-as-irgc-reports-tanker-blasts-in-the-strait-of-hormuz/",
+   "published": "2026-12-21T18:00:53+00:00",
+   "summary": "A source at the Basra Oil Company says that, following an attack on an oil tanker in Iraqi territorial waters on Sunday, crude oil pumping operations had been temporarily halted. According to the source, who spoke to Al Jazeera, the halt in pumping was a precautionary measure to clear the loading area and ensure its ...",
+   "source": "Hellenic Shipping News",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Port of Açu joins the Global Maritime Forum as Associate Partner",
+   "link": "https://www.hellenicshippingnews.com/port-of-acu-joins-the-global-maritime-forum-as-associate-partner/",
+   "published": "2026-12-21T18:00:51+00:00",
+   "summary": "The Global Maritime Forum is pleased to welcome the Port of Açu, Brazil, as an Associate Partner. The Port of Açu is a deepwater port-industrial complex and one of the largest private infrastructure investments in Latin America. Privately owned and developed by Prumo Logística, Port of Açu has become one of Brazil’s most strategic energy ...",
+   "source": "Hellenic Shipping News",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Rethinking Onboard Carbon Capture for the Existing Fleet",
+   "link": "https://maritime-executive.com/article/rethinking-onboard-carbon-capture-for-the-existing-fleet",
+   "published": "2026-12-21T17:55:00+00:00",
+   "summary": "Shipping’s fuel transition will take years, but the ships already in service are under pressure to cut emissions now. Onboard carbon capture and stora...",
+   "source": "Maritime Executive",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Vasileiadis upsizes boxship ambitions with Hengli deal",
+   "link": "https://splash247.com/vasileiadis-upsizes-boxship-ambitions-with-hengli-deal/",
+   "published": "2026-12-21T17:54:21+00:00",
+   "summary": "Greek shipowner Vyron Vasileiadis is stepping up his push into container shipping with a fresh batch of larger feeders at China’s Hengli Shipbuilding. Shipbuilding sources have linked his OceanV Maritime to an order for two 3,200 teu boxships at the Dalian-based yard, with options for another pair and delivery slots secured for 2028. Pricing has …",
+   "source": "Splash247",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Great Eastern back in the market for MR tonnage",
+   "link": "https://splash247.com/great-eastern-back-in-the-market-for-mr-tonnage/",
+   "published": "2026-12-21T17:47:59+00:00",
+   "summary": "India’s Great Eastern Shipping has returned to the secondhand tanker market, striking a deal for a 2013-built MR as it continues to expand its diversified fleet. The Mumbai-listed shipowner revealed in a stock exchange announcement that it had contracted to buy the 49,999 dwt vessel, with the acquisition to be funded entirely from internal resources. …",
+   "source": "Splash247",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Lebanese Judge Issues 2020 Beirut Port Blast Indictment",
+   "link": "https://www.marinelink.com/news/lebanese-judge-issues-beirut-port-blast-545253",
+   "published": "2026-12-21T17:27:22+00:00",
+   "summary": "A Lebanese judge on Monday issued the long-awaited indictment over the devastating 2020 Beirut port blast, Lebanese media reported, in a major step towards accountability over the explosion that killed more than 220 people, wounded thousands and left swathes of the capital destroyed.The indictment…",
+   "source": "MarineLink",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Oil Prices Rise Amidst Increased Middle East Attacks",
+   "link": "https://www.marinelink.com/news/oil-prices-rise-amidst-increased-middle-545252",
+   "published": "2026-12-21T17:25:31+00:00",
+   "summary": "Oil prices rose on Monday as increased attacks on tankers in the Middle East and continued attacks by Yemen's Iran-aligned Houthis on Saudi oil and gas facilities outweighed a potential supply surplus next year.Brent crude futures rose 70 cents, or 0.8%, to $90.72 a barrel by 1400 GMT.",
+   "source": "MarineLink",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "MSC Cruises Finalizes Mega-Order for Four Cruise Ships at Meyer Werft, Eyes Potential Stake in Shipyard",
+   "link": "https://gcaptain.com/msc-cruises-finalizes-mega-order-for-four-cruise-ships-at-meyer-werft-eyes-potential-stake-in-shipyard/",
+   "published": "2026-12-21T16:46:20+00:00",
+   "summary": "MSC Cruises has finalized a major order for four next-generation cruise ships from Germany’s Meyer Werft, securing the shipyard’s workload well into the 2030s while opening the door to a...",
+   "source": "gCaptain",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Lebanese Judge Issues Long-awaited Indictment over 2020 Port Blast",
+   "link": "https://gcaptain.com/lebanese-judge-issues-long-awaited-indictment-over-2020-port-blast/",
+   "published": "2026-12-21T16:42:26+00:00",
+   "summary": "A Lebanese judge on Monday issued the long-awaited indictment over the devastating 2020 Beirut port blast, Lebanese media reported, in a major step towards accountability over the explosion that killed more than 220 people, wounded thousands and left swathes of the capital destroyed.",
+   "source": "gCaptain",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Congress Passes Sweeping U.S. Ports and Waterways Infrastructure Bill",
+   "link": "https://gcaptain.com/congress-passes-sweeping-u-s-ports-and-waterways-infrastructure-bill/",
+   "published": "2026-12-21T16:30:12+00:00",
+   "summary": "Congress has approved sweeping bipartisan water infrastructure legislation advancing major navigation projects at U.S. ports, addressing aging inland waterway infrastructure and providing greater funding certainty for some of the nation’s...",
+   "source": "gCaptain",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "TMC to supply marine compressed air systems for three LNG carrier newbuilds",
+   "link": "https://ship.energy/energy/tmc-to-supply-marine-compressed-air-systems-for-three-lng-carrier-newbuilds/",
+   "published": "2026-12-21T14:39:10+00:00",
+   "summary": "Norway’s TMC Compressors has announced it has been chosen by HD Hyundai Samho Co. (Hyundai Samho) to deliver marine compressed air systems for three LNG carriers that will be built by the Korean shipbuilder. Hyundai Samho is constructing the three 174,000 cubic metres (cbm) vessel newbuilds for Capital Clean Energy Carriers Corp. The ships will be managed by Capital Gas (Capital Gas Ship Management Corp.) ‘LNG carrie",
+   "source": "Bunkerspot",
+   "kind": "market",
+   "nordic": true
+  },
+  {
+   "title": "Partnership Establishes ASRY Oman and Management of Al Musannah Shipyard",
+   "link": "https://www.marinelink.com/news/partnership-establishes-asry-oman-545251",
+   "published": "2026-12-21T14:29:41+00:00",
+   "summary": "In an effort to strengthen regional integration across the maritime industry, Arab Shipbuilding and Repair Yard Company (ASRY) and Seven Seas Group, one of Oman's leading groups specializing in industrial, engineering, technology and maritime services…",
+   "source": "MarineLink",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "JSI Alliance Completes Installation of REEF Loading Platform",
+   "link": "https://www.marinelink.com/news/jsi-alliance-completes-installation-reef-545250",
+   "published": "2026-12-21T14:27:34+00:00",
+   "summary": "The JSI Alliance has recently completed the transport and installation of the loading platform module at the Ridley Island Energy Export Facility (REEF) project in northwestern Canada on behalf of AltaGas. The 32.57 x 40.78 x 13.85 m platform…",
+   "source": "MarineLink",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "DNV and Weathernews team up on emissions data reporting and verification",
+   "link": "https://ship.energy/information/dnv-and-weathernews-team-up-on-emissions-data-reporting-and-verification/",
+   "published": "2026-12-21T14:25:14+00:00",
+   "summary": "Weathernews and DNV have today (21 December) announced a new partnership that will see the global weather intelligence company and class society connect their data systems with the aim of making emissions reporting and verification more efficient for ship owners and operators. In a statement issued today, Weathernews said the new connection, which will be facilitated by the digital infrastructure system ‘Veracity by ",
+   "source": "Bunkerspot",
+   "kind": "market",
+   "nordic": true
+  },
+  {
+   "title": "Containership reinsurance costs to jump 24% in 2027",
+   "link": "",
+   "published": "2026-12-21T13:28:18+00:00",
+   "summary": "The International Group of P&I Club rates continue to rise for containerships due to Dali allision and Baltimore bridge collapse.",
    "source": "Seatrade Maritime",
    "kind": "market",
    "nordic": false
@@ -12106,78 +12393,6 @@
    "source": "Maritime Executive",
    "kind": "market",
    "nordic": true
-  },
-  {
-   "title": "Two Tanker Incidents Reported Near Oman; Vessel Hit Mine East Of Hormuz",
-   "link": "https://gcaptain.com/two-tanker-incidents-reported-near-oman-vessel-hit-mine-east-of-hormuz/",
-   "published": "2026-11-21T19:38:29+00:00",
-   "summary": "Nov 21 (Reuters) – A tanker sailing outbound through the Strait of Hormuz was hit on its stern by an unidentified projectile about 11 nautical miles north of Oman’s Khasab, the United...",
-   "source": "gCaptain",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Russian Military RoRo Abandoned After Drone Attack in the Baltic",
-   "link": "https://maritime-executive.com/article/russian-military-roro-attacked-by-drones-in-the-baltic-near-finland",
-   "published": "2026-11-21T18:26:21+00:00",
-   "summary": "The Russian RoRo cargo ship Sparta II, well-known for carrying military cargo, was struck Saturday morning while sailing in the Baltic. There are conf...",
-   "source": "Maritime Executive",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "ASIA LNG MOC PERFORMANCE: Deliveries conclude for record volume of 148.5 TBtu during August MOC",
-   "link": "https://www.hellenicshippingnews.com/asia-lng-moc-performance-deliveries-conclude-for-record-volume-of-148-5-tbtu-during-august-moc-2/",
-   "published": "2026-11-21T18:00:23+00:00",
-   "summary": "Participants in the Asia LNG Platts Market on Close assessment process concluded physical deliveries for a record volume of 148.5 TBtu during August, according to operational trade performance data compiled by Platts, part of S&P Global Energy. The milestone topples the last high recorded just a month ago, when 34 trades – amounting to 113 ...",
-   "source": "Hellenic Shipping News",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Russian Military-Linked Cargo Ship Burns After Suspected Drone Strike in Gulf of Finland",
-   "link": "https://gcaptain.com/russian-military-linked-cargo-ship-burns-after-suspected-drone-strike-in-gulf-of-finland/",
-   "published": "2026-11-21T16:34:08+00:00",
-   "summary": "A Russian cargo ship linked to Moscow’s military logistics network caught fire after a drone strike in the Gulf of Finland on Saturday, drifting into Finnish territorial waters and triggering...",
-   "source": "gCaptain",
-   "kind": "market",
-   "nordic": true
-  },
-  {
-   "title": "SFL Expands Orca AI Deployment Following Successful Initial Rollout",
-   "link": "https://maritime-executive.com/article/sfl-expands-orca-ai-deployment-following-successful-initial-rollout",
-   "published": "2026-11-21T15:55:00+00:00",
-   "summary": "International shipowner and charterer SFL Corporation Ltd is expanding Orca AI across 44 vessels, establishing a common approach to navigational safet...",
-   "source": "Maritime Executive",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Energy Efficiency in Boiler, Steam System & Cargo Operations on Oil Tankers",
-   "link": "https://maritime-executive.com/article/energy-efficiency-in-boiler-steam-system-cargo-operations-on-oil-tankers",
-   "published": "2026-11-21T15:32:37+00:00",
-   "summary": "ClassNK has granted its Innovation Endorsement for Products & Solutions to ‘Energy Efficiency in Boiler, Steam Systems and Cargo Operations on Oil Tan...",
-   "source": "Maritime Executive",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Damen Delivers Shoalbuster 3209 to Cafimar",
-   "link": "https://maritime-executive.com/article/damen-delivers-shoalbuster-3209-to-cafimar",
-   "published": "2026-11-21T15:27:30+00:00",
-   "summary": "Damen Shipyards Group has delivered a Shoalbuster (SBu) 3209 to Italian towage company Cafimar. The vessel was delivered at Damen Shipyard Gorinchem j...",
-   "source": "Maritime Executive",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Southern California Port Employers, Watchmen Union Reach Tentative Deal",
-   "link": "https://gcaptain.com/southern-california-port-employers-watchmen-union-reach-tentative-deal/",
-   "published": "2026-11-21T13:58:36+00:00",
-   "summary": "Nov 21 (Reuters) – The Pacific Maritime Association (PMA) employers group at the Los Angeles and Long Beach ports said on Saturday it had reached a tentative agreement with the union for security...",
-   "source": "gCaptain",
-   "kind": "market",
-   "nordic": false
   }
  ]
 }
