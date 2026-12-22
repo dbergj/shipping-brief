@@ -800,6 +800,19 @@
    "nordic": true
   },
   {
+   "title": "Klaveness Combination Carriers ASA   New share capital registered",
+   "link": "https://newsweb.oslobors.no/message/689592",
+   "published": "2026-12-22T12:21:07+00:00",
+   "source": "Oslo Børs",
+   "ticker": "KCC",
+   "company": "Klaveness Combination Carriers ASA",
+   "category": "Total Number Of Voting Rights And Capital",
+   "kind": "company",
+   "routine": false,
+   "rank": 4,
+   "nordic": true
+  },
+  {
    "title": "Himalaya Shipping Ltd.(HSHP) Ex cash Dividends US$0.20 today on Euronext",
    "link": "https://newsweb.oslobors.no/message/689365",
    "published": "2026-12-18T07:00:14+00:00",
@@ -953,6 +966,19 @@
    "kind": "company",
    "routine": false,
    "rank": 4,
+   "nordic": true
+  },
+  {
+   "title": "NOTIFICATION OF MAJOR HOLDINGS",
+   "link": "https://newsweb.oslobors.no/message/689574",
+   "published": "2026-12-22T07:12:32+00:00",
+   "source": "Oslo Børs",
+   "ticker": "HSHP",
+   "company": "Himalaya Shipping Ltd",
+   "category": "Shareholding disclosure",
+   "kind": "company",
+   "routine": true,
+   "rank": 8,
    "nordic": true
   },
   {
@@ -1258,6 +1284,321 @@
    "published": "2027-03-16T15:00:00+00:00",
    "summary": "",
    "source": "Seatrade Maritime",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Vard Books $320M-Plus Order for Two Cable Layers from NCT Offshore",
+   "link": "https://www.marinelink.com/news/vard-books-mplus-order-two-cable-layers-545277",
+   "published": "2026-12-22T12:20:42+00:00",
+   "summary": "Norwegian shipbuilder Vard has signed a contract worth more than $320 million (€300 million) with Danish vessel owner NCT Offshore for the design and construction of two fiber-optic cable laying vessels (CLVs).The first vessel is scheduled for delivery from Norway in the second quarter of 2029…",
+   "source": "MarineLink",
+   "kind": "market",
+   "nordic": true
+  },
+  {
+   "title": "Digitalization: Every New Data Link is One More Thing to Hand Over",
+   "link": "https://www.marinelink.com/news/digitalization-every-new-data-link-one-545275",
+   "published": "2026-12-22T12:02:03+00:00",
+   "summary": "Ships gain a new connection with almost every upgrade. When a ship is sold or changes manager, the handover still follows a checklist written for steel, paper and stores.Ten years ago a bulk carrier's link to shore was a narrowband terminal for email and weather.",
+   "source": "MarineLink",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Great Ships of 2026: Mineral Europa",
+   "link": "https://www.marinelink.com/news/great-ships-mineral-europa-545274",
+   "published": "2026-12-22T11:55:39+00:00",
+   "summary": "World’s First Ammonia-Powered Bulk CarrierDeveloped by CMB.TECH and built by CSSC Qingdao Beihai Shipbuilding, the 210,000-dwt Mineral Europa is the world's first ammonia-fueled dry bulk carrier. Behind that distinction is a substantial engineering effort involving fuel containment…",
+   "source": "MarineLink",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "HD Hyundai Enlists GTT for LNG Carrier Tank Designs",
+   "link": "https://www.marinelink.com/news/hd-hyundai-enlists-gtt-lng-carrier-tank-545272",
+   "published": "2026-12-22T11:32:01+00:00",
+   "summary": "GTT Energy, a business unit of the GTT Group dedicated to containment and energy management systems, has received an order from the HD Hyundai Heavy Industries shipyard for the tank design of two new LNG carriers The vessels will be built on…",
+   "source": "MarineLink",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Coast Guard Adds $60 Million to Kodiak Pier Upgrade for Arctic Security Cutters",
+   "link": "https://gcaptain.com/coast-guard-adds-60-million-to-kodiak-pier-upgrade-for-arctic-security-cutters/",
+   "published": "2026-12-22T11:26:02+00:00",
+   "summary": "The U.S. Coast Guard is upgrading Kodiak's waterfront infrastructure to accommodate its next generation of Arctic cutters, with a new $60 million contract modification adding berthing capacity for two major vessels, including Arctic Security Cutters.",
+   "source": "gCaptain",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Iran Turns to Caspian Trade Route as US Tries to Expand Blockade",
+   "link": "https://gcaptain.com/iran-turns-to-caspian-trade-route-as-us-tries-to-expand-blockade/",
+   "published": "2026-12-22T11:10:32+00:00",
+   "summary": "Iran has ramped up purchases of food and animal feed from Russia through its northern ports on the Caspian Sea as it tries to offset the impact of the US military blockade of its major trade hubs on the Persian Gulf.",
+   "source": "gCaptain",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Greenland Wants Prosperity Payoff from US and Danish Military Buildup",
+   "link": "https://gcaptain.com/greenland-wants-prosperity-payoff-from-us-and-danish-military-buildup/",
+   "published": "2026-12-22T11:05:26+00:00",
+   "summary": "Greenland wants to turn a growing Danish and US military presence into a new pillar for its economy, which relies on fishing and grants from Denmark, as local firms find ways to scale up to cope with rising demand.",
+   "source": "gCaptain",
+   "kind": "market",
+   "nordic": true
+  },
+  {
+   "title": "IMO addresses maritime threats and sets next steps for autonomous shipping rules",
+   "link": "https://www.hellenicshippingnews.com/imo-addresses-maritime-threats-and-sets-next-steps-for-autonomous-shipping-rules/",
+   "published": "2026-12-22T11:00:59+00:00",
+   "summary": "IMO’s Maritime Safety Committee outlines next steps towards mandatory regulations for autonomous ships, condemns attacks on merchant ships and supports regional efforts to combat piracy. The International Maritime Organization (IMO) endorsed a framework to gather operational experience with autonomous ships ahead of developing mandatory safety requirements, adopted regulatory amendments to facilitate effective traffi",
+   "source": "Hellenic Shipping News",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Singapore bio-bunker market eyes 2027 rebound after sharp slump",
+   "link": "https://www.hellenicshippingnews.com/singapore-bio-bunker-market-eyes-2027-rebound-after-sharp-slump/",
+   "published": "2026-12-22T11:00:57+00:00",
+   "summary": "Singapore’s bio-bunker market could see a tentative recovery in procurement activity in 2027 after sales collapsed by nearly half in the first ten months of 2026, with fresh term and spot procurement expected to emerge even as regulatory uncertainty and high costs continue to weigh on shipowner appetite for greener marine fuels. Biofuel-blended bunker sales ...",
+   "source": "Hellenic Shipping News",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Singapore HSFO average price nearly a third below October, but Hi5 spreads stay wide",
+   "link": "https://www.hellenicshippingnews.com/singapore-hsfo-average-price-nearly-a-third-below-october-but-hi5-spreads-stay-wide/",
+   "published": "2026-12-22T11:00:55+00:00",
+   "summary": "Singapore’s average HSFO price this month is 32% below October’s peak, but the grade continues to trade at a wide discount to VLSFO across all three East of Suez hubs. The port’s HSFO monthly average stands at $573/mt so far in December, down from $844/mt in October, the highest since at least November 2021. It ...",
+   "source": "Hellenic Shipping News",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Biofuel Bunker Snapshot: Rotterdam’s B30-VLSFO price drops as feedstock costs ease",
+   "link": "https://www.hellenicshippingnews.com/biofuel-bunker-snapshot-rotterdams-b30-vlsfo-price-drops-as-feedstock-costs-ease/",
+   "published": "2026-12-22T11:00:53+00:00",
+   "summary": "Europe Rotterdam’s B30-VLSFO (POMEME) price has dropped $45/mt since Friday 11 December to $796/mt, while the Dutch port’s conventional VLSFO price has fallen $13/mt to $623/mt. This has narrowed Rotterdam’s B30-VLSFO price premium over conventional VLSFO by $32/mt to $173/mt. Rotterdam’s B30-VLSFO price has risen by $171/mt, or 27%, over the past year, from $625/mt ...",
+   "source": "Hellenic Shipping News",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Dassault Systèmes and Hanwha Ocean to develop AI for shipbuilding",
+   "link": "https://www.hellenicshippingnews.com/dassault-systemes-and-hanwha-ocean-to-develop-ai-for-shipbuilding/",
+   "published": "2026-12-22T11:00:51+00:00",
+   "summary": "Dassault Systèmes and Hanwha Ocean are teaming up to develop artificial intelligence (AI) technology tailored to the shipbuilding industry. Dassault Systèmes said on the 21st that it had signed a strategic memorandum of understanding (MOU) with Hanwha Ocean at the Dassault Systèmes Busan Techno Center to develop AI technology for the shipbuilding industry. The companies ...",
+   "source": "Hellenic Shipping News",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "MSC adds new West African calls to Zephyr service",
+   "link": "https://ship.energy/information/msc-adds-new-west-african-calls-to-zephyr-service/",
+   "published": "2026-12-22T10:58:54+00:00",
+   "summary": "MSC has added three new calls in West Africa to its Zephyr service: Abidjan in Côte d’Ivoire; Tema in Ghana; and Lomé in Togo. In a statement issued yesterday (21December), MSC said that this development means that it is now offering three direct services from West Africa to Asia: Africa Express, Iroko and Zephyr. The first vessel operating on the enhanced Zephyr rotation is the MSC Beatrice, which is scheduled to ar",
+   "source": "Bunkerspot",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Greek ship manager fined $2 million for dumping oily waste",
+   "link": "https://ship.energy/information/greek-ship-manager-fined-2-million-for-dumping-oily-waste/",
+   "published": "2026-12-22T10:56:56+00:00",
+   "summary": "The U.S. Department of Justice has fined Greek vessel manager Interunity Management Company $2 million after the M/V Symi tanker discharged oily waste into the sea earlier this year in violation of the Act to Prevent Pollution from Ships (APPS). The offences took place in Delaware Bay between May and early July. In addition to the financial penalty, Interunity Management was also placed on probation for four years. ‘",
+   "source": "Bunkerspot",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Ocean Network Express names methanol dual fuel ship at China ceremony",
+   "link": "https://ship.energy/information/one-network-express-names-methanol-dual-fuel-ship-at-china-ceremony/",
+   "published": "2026-12-22T10:49:47+00:00",
+   "summary": "Singapore-headquartered Ocean Network Express (ONE) has today unveiled ONE Green, the first methanol dual fuel newbuilding in its owned fleet, at a naming ceremony held at Jiangnan Shipyard in Shanghai, China. In a statement issued today (22 December), the global liner shipping company said the 13,000 TEU (twenty-foot equivalent unit) ship is the first in a series of dual-fuel methanol newbuilds that ONE has on order",
+   "source": "Bunkerspot",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "LNG tanker hit by projectile off Khor Fakkan",
+   "link": "https://ship.energy/information/lng-tanker-hit-by-projectile-off-khor-fakkan/",
+   "published": "2026-12-22T10:33:15+00:00",
+   "summary": "The UK Maritime Trade Operations (UKMTO) agency has reported today (22 December) that an LNG tanker has been struck by a projectile on the port side some seven nautical miles southeast of Khor Fakkan in the UAE. The incident was reported by the tanker’s CSO who also noted that the strike resulted in a fire onboard which has now been extinguished. All crew are accounted for, but details of a damage assessment and the ",
+   "source": "Bunkerspot",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "UKMTO reports LNG carrier incident off UAE",
+   "link": "https://lngprime.com/middle-east/ukmto-reports-lng-carrier-incident-off-uae/202018/",
+   "published": "2026-12-22T10:07:26+00:00",
+   "summary": "A liquefied natural gas (LNG) carrier was struck by an unknown projectile on Tuesday offshore UAE's Khor Fakkan, according to the United Kingdom Maritime Trade Operations (UKMTO) Center.",
+   "source": "LNG Prime",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "India’s LNG imports climb in November",
+   "link": "https://lngprime.com/asia/indias-lng-imports-climb-in-november/202008/",
+   "published": "2026-12-22T09:52:28+00:00",
+   "summary": "India’s liquefied natural gas (LNG) imports rose 13.43 percent in November from the same month last year, according to preliminary data from the oil ministry’s Petroleum Planning and Analysis Cell.",
+   "source": "LNG Prime",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "MSC Cruises orders four LNG-powered ships at Meyer Werft",
+   "link": "https://lngprime.com/europe/msc-cruises-orders-four-lng-powered-ships-at-meyer-werft/202027/",
+   "published": "2026-12-22T09:50:51+00:00",
+   "summary": "MSC’s cruise division has ordered four LNG-powered vessels from Germany’s Meyer Werft, with options for two additional vessels.",
+   "source": "LNG Prime",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "EIG’s MidOcean boosts Gorgon LNG stake",
+   "link": "https://lngprime.com/americas/eigs-midocean-boosts-gorgon-lng-stake/201996/",
+   "published": "2026-12-22T09:17:20+00:00",
+   "summary": "MidOcean, the LNG unit of US-based energy investor EIG, has completed its previously announced acquisition of Jera's stake in the Chevron-led Gorgon LNG project in Australia.",
+   "source": "LNG Prime",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Ming Wah building seven bulkers at Zhoushan Changhong International",
+   "link": "",
+   "published": "2026-12-22T09:06:26+00:00",
+   "summary": "The order is part of China Merchants Energy Shipping’s aggressive 2026 fleet renewal and expansion strategy",
+   "source": "Seatrade Maritime",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Congress sends port channel-deepening bill to White House",
+   "link": "",
+   "published": "2026-12-22T08:49:35+00:00",
+   "summary": "Port of Long Beach gains $293m draught project backing as legislation advances US seaport studies",
+   "source": "Seatrade Maritime",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Hubei shipbuilder lands deal for up to 20 electric bulkers",
+   "link": "https://splash247.com/hubei-shipbuilder-lands-deal-for-up-to-20-electric-bulkers/",
+   "published": "2026-12-22T08:33:44+00:00",
+   "summary": "China’s Hubei Guangji Green Energy Shipbuilding has secured a deal covering up to 20 battery-powered inland bulk carriers featuring swappable battery systems. The Wuxue-based builder signed an agreement with compatriot Hubei Yunhui Navigation Technology on December 18 for a series of 3,000-tonne vessels. The deal comprises two firm newbuildings, options for another four and a …",
+   "source": "Splash247",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Pistiolis hands Chinese shipyard venture its first tanker order",
+   "link": "https://splash247.com/pistiolis-hands-chinese-shipyard-venture-its-first-tanker-order/",
+   "published": "2026-12-22T08:27:12+00:00",
+   "summary": "Greek shipowner Evangelos Pistiolis has returned to Guangzhou Shipyard International (GSI) for four MR product tankers, providing a newly established Chinese shipbuilding venture with its first tanker contract. Pistiolis’ privately held Central Group signed up for the four 50,000 dwt vessels on December 15 in a deal involving GSI and China Shipbuilding Trading Co. CSSC …",
+   "source": "Splash247",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Great Eastern offloads ageing MR in tanker fleet reshuffle",
+   "link": "https://splash247.com/great-eastern-offloads-ageing-mr-in-tanker-fleet-reshuffle/",
+   "published": "2026-12-22T08:13:48+00:00",
+   "summary": "India’s Great Eastern Shipping has moved to offload one of its oldest product tankers, days after striking a deal to acquire a younger MR. The Mumbai-listed shipowner said in a filing it has struck a deal to sell the 2007-built Jag Pushpa to an unrelated third party. The 47,400 dwt tanker, built at South Korea’s …",
+   "source": "Splash247",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "DOF lands major North Sea decommissioning deal with TAQA",
+   "link": "https://splash247.com/dof-lands-major-north-sea-decommissioning-deal-with-taqa/",
+   "published": "2026-12-22T08:09:53+00:00",
+   "summary": "Norwegian offshore vessel owner and subsea contractor DOF has landed one of the largest decommissioning contracts in its history, securing work across several UK North Sea fields through 2033. The Oslo-listed company’s UK subsea arm has been tapped by Abu Dhabi-owned TAQA Bratani for a multi-year campaign covering the removal of oil and gas infrastructure …",
+   "source": "Splash247",
+   "kind": "market",
+   "nordic": true
+  },
+  {
+   "title": "Ship attacks resume in Iraqi waters as crude exports recover",
+   "link": "",
+   "published": "2026-12-22T08:01:50+00:00",
+   "summary": "Iraq is one of the vulnerable economies in the Gulf highly dependent on oil exports via the Strait of Hormuz making it susceptible to attacks",
+   "source": "Seatrade Maritime",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Congress Passes Key Funding Package for Dredging and Waterway Improvements",
+   "link": "https://maritime-executive.com/article/congress-passes-key-funding-package-for-dredging-and-waterway-improvements",
+   "published": "2026-12-22T04:55:00+00:00",
+   "summary": "In one of its final acts before adjourning for the year, Congress passed the Water Resources Development Act (WRDA) of 2026, the annual appropriation...",
+   "source": "Maritime Executive",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "South Korea Puts Commercial Limits on Alaska LNG Investment",
+   "link": "https://maritime-executive.com/article/south-korea-puts-commercial-limits-on-alaska-lng-investment",
+   "published": "2026-12-22T04:44:00+00:00",
+   "summary": "As the Trump administration applies renewed pressure to Seoul over trade concessions, a senior South Korean official has revealed key limits to the pr...",
+   "source": "Maritime Executive",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "ANDOC tanker attacked off Sohar",
+   "link": "",
+   "published": "2026-12-22T04:16:34+00:00",
+   "summary": "Iran would appear to be targeting a shift in ship-to-ship transfer operations away from Fujairah to further south off Oman",
+   "source": "Seatrade Maritime",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Report: Suez Route Has Regained Half of East-West Boxship Traffic",
+   "link": "https://maritime-executive.com/article/report-suez-route-has-regained-half-of-east-west-boxship-traffic",
+   "published": "2026-12-22T03:13:44+00:00",
+   "summary": "The Suez Canal has passed an important milestone on its journey to regaining traffic it lost during the Houthi Red Sea crisis. According to Windward,...",
+   "source": "Maritime Executive",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Marine insurers face billions in total loss claims for ships trapped inside Hormuz",
+   "link": "",
+   "published": "2026-12-22T02:05:59+00:00",
+   "summary": "28 February 2027 will mark the first anniversary Iran war and owners would be able to declare CTL on vessels that remain stranded in the Gulf",
+   "source": "Seatrade Maritime",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Hamburg-Sud Loses Court Challenge to FMC’s Enforcement Authority",
+   "link": "https://maritime-executive.com/article/hamburg-sud-loses-court-challenge-to-fmc-s-enforcement-authority",
+   "published": "2026-12-22T01:36:24+00:00",
+   "summary": "A court challenge stemming from a Federal Maritime Commission decision over a “refusal to deal” and “retaliation” claim has affirmed the Commission's...",
+   "source": "Maritime Executive",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Romania Says It Has Proof of Russian Attacks on Black Sea Shipping",
+   "link": "https://maritime-executive.com/article/romania-says-it-has-proof-of-russian-attacks-on-black-sea-shipping",
+   "published": "2026-12-22T00:26:10+00:00",
+   "summary": "The Romanian government met on Saturday, December 19, to discuss the continuing attacks on commercial shipping off its coast and, for the first time,...",
+   "source": "Maritime Executive",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Lawmakers Demand Saltchuk End Refusal to Bargain With U.S. Mariners",
+   "link": "https://gcaptain.com/lawmakers-demand-saltchuk-end-refusal-to-bargain-with-u-s-mariners/",
+   "published": "2026-12-21T21:56:24+00:00",
+   "summary": "Twenty-four members of Congress are pressing Seattle-based Saltchuk Resources and its tanker subsidiaries to end a nearly three-year labor dispute involving U.S. merchant mariners, raising concerns over the companies’ continued...",
+   "source": "gCaptain",
    "kind": "market",
    "nordic": false
   },
@@ -12373,24 +12714,6 @@
    "published": "2026-11-22T14:31:31+00:00",
    "summary": "HELSINKI, Nov 22 (Reuters) – A fire onboard a Russian cargo ship that was struck by drones in the Baltic Sea continued to burn through the night even as efforts were made to...",
    "source": "gCaptain",
-   "kind": "market",
-   "nordic": true
-  },
-  {
-   "title": "LA-LB labour group signs truce with employers",
-   "link": "",
-   "published": "2026-11-21T22:07:21+00:00",
-   "summary": "Tentative agreement averting strike subject to ratification by rank-and-file port workers",
-   "source": "Seatrade Maritime",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Balaena and Kongsberg Maritime Sign Agreement on Arctic Hunter USV",
-   "link": "https://maritime-executive.com/article/balaena-and-kongsberg-maritime-sign-agreement-on-arctic-hunter-usv",
-   "published": "2026-11-21T21:55:00+00:00",
-   "summary": "British-owned shipbuilding and maritime engineering group Balaena has signed a Memorandum of Understanding (MoU) with Norwegian maritime technology le...",
-   "source": "Maritime Executive",
    "kind": "market",
    "nordic": true
   }
