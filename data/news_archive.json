@@ -891,6 +891,19 @@
    "nordic": true
   },
   {
+   "title": "Ny rente",
+   "link": "https://newsweb.oslobors.no/message/689749",
+   "published": "2026-12-23T13:12:36+00:00",
+   "source": "Oslo Børs",
+   "ticker": "SNI",
+   "company": "Stolt-Nielsen Limited",
+   "category": "Interest rate adjustment",
+   "kind": "company",
+   "routine": true,
+   "rank": 8,
+   "nordic": true
+  },
+  {
    "title": "The Goldman Sachs Group, Inc. Disclosure in HIMALAYA SHIPPING LTD",
    "link": "https://newsweb.oslobors.no/message/689698",
    "published": "2026-12-22T16:20:11+00:00",
@@ -1210,11 +1223,164 @@
    "nordic": false
   },
   {
+   "title": "Tall Ship Niagara Completes $7M Refit, Gets New Captain",
+   "link": "https://maritime-executive.com/article/tall-ship-us-brig-niagara-completes-7m-refit-gets-new-captain",
+   "published": "2026-12-23T18:58:00+00:00",
+   "summary": "An iconic tall ship that has long represented Pennsylvania's part in the War of 1812 is preparing to resume sailing after completing a $6.9 million re...",
+   "source": "Maritime Executive",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "UK Sets Stage for Nuclear Sub Recycling After Completing First Dismantling",
+   "link": "https://maritime-executive.com/article/uk-sets-stage-for-nuclear-sub-recycling-after-completing-first-dismantling",
+   "published": "2026-12-23T18:54:00+00:00",
+   "summary": "The United Kingdom government is celebrating a historic achievement after completing the structural dismantling of a decommissioned nuclear submarine,...",
+   "source": "Maritime Executive",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Lindblad Nat Geo Adds Two Expedition Ships Using Charter Partnership Model",
+   "link": "https://maritime-executive.com/article/lindblad-nat-geo-adds-two-expedition-ships-using-charter-partnership-model",
+   "published": "2026-12-23T18:51:28+00:00",
+   "summary": "Lindblad Expeditions, a well-known global adventure travel company offering immersive, educational expeditions, will add two new purpose-built expedit...",
+   "source": "Maritime Executive",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Mideast LNG Export Recovery Hinges on Aging and Vulnerable Fleet",
+   "link": "https://gcaptain.com/mideast-lng-export-recovery-hinges-on-aging-and-vulnerable-fleet/",
+   "published": "2026-12-23T18:36:43+00:00",
+   "summary": "An increase in attacks on liquefied natural gas tankers in the Middle East is complicating efforts to restore exports from the region, with only a limited pool of aging carriers available to keep shipments flowing.",
+   "source": "gCaptain",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Bidding Announcement of 15777t Semi-submersible Drilling Unit “SS AMAZONIA”",
+   "link": "https://www.hellenicshippingnews.com/bidding-announcement-of-15777t-semi-submersible-drilling-unit-ss-amazonia/",
+   "published": "2026-12-23T18:00:59+00:00",
+   "summary": "Entrusted by the Seller, our company (the “Bidding Company “) is scheduled to conduct an online public auction (the “Auction”) for the vessel “SS AMAZONIA” (the “Vessel”) on the Shipbid website (www.shipbid.net) on December 29th, 2026 (the “Auction Day”). The relevant matters are hereby announced as follows: 1. Auction Target: Vessel Name: SS AMAZONIA IMO ...",
+   "source": "Hellenic Shipping News",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Four oil tankers ablaze in Strait of Hormuz for illegal crude oil transfer: IRGC",
+   "link": "https://www.hellenicshippingnews.com/four-oil-tankers-ablaze-in-strait-of-hormuz-for-illegal-crude-oil-transfer-irgc/",
+   "published": "2026-12-23T18:00:57+00:00",
+   "summary": "The IRGC Navy’s Public Relations Office says two of the tankers caught fire while conducting an unauthorized ship-to-ship (STS) transfer of crude oil east of the strategic waterway. Smoke rises from a violating tanker in the Strait of Hormuz on December 22, 2026, with commercial ships visible in the area. (Photo by ISNA) In its ...",
+   "source": "Hellenic Shipping News",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Rova Shipping takes delivery of wind-assisted cargo vessel",
+   "link": "https://www.hellenicshippingnews.com/rova-shipping-takes-delivery-of-wind-assisted-cargo-vessel/",
+   "published": "2026-12-23T18:00:55+00:00",
+   "summary": "Dutch shipbuilder Damen Shipyards has delivered a wind-assisted cargo vessel to German vessel operator Rova Shipping. The vessel, Rova, is equipped with VentoFoil wind propulsion technology from Dutch firm Econowind. It will transport crushed rock and other construction materials from Norwegian quarries to Rova Shipping’s sister company Rova Hafenumschlag in Germany. It also features an ...",
+   "source": "Hellenic Shipping News",
+   "kind": "market",
+   "nordic": true
+  },
+  {
+   "title": "US Gulf Coast ports face high fog threat",
+   "link": "https://www.hellenicshippingnews.com/us-gulf-coast-ports-face-high-fog-threat/",
+   "published": "2026-12-23T18:00:53+00:00",
+   "summary": "Visibility could drop to 1 nautical mile or less at Port Arthur and Mobile Bay today, which may slow vessel movements and bunker deliveries. Galveston, Lake Charles and Pascagoula also face a high fog threat through Wednesday morning, according to a forecast issued by weather service DTN on Monday. A high threat means fog is ...",
+   "source": "Hellenic Shipping News",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Disruptions at Germany’s Stade LNG terminal due to bad weather continue",
+   "link": "https://www.hellenicshippingnews.com/disruptions-at-germanys-stade-lng-terminal-due-to-bad-weather-continue/",
+   "published": "2026-12-23T18:00:51+00:00",
+   "summary": "Operational disruptions at Germany’s Stade LNG terminal due to bad weather were extended to cover the Dec. 22 gas day, with operator DET reducing available capacity and nominations further. Bad weather had already delayed the arrival of the 173,400m3 Global Energy on Dec. 21, with DET reducing the terminal’s available capacity for that day by ...",
+   "source": "Hellenic Shipping News",
+   "kind": "market",
+   "nordic": false
+  },
+  {
    "title": "Interior Dept. Rolls Back Financial Guarantees for Oil Platform Cleanups",
    "link": "https://maritime-executive.com/article/interior-dept-rolls-back-financial-guarantees-for-oil-platform-cleanups",
-   "published": "2026-12-24T02:54:00+00:00",
+   "published": "2026-12-23T17:57:00+00:00",
    "summary": "The Trump administration's offshore energy bureau is finalizing its rollback of Biden-era financial responsibility rules for offshore oil and gas deco...",
    "source": "Maritime Executive",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Bulgaria Bids Towing of Derelict Shadow Tanker From Its Shores",
+   "link": "https://maritime-executive.com/article/bulgaria-bids-towing-of-derelict-shadow-tanker-from-its-shores",
+   "published": "2026-12-23T17:39:04+00:00",
+   "summary": "Bulgaria’s Maritime Administration reports that preparations are underway to remove the derelict tanker Kairos (150,000 dwt) from the shores near Cape...",
+   "source": "Maritime Executive",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Five Stories That Shook the Maritime World in 2026",
+   "link": "https://gcaptain.com/five-stories-that-shook-the-maritime-world-in-2026/",
+   "published": "2026-12-23T17:02:34+00:00",
+   "summary": "From war in the Strait of Hormuz to the political impasse over shipping’s landmark climate agreement, 2026 was a year in which geopolitics reshaped nearly every aspect of the maritime...",
+   "source": "gCaptain",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Tanker Attacks Mount Off Iraq as Gulf Shipping Faces Sustained Onslaught",
+   "link": "https://gcaptain.com/tanker-attacks-mount-off-iraq-as-gulf-shipping-faces-sustained-onslaught/",
+   "published": "2026-12-23T16:45:43+00:00",
+   "summary": "Attacks on commercial shipping in the Persian Gulf continued Wednesday, with fresh strikes on oil tankers off southern Iraq and confirmation of another attack on an LNG carrier, extending a...",
+   "source": "gCaptain",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Woodside Ships First LNG Cargo From $12.5 Billion Scarborough Project to Japan",
+   "link": "https://gcaptain.com/woodside-ships-first-lng-cargo-from-12-5-billion-scarborough-project-to-japan/",
+   "published": "2026-12-23T16:38:02+00:00",
+   "summary": "Australia’s Woodside Energy has shipped the first liquefied natural gas (LNG) cargo from its $12.5 billion Scarborough Energy Project, bringing a major new source of LNG supply online as disruptions...",
+   "source": "gCaptain",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "India Advances Five Mega Shipbuilding Clusters in $10 Billion Industrial Push",
+   "link": "https://gcaptain.com/india-advances-five-mega-shipbuilding-clusters-in-10-billion-industrial-push/",
+   "published": "2026-12-23T16:28:08+00:00",
+   "summary": "India is moving ahead with plans to develop five major shipbuilding clusters along its coastline as the country seeks to emerge as a global shipbuilding power and an alternative to...",
+   "source": "gCaptain",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Two ships hit off Basra within two hours",
+   "link": "",
+   "published": "2026-12-23T14:13:48+00:00",
+   "summary": "Iraq reports more strikes in its waters as US disables bulker and Nakilat confirms damage to LNG carrier",
+   "source": "Seatrade Maritime",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Season's Greetings from the Seatrade Maritime News Team",
+   "link": "",
+   "published": "2026-12-23T13:17:13+00:00",
+   "summary": "The Seatrade Maritime News Team wishes you all the best for the holiday season",
+   "source": "Seatrade Maritime",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Weekly tanker and dry bulk time charter rates - 23 December",
+   "link": "",
+   "published": "2026-12-23T13:10:28+00:00",
+   "summary": "Dry bulk and tanker shipping time charter rates",
+   "source": "Seatrade Maritime",
    "kind": "market",
    "nordic": false
   },
@@ -1240,7 +1406,7 @@
    "title": "China’s Cosco Shipping to order nine LNG-powered car carriers",
    "link": "https://lngprime.com/asia/chinas-cosco-shipping-to-order-nine-lng-powered-car-carriers/202105/",
    "published": "2026-12-23T11:40:03+00:00",
-   "summary": "China's Cosco Shipping Specialized Carriers, part of Cosco Shipping, has decided to order nine LNG dual-fuel car carriers, each with a caapcity of 11,000 vehicles, from two Chinese yards.",
+   "summary": "China's Cosco Shipping Specialized Carriers, part of Cosco Shipping, has decided to order nine LNG dual-fuel car carriers, each with a capacity of 11,000 vehicles, from two Chinese yards.",
    "source": "LNG Prime",
    "kind": "market",
    "nordic": false
@@ -12726,231 +12892,6 @@
    "published": "2026-11-23T20:36:51+00:00",
    "summary": "The U.S. Treasury Department on Monday announced new sanctions targeting financial networks supporting Iran’s oil exports and tanker operations, including companies accused of facilitating payments for the National Iranian Tanker...",
    "source": "gCaptain",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Samsung and DNV team up on nuclear-powered LNG carrier",
-   "link": "",
-   "published": "2026-11-23T18:21:51+00:00",
-   "summary": "Samsung Heavy Industries, Tesser Atomics, NTNU and DNV to develop nuclear-powered LNG carrier concept for transatlantic trade.",
-   "source": "Seatrade Maritime",
-   "kind": "market",
-   "nordic": true
-  },
-  {
-   "title": "Russian Wheat Export Prices Spike After Trilateral Summit",
-   "link": "https://www.marinelink.com/news/russian-wheat-export-prices-spike-544541",
-   "published": "2026-11-23T18:16:50+00:00",
-   "summary": "Russian wheat export prices spiked last week following the trilateral summit of Vladimir Putin, Donald Trump and Xi Jinping in China's Shenzhen, analysts said.Export prices for wheat with 12.5% protein content shipped from Vysotsk and Ust-Luga…",
-   "source": "MarineLink",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Vitol to Start Construction on $2.3b South African LNG Project in 2028",
-   "link": "https://www.marinelink.com/news/vitol-start-construction-b-south-african-544540",
-   "published": "2026-11-23T18:16:06+00:00",
-   "summary": "A consortium led by Vitol's Engen unit expects to begin construction of a 40 billion rand ($2.3 billion) integrated LNG-to-power project in South Africa late in 2028, the global commodities trader said in a statement on Monday.Vitol said the development remains subject to successful participation in",
-   "source": "MarineLink",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Oil Prices Fall As Middle East Flows Increase",
-   "link": "https://www.marinelink.com/news/oil-prices-fall-middle-east-flows-544538",
-   "published": "2026-11-23T18:14:03+00:00",
-   "summary": "Oil prices fell on Monday as a rise in supplies from the Middle East and the restart of a Libyan oil pipeline offset unease about persistent shipping and refinery attacks in the region.Brent crude futures fell $2.02, or 2.18%, to $90.55 a barrel by 1436 GMT.",
-   "source": "MarineLink",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "The missing link in lifeboat safety",
-   "link": "",
-   "published": "2026-11-23T17:39:59+00:00",
-   "summary": "Survitec calls for action on gaps in lifeboat regulations that leave critical suspension components at risk of deterioration and failure.",
-   "source": "Seatrade Maritime",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "AET and Fleetzero set to unveil ‘world’s longest-range plug-in hybrid-electric vessel’",
-   "link": "https://ship.energy/technology/aet-and-fleetzero-set-to-unveil-worlds-longest-range-plug-in-hybrid-electric-vessel/",
-   "published": "2026-11-23T17:07:57+00:00",
-   "summary": "Owner and operator AET and maritime technology company Fleetzero are poised to unveil what they say is the ‘world’s longest-range plug-in hybrid-electric vessel.’ As previously reported by ship.energy, the AET Innovator lightering support vessel, whichwill be on show in New Orleans on 1 December, has been retrofitted with Fleetzero’s electric propulsion system for deployment in AET’s ship-to-ship (STS) lightering ope",
-   "source": "Bunkerspot",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Ofiniti launches LNG compatibility element in FuelBoss",
-   "link": "https://ship.energy/energy/ofiniti-launches-lng-compatibility-element-in-fuelboss/",
-   "published": "2026-11-23T17:07:53+00:00",
-   "summary": "Ofiniti has launched an LNG compatibility feature to its FuelBoss digital bunkering platform. In a social media post issued today (23 November), Ofiniti said the move will help to boost efficiency in the LNG bunkering process. ‘Before any LNG bunkering operation, someone has to answer one question: can this vessel take LNG at this port, from this supplier?’ Ofiniti said. ‘Until now, the answer has meant long email ch",
-   "source": "Bunkerspot",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Zparq announces new Chairman of the Board",
-   "link": "https://ship.energy/technology/zparq-announces-new-chairman-of-the-board/",
-   "published": "2026-11-23T17:01:49+00:00",
-   "summary": "Sweden-based maritime electric propulsion specialist Zparq has announced that Johan Inden, the CEO of Nimbus Group and former senior executive at Volvo Penta, has joined the company as its new Chairman of the Board. In a statement posted on LinkedIn today (23 November), Zparq said: ‘Since launching our OEM propulsion system in April, we’ve delivered to our first customers, including in the US, and early testing in au",
-   "source": "Bunkerspot",
-   "kind": "market",
-   "nordic": true
-  },
-  {
-   "title": "AET to unveil world’s longest plug-in hybrid-electric vessel",
-   "link": "",
-   "published": "2026-11-23T16:46:46+00:00",
-   "summary": "Lightering support vessel retrofitted by Fleetzero claims 500 nm all-electric range and 13,500 nm hybrid range.",
-   "source": "Seatrade Maritime",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Costa Concordia Captain Released from Prison After Nine Years",
-   "link": "https://gcaptain.com/costa-concordia-captain-released-from-prison-after-nine-years/",
-   "published": "2026-11-23T16:14:58+00:00",
-   "summary": "Francesco Schettino, the former captain of the Costa Concordia cruise ship that capsized off Italy in 2012, killing 32 people, has been released from prison after more than nine years...",
-   "source": "gCaptain",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Strong shipping markets put the brakes on M&A activity",
-   "link": "",
-   "published": "2026-11-23T16:13:50+00:00",
-   "summary": "Evercore's Marc Friedman says strong markets are keeping buyers and sellers apart, while scale remains essential for listed shipping companies.",
-   "source": "Seatrade Maritime",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Drone-Hit Russian Cargo Ship Leaves Finnish Waters Despite Sanctions Hold",
-   "link": "https://gcaptain.com/drone-hit-russian-cargo-ship-leaves-finnish-waters-despite-sanctions-hold/",
-   "published": "2026-11-23T16:01:55+00:00",
-   "summary": "The Russian cargo ship Sparta II, severely damaged in a suspected Ukrainian drone attack in the Gulf of Finland, has been towed out of Finnish waters following a multinational firefighting...",
-   "source": "gCaptain",
-   "kind": "market",
-   "nordic": true
-  },
-  {
-   "title": "MOU Signed to Develop Nuclear-Powered LNG Carrier",
-   "link": "https://www.marinelink.com/news/mou-signed-develop-nuclearpowered-lng-544532",
-   "published": "2026-11-23T15:29:53+00:00",
-   "summary": "Samsung Heavy Industries Co., Ltd. (SHI), Tesser Atomics (Tesser), the Norwegian University of Science and Technology Department of Ocean Operations and Civil Engineering (NTNU), and DNV, have signed a new Memorandum of Understanding (MOU),…",
-   "source": "MarineLink",
-   "kind": "market",
-   "nordic": true
-  },
-  {
-   "title": "Indonesia Approves Plan of Development for Geliga Oilfield Six Months After Discovery",
-   "link": "https://www.marinelink.com/news/indonesia-approves-plan-development-544531",
-   "published": "2026-11-23T15:27:13+00:00",
-   "summary": "Eni announces that the Indonesian authorities have approved the Plan of Development (POD) for the Geliga field (Ganal PSC), a milestone that advances the development of an estimated 8 Tcf of gas in place for both fields of Geliga and Gula in…",
-   "source": "MarineLink",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "France Prepares Major Salvage Operation to Free Grounded Bulk Carrier MIRO G",
-   "link": "https://gcaptain.com/france-prepares-major-salvage-operation-to-free-grounded-bulk-carrier-miro-g/",
-   "published": "2026-11-23T15:21:32+00:00",
-   "summary": "French authorities are preparing a complex towing operation to free the Malta-flagged bulk carrier MIRO G, which remains stranded on a beach along France’s Atlantic coast after running aground during...",
-   "source": "gCaptain",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Intermoor, Navvik to Integrate Mooring, Vessel Services for Offshore Energy",
-   "link": "https://www.marinelink.com/news/intermoor-navvik-integrate-mooring-vessel-544530",
-   "published": "2026-11-23T15:21:30+00:00",
-   "summary": "Intermoor do Brasil and Navvik Services have entered a strategic alliance to pursue offshore energy opportunities in Brazil. The non-exclusive agreement brings together Intermoor’s offshore mooring expertise and Navvik’s vessel capabilities…",
-   "source": "MarineLink",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "COP31 deadlock casts shadow over IMO climate talks",
-   "link": "",
-   "published": "2026-11-23T14:59:05+00:00",
-   "summary": "Following the failure to reach agreement at COP31, maritime decarbonisation faces another critical test as opponents seek to derail the IMO's net-zero plans.",
-   "source": "Seatrade Maritime",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Scientists Discover Sunken Prehistoric Coral Atoll on Mid-Atlantic Ridge",
-   "link": "https://www.marinelink.com/news/scientists-discover-sunken-prehistoric-544529",
-   "published": "2026-11-23T14:55:47+00:00",
-   "summary": "Scientists on a 35-day expedition that concluded last month aboard Schmidt Ocean Institute’s research vessel Falkor (too) to the Romanche Fracture Zone in the equatorial mid-Atlantic discovered a 5-million-year-old sunken coral atoll, the top of which is 900 meters below the sea surface.",
-   "source": "MarineLink",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Plaza Marine increases credit line with Wells Fargo Bank",
-   "link": "https://ship.energy/information/plaza-marine-increases-credit-line-with-wells-fargo-bank/",
-   "published": "2026-11-23T14:44:04+00:00",
-   "summary": "US-based bunker supplier Plaza Marine, Inc. has announced another long-term extension of its relationship with Wells Fargo Bank, National Association. In a statement sent to ship.energy today (23 November), Plaza Marine reported that, as part of the extension agreement, it has also ‘significantly increased’ its credit line. Plaza Marine’s President, William G. Gotimer, Jr. commented: ‘Our long-term relationship with ",
-   "source": "Bunkerspot",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Caribbean Expects Large Cruise Season as Questions of Overcapacity Loom",
-   "link": "https://maritime-executive.com/article/caribbean-expects-large-cruise-season-as-questions-of-overcapacity-loom",
-   "published": "2026-11-23T13:53:50+00:00",
-   "summary": "The Caribbean remains the cruise industry's most popular destination. The cruise lines are investing heavily in the region and continue to plan large...",
-   "source": "Maritime Executive",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "MSC’s Explora Journeys at Halfway Point in Reimagining Luxury Ocean Travel",
-   "link": "https://maritime-executive.com/article/msc-s-explora-journeys-at-halfway-point-in-reimagining-luxury-ocean-travel",
-   "published": "2026-11-23T13:53:11+00:00",
-   "summary": "Three years after launching its first luxury cruise ship, Explora Journeys has reached its halfway point, having recently introduced its third ship an...",
-   "source": "Maritime Executive",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Chinese Shipbuilders Move Closer to International Cruise Ship Market",
-   "link": "https://maritime-executive.com/article/chinese-shipbuilders-move-closer-to-international-cruise-ship-market",
-   "published": "2026-11-23T13:52:45+00:00",
-   "summary": "China’s shipbuilders continue to target breaking into the international cruise ship construction market. While, to date, for the international market...",
-   "source": "Maritime Executive",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Port Everglades is Planning Its Growth in Cruise Operations",
-   "link": "https://maritime-executive.com/article/port-everglades-is-planning-its-growth-in-cruise-operations",
-   "published": "2026-11-23T13:41:19+00:00",
-   "summary": "Former British Prime Minister Sir Winston Churchill once said: “Plans are of little importance, but planning is essential.”In Florida, Broward County’...",
-   "source": "Maritime Executive",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Cargo-Passenger Shipping Merges with Luxury on Tahiti’s New Aranoa",
-   "link": "https://maritime-executive.com/article/cargo-passenger-shipping-merges-with-luxury-on-tahiti-s-new-aranoa",
-   "published": "2026-11-23T13:23:53+00:00",
-   "summary": "Tahiti-based Aranui Cruises is keeping the tradition of cargo-passenger shipping alive while incorporating the elements of luxury cruising aboard its...",
-   "source": "Maritime Executive",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Baltic Dry Index climbs to 3000 up 102 points",
-   "link": "https://www.hellenicshippingnews.com/baltic-dry-index-climbs-to-3000-up-102-points/",
-   "published": "2026-11-23T13:00:40+00:00",
-   "summary": "Today, Monday, November 23 2026, the Baltic Dry Index climbed 102 points, 3000 points. Baltic Dry Index is compiled by the London-based Baltic Exchange and covers prices for transported cargo such as coal, grain and iron ore. The index is based on a daily survey of agents all over the world. Baltic Dry hit a ...",
-   "source": "Hellenic Shipping News",
    "kind": "market",
    "nordic": false
   }
