@@ -92,6 +92,19 @@
    "nordic": true
   },
   {
+   "title": "Himalaya Shipping Ltd.(HSHP)   Amendments to financing terms",
+   "link": "https://newsweb.oslobors.no/message/689720",
+   "published": "2026-12-23T07:30:08+00:00",
+   "source": "Oslo Børs",
+   "ticker": "HSHP",
+   "company": "Himalaya Shipping Ltd",
+   "category": "Regulated information",
+   "kind": "company",
+   "routine": false,
+   "rank": 2,
+   "nordic": true
+  },
+  {
    "title": "Diana Shipping Inc. Announces Release of its 2025 Environmental, Social and Governance Report",
    "link": "https://newsweb.oslobors.no/message/689534",
    "published": "2026-12-21T14:19:30+00:00",
@@ -709,84 +722,6 @@
    "nordic": true
   },
   {
-   "title": "Himalaya Shipping Ltd. (HSHP)   New time charter agreement for Mount Ita",
-   "link": "https://newsweb.oslobors.no/message/687189",
-   "published": "2026-11-23T12:20:03+00:00",
-   "source": "Oslo Børs",
-   "ticker": "HSHP",
-   "company": "Himalaya Shipping Ltd",
-   "category": "Regulated information",
-   "kind": "company",
-   "routine": false,
-   "rank": 2,
-   "nordic": true
-  },
-  {
-   "title": "Stainless Tankers - Updated key information relating to cash dividend",
-   "link": "https://newsweb.oslobors.no/message/687176",
-   "published": "2026-11-23T09:41:48+00:00",
-   "source": "Oslo Børs",
-   "ticker": "STST",
-   "company": "Stainless Tankers ASA",
-   "category": "Regulated information",
-   "kind": "company",
-   "routine": false,
-   "rank": 2,
-   "nordic": true
-  },
-  {
-   "title": "Financial calendar",
-   "link": "https://newsweb.oslobors.no/message/687175",
-   "published": "2026-11-23T09:40:14+00:00",
-   "source": "Oslo Børs",
-   "ticker": "2020",
-   "company": "2020 Bulkers Ltd.",
-   "category": "Regulated information",
-   "kind": "company",
-   "routine": false,
-   "rank": 2,
-   "nordic": true
-  },
-  {
-   "title": "Finansiell kalender",
-   "link": "https://newsweb.oslobors.no/message/687174",
-   "published": "2026-11-23T09:40:13+00:00",
-   "source": "Oslo Børs",
-   "ticker": "2020",
-   "company": "2020 Bulkers Ltd.",
-   "category": "Regulated information",
-   "kind": "company",
-   "routine": false,
-   "rank": 2,
-   "nordic": true
-  },
-  {
-   "title": "AGREEMENT SIGNED - DISPOSAL OF A VESSEL",
-   "link": "https://newsweb.oslobors.no/message/687168",
-   "published": "2026-11-23T09:33:31+00:00",
-   "source": "Oslo Børs",
-   "ticker": "JIN",
-   "company": "Jinhui Shipping and Transport. Ltd",
-   "category": "Press release",
-   "kind": "company",
-   "routine": false,
-   "rank": 2,
-   "nordic": true
-  },
-  {
-   "title": "Stainless Tankers - Updated key information relating to cash dividend",
-   "link": "https://newsweb.oslobors.no/message/687165",
-   "published": "2026-11-23T09:15:01+00:00",
-   "source": "Oslo Børs",
-   "ticker": "STST",
-   "company": "Stainless Tankers ASA",
-   "category": "Regulated information",
-   "kind": "company",
-   "routine": false,
-   "rank": 2,
-   "nordic": true
-  },
-  {
    "title": "Capital Tankers Corp.   Approval and publication of prospectus and transfer of listing from Euronext Growth Oslo to Euronext Oslo Børs",
    "link": "https://newsweb.oslobors.no/message/687310",
    "published": "2026-11-24T14:59:06+00:00",
@@ -949,19 +884,6 @@
    "source": "Oslo Børs",
    "ticker": "SNI",
    "company": "Stolt-Nielsen Limited",
-   "category": "Ex Date",
-   "kind": "company",
-   "routine": false,
-   "rank": 4,
-   "nordic": true
-  },
-  {
-   "title": "Höegh Autoliners ASA: Ex dividend USD 0.5219 today",
-   "link": "https://newsweb.oslobors.no/message/687129",
-   "published": "2026-11-23T06:30:00+00:00",
-   "source": "Oslo Børs",
-   "ticker": "HAUTO",
-   "company": "Höegh Autoliners ASA",
    "category": "Ex Date",
    "kind": "company",
    "routine": false,
@@ -1266,19 +1188,6 @@
    "routine": true,
    "rank": 8,
    "nordic": true
-  },
-  {
-   "title": "The Goldman Sachs Group, Inc. Disclosure in HIMALAYA SHIPPING LTD",
-   "link": "https://newsweb.oslobors.no/message/687139",
-   "published": "2026-11-23T07:09:48+00:00",
-   "source": "Oslo Børs",
-   "ticker": "HSHP",
-   "company": "Himalaya Shipping Ltd",
-   "category": "Shareholding disclosure",
-   "kind": "company",
-   "routine": true,
-   "rank": 8,
-   "nordic": true
   }
  ],
  "market": [
@@ -1297,6 +1206,357 @@
    "published": "2027-03-16T15:00:00+00:00",
    "summary": "",
    "source": "Seatrade Maritime",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Interior Dept. Rolls Back Financial Guarantees for Oil Platform Cleanups",
+   "link": "https://maritime-executive.com/article/interior-dept-rolls-back-financial-guarantees-for-oil-platform-cleanups",
+   "published": "2026-12-24T02:54:00+00:00",
+   "summary": "The Trump administration's offshore energy bureau is finalizing its rollback of Biden-era financial responsibility rules for offshore oil and gas deco...",
+   "source": "Maritime Executive",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Nakilat Assessing Damage After LNG Carrier Gets Hit in Arabian Gulf",
+   "link": "https://www.marinelink.com/news/nakilat-assessing-damage-lng-carrier-gets-545310",
+   "published": "2026-12-23T11:41:46+00:00",
+   "summary": "Qatar Gas Transport Company (Nakilat) has launched an assessment of damage to its jointly owned LNG carrier Al Shamal after the vessel was struck by an unidentified object in the Arabian Gulf.The Qatari shipping company confirmed that the vessel sustained damage in the incident on December 22…",
+   "source": "MarineLink",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "BW LNG’s FSU on way to Jordan",
+   "link": "https://lngprime.com/asia/bw-lngs-fsu-on-way-to-jordan/202098/",
+   "published": "2026-12-23T11:41:39+00:00",
+   "summary": "BW LNG's newly converted floating storage unit, BW Aqaba, is en route from China to Aqaba, Jordan, to begin a 10-year charter with Jordan’s National Electric Company (NEPCO).",
+   "source": "LNG Prime",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "China’s Cosco Shipping to order nine LNG-powered car carriers",
+   "link": "https://lngprime.com/asia/chinas-cosco-shipping-to-order-nine-lng-powered-car-carriers/202105/",
+   "published": "2026-12-23T11:40:03+00:00",
+   "summary": "China's Cosco Shipping Specialized Carriers, part of Cosco Shipping, has decided to order nine LNG dual-fuel car carriers, each with a caapcity of 11,000 vehicles, from two Chinese yards.",
+   "source": "LNG Prime",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Blue Ctrl supplying X-CONNECT platform for hybrid service vessel trio",
+   "link": "https://ship.energy/technology/blue-ctrl-supplying-x-connect-platform-for-hybrid-service-vessel-trio/",
+   "published": "2026-12-23T11:38:12+00:00",
+   "summary": "Ulstein subsidiary Blue Ctrl has announced that it will be supplying its marine automation platform X-CONNECT for three new hybrid service vessels for shipowner Frøy. The vessels are being built at Nantong Rainbow Offshore & Engineering Equipment (ROC) in China. Ulstein Power & Control will deliver complete power and automation solutions – and integrated automation, power management and energy management will all run",
+   "source": "Bunkerspot",
+   "kind": "market",
+   "nordic": true
+  },
+  {
+   "title": "Nextchem providing tech for Italian and Egyptian alt.fuels plants",
+   "link": "https://ship.energy/energy/nextchem-providing-tech-for-italian-and-egyptian-alt-fuels-plants/",
+   "published": "2026-12-23T11:26:07+00:00",
+   "summary": "Nextchem has announced that its technology will be powering production units for alternative fuels that are being developed in Italy and Egypt. Last Wednesday (16 December), Nextchem reported that Italy’s firstbiomethanol production plant – located in the north-east of the country – will be based on its proprietary NX BioMethanol technology. The project, which is being developed by Edison in collaboration with Nextch",
+   "source": "Bunkerspot",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Normand Subsea CSV Staying with Subsea7 Through 2028",
+   "link": "https://www.marinelink.com/news/normand-subsea-csv-staying-subsea-545306",
+   "published": "2026-12-23T11:24:58+00:00",
+   "summary": "Solstad Maritime has announced that Subsea7 has exercised a one-year contract extension option for the construction support vessel (CSV) Normand Subsea, extending its firm employment through the end of 2028.The extension, announced on December 23…",
+   "source": "MarineLink",
+   "kind": "market",
+   "nordic": true
+  },
+  {
+   "title": "EU Listing of Beaching Yards Would Betray the Hong Kong Convention",
+   "link": "https://www.marinelink.com/news/eu-listing-beaching-yards-betray-hong-545309",
+   "published": "2026-12-23T11:12:23+00:00",
+   "summary": "The International Conventions for the Safe and Environmentally Sound Recycling of Ships namely the Hong Kong Convention (HKC) tolerates beaching today. It was never meant to reward it tomorrow.The European Commission has recently proposed adding two beaching yards in Alang…",
+   "source": "MarineLink",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Great Ships Through Time: Testaments to Industry Endeavor",
+   "link": "https://www.marinelink.com/news/great-ships-time-testaments-industry-545307",
+   "published": "2026-12-23T11:06:53+00:00",
+   "summary": "Retrospective: a personal view as to some of the most outstanding vessels and designs of the past half-century, proven in service.Maersk Mc-Kinney MollerDenoting a step change in the development of liner shipping, the service entry in July 2013…",
+   "source": "MarineLink",
+   "kind": "market",
+   "nordic": true
+  },
+  {
+   "title": "IMO clarifies fuel requirements for gas carriers and updates cargo safety rules",
+   "link": "https://www.hellenicshippingnews.com/imo-clarifies-fuel-requirements-for-gas-carriers-and-updates-cargo-safety-rules/",
+   "published": "2026-12-23T11:00:59+00:00",
+   "summary": "Amendments adopted by the IMO clarify which safety requirements apply to gas carriers using alternative fuels, introduce specific safeguards for the use of LPG and ethane as fuel and update the requirements for carrying liquefied carbon dioxide. The changes will enter into force on 1 July 2028, with the possibility of voluntary early implementation of ...",
+   "source": "Hellenic Shipping News",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Chinese State Ships Now Spend Six Times Longer on Luzon Strait Subsea Cables",
+   "link": "https://www.hellenicshippingnews.com/chinese-state-ships-now-spend-six-times-longer-on-luzon-strait-subsea-cables/",
+   "published": "2026-12-23T11:00:57+00:00",
+   "summary": "The Luzon Strait, between Taiwan and the northern Philippines, is where the subsea cables linking the South China Sea, Taiwan and the Pacific crowd together. Windward data shows Chinese state ships spending far more time on those cables than they did two years ago. Three ships in December show what that activity looks like up ...",
+   "source": "Hellenic Shipping News",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Congress takes aim at California emissions rules",
+   "link": "https://www.hellenicshippingnews.com/congress-takes-aim-at-california-emissions-rules/",
+   "published": "2026-12-23T11:00:55+00:00",
+   "summary": "Congressional moves to overturn California’s stringent vessel emissions regulations could offer relief to shipowners and tanker operators facing costly compliance requirements. However, international law firm Watson Farley & Williams (WFW) has warned that the measures remain in force for now, with operators urged to maintain compliance plans ahead of important regulatory deadlines in 2027. The ...",
+   "source": "Hellenic Shipping News",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Balboa’s Hi5 spread hits five-year high amid tight VLSFO supply",
+   "link": "https://www.hellenicshippingnews.com/balboas-hi5-spread-hits-five-year-high-amid-tight-vlsfo-supply/",
+   "published": "2026-12-23T11:00:53+00:00",
+   "summary": "VLSFO cost $449/mt more than HSFO at Balboa on 30 November, the biggest saving for scrubber-fitted ships at the Panama Canal port since at least 2021. Balboa’s Hi5 spread, the gap between VLSFO and HSFO prices, averaged less than $100/mt in seven of this year’s first 10 months. In November it averaged $290/mt, ENGINE’s daily ...",
+   "source": "Hellenic Shipping News",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Safe Horizons Survey: Promoting Zero Tolerance for Violence and Harassment at Sea",
+   "link": "https://www.hellenicshippingnews.com/safe-horizons-survey-promoting-zero-tolerance-for-violence-and-harassment-at-sea/",
+   "published": "2026-12-23T11:00:51+00:00",
+   "summary": "BIMCO is supporting the dissemination of a global survey for seafarers on preventing and addressing violence and harassment at sea, conducted under the Safe Horizons project at the request of the IMO. The survey is aimed at all seafarers aged 18 and over, irrespective of their nationality, country of residence, area of employment, rank or ...",
+   "source": "Hellenic Shipping News",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Year-to-date container imports fall at Valenciaport",
+   "link": "https://ship.energy/policy/ports/year-to-date-container-imports-fall-at-valenciaport/",
+   "published": "2026-12-23T10:40:30+00:00",
+   "summary": "In the first eleven months of 2026, more than 5.2 million TEUs (twenty-foot equivalent units) passed through Valenciaport’s container terminals, down 0.5% compared to the same period last year. Import container traffic at the Spanish port has exceeded one million TEUs so far this year. The ports of València, Sagunto and Gandia unloaded 98,571 full TEUs (standard 20-foot equivalent units) in November, up 9.8% compared",
+   "source": "Bunkerspot",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Drewry: ‘Bio-LNG presents a practical pathway towards lower-emission shipping’",
+   "link": "https://ship.energy/energy/drewry-bio-lng-presents-a-practical-pathway-towards-lower-emission-shipping/",
+   "published": "2026-12-23T10:36:22+00:00",
+   "summary": "In an opinion article published on its website this week, Drewry has concluded that ‘Bio-LNG presents a practical pathway towards lower-emission shipping’ – but also pointed out that ‘its long-term competitiveness will depend on scaling sustainable feedstock availability, narrowing the price premium over fossil LNG and addressing methane slip’. Importantly, Drewry emphasised that ‘the challenge of methane slip remain",
+   "source": "Bunkerspot",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "GECF: LNG imports down in November",
+   "link": "https://lngprime.com/asia/gecf-lng-imports-down-in-november/202072/",
+   "published": "2026-12-23T10:00:31+00:00",
+   "summary": "Global LNG imports fell 5.5 percent year-on-year to 35.82 Mt in November, marking an acceleration in the pace of decline compared with October, the Gas Exporting Countries Forum (GECF) said in its latest report.",
+   "source": "LNG Prime",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Jiangsu Zhiyuan breaks into chemical tanker market",
+   "link": "https://splash247.com/jiangsu-zhiyuan-breaks-into-chemical-tanker-market/",
+   "published": "2026-12-23T09:00:00+00:00",
+   "summary": "China’s Jiangsu Zhiyuan Shipbuilding is set to diversify its orderbook with a RMB167.3m ($25m) stainless steel chemical tanker newbuilding for Zhejiang Xinyihai Chemical Transportation. The privately owned shipbuilder has been named the winning bidder for the 9,800 dwt chemical and product tanker project, according to a procurement announcement issued on Tuesday. Zhiyuan emerged ahead of …",
+   "source": "Splash247",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "US slashes offshore decom guarantees by $6.2bn",
+   "link": "https://splash247.com/us-slashes-offshore-decom-guarantees-by-6-2bn/",
+   "published": "2026-12-23T08:57:14+00:00",
+   "summary": "The Trump administration has finalised a rollback of US offshore oil and gas bonding rules that it estimates will cut the financial guarantees required from the industry by $6.2bn. The Marine Minerals Administration said on Tuesday that operators would remain responsible for plugging wells and removing platforms, pipelines and other offshore infrastructure. The changes, first …",
+   "source": "Splash247",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Two LNG Tanker Attacks Near Hormuz Jolt European Gas Market",
+   "link": "https://gcaptain.com/two-lng-tanker-attacks-near-hormuz-jolt-european-gas-market/",
+   "published": "2026-12-23T08:55:01+00:00",
+   "summary": "Two liquefied natural gas tankers were attacked near the Strait of Hormuz on Tuesday, reigniting concerns over the security of fuel supplies from the Middle East and sending European gas prices higher.",
+   "source": "gCaptain",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Hanwha Ocean denies receiving Samsung FLNG designs after raids",
+   "link": "https://splash247.com/hanwha-ocean-denies-receiving-samsung-flng-designs-after-raids/",
+   "published": "2026-12-23T08:49:30+00:00",
+   "summary": "South Korean shipbuilder Hanwha Ocean has denied receiving confidential floating LNG designs from rival Samsung Heavy Industries after investigators searched its offices on Tuesday. Investigators from Seoul searched the shipbuilder’s Geoje headquarters and an office in the capital as part of a probe into a suspected leak of engineering drawings for floating gas liquefaction units. …",
+   "source": "Splash247",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Nigeria gives go-ahead for $2.5bn FLNG project",
+   "link": "https://splash247.com/nigeria-gives-go-ahead-for-2-5bn-flng-project/",
+   "published": "2026-12-23T08:39:43+00:00",
+   "summary": "Nigeria’s state oil company, NNPC, and its partners have made a final investment decision on the country’s first floating LNG project, a $2.5bn development off Akwa Ibom State. NNPC, UTM FLNG, and the Delta State government signed off on the project in Abuja on Tuesday. The unit will be moored in around 60 m of …",
+   "source": "Splash247",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Subsea 7 keeps Solstad CSV busy through 2028",
+   "link": "https://splash247.com/subsea-7-keeps-solstad-csv-busy-through-2028/",
+   "published": "2026-12-23T08:30:00+00:00",
+   "summary": "Norwegian offshore vessel owner Solstad Maritime has secured another year of employment for its construction support vessel Normand Subsea with long-standing client Subsea 7. The offshore engineering and construction giant has exercised a one-year option, extending the vessel’s firm charter until the end of 2028. Subsea7 retains two further one-year options, potentially keeping the vessel …",
+   "source": "Splash247",
+   "kind": "market",
+   "nordic": true
+  },
+  {
+   "title": "Venture Global, PTT seal 20-year LNG SPA",
+   "link": "https://lngprime.com/americas/venture-global-ptt-seal-20-year-lng-spa/202059/",
+   "published": "2026-12-23T08:29:17+00:00",
+   "summary": "US LNG exporter Venture Global LNG has signed a 20-year LNG sales and purchase deal with a unit of Thailand’s PTT, its first Thai long-term LNG deal.",
+   "source": "LNG Prime",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "DeepOcean bags US Gulf installation job",
+   "link": "https://splash247.com/deepocean-bags-for-us-gulf-installation-job/",
+   "published": "2026-12-23T08:25:19+00:00",
+   "summary": "Norwegian subsea contractor DeepOcean has lined up Østensjø Rederi’s Edda Freya for a new installation campaign at a platform in the US Gulf of Mexico. An unnamed oil major has hired DeepOcean to install two dynamic umbilicals, each around 6 km long, along with buoyancy systems and a suction pile foundation. The contractor will also …",
+   "source": "Splash247",
+   "kind": "market",
+   "nordic": true
+  },
+  {
+   "title": "ONE names first methanol dual-fuel vessel at Jiangnan Shipyard",
+   "link": "",
+   "published": "2026-12-23T06:15:46+00:00",
+   "summary": "The 13,000 teu ONE Green leads the carrier’s methanol-powered newbuilding programme",
+   "source": "Seatrade Maritime",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Geopolitics, shipping and trade: 2026 in review",
+   "link": "",
+   "published": "2026-12-23T05:46:05+00:00",
+   "summary": "2026 was the year geopolitics stopped being a risk on the horizon and became the operating environment",
+   "source": "Seatrade Maritime",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Protecting the people who keep global shipping moving",
+   "link": "",
+   "published": "2026-12-23T04:55:49+00:00",
+   "summary": "While shipping moves goods around the world in a highly efficient manner its workers are some of the most vulnerable and unprotected",
+   "source": "Seatrade Maritime",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Fuel cell study identifies possible applications and potential benefits",
+   "link": "",
+   "published": "2026-12-23T03:42:41+00:00",
+   "summary": "DNV used an LNG-powered VLCC to assess the potential costs and benefits of solid oxide fuel cells (SOFC) on behalf of a client.",
+   "source": "Seatrade Maritime",
+   "kind": "market",
+   "nordic": true
+  },
+  {
+   "title": "BP Uses Windfall From High Energy Prices to Fund Deepwater Horizon Payout",
+   "link": "https://maritime-executive.com/article/bp-uses-windfall-from-high-energy-prices-to-fund-deepwater-horizon-payout",
+   "published": "2026-12-23T03:41:23+00:00",
+   "summary": "British oil major BP has earned enough money this year that it is able to prepay the remainder of its cleanup and compensation liabilities left over f...",
+   "source": "Maritime Executive",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Balaena & RFA Establish Excellence Across Britain Naval Support Fleet",
+   "link": "https://maritime-executive.com/article/balaena-rfa-establish-excellence-across-britain-naval-support-fleet",
+   "published": "2026-12-23T03:25:26+00:00",
+   "summary": "British maritime engineering group Balaena and the Royal Fleet Auxiliary (RFA) have signed a Memorandum of Understanding (MoU) to establish an annual...",
+   "source": "Maritime Executive",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "ASRY & Seven Seas Group Sign 2 Strategic Agreements to Establish ASRY Oman",
+   "link": "https://maritime-executive.com/article/asry-seven-seas-group-sign-2-strategic-agreements-to-establish-asry-oman",
+   "published": "2026-12-23T03:21:30+00:00",
+   "summary": "In an effort to strengthen regional integration across the maritime industry, Arab Shipbuilding and Repair Yard Company (ASRY), the leading industrial...",
+   "source": "Maritime Executive",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Turkish Shipyard Proposes Building Two U.S. Navy Frigates in Istanbul",
+   "link": "https://maritime-executive.com/article/turkish-shipyard-proposes-building-two-u-s-navy-frigates-in-istanbul",
+   "published": "2026-12-23T03:20:00+00:00",
+   "summary": "Turkish shipbuilder DESAN Shipyard has reached an agreement with a Navy MRO contractor in Newport News, East Coast Repair, to compete in future solici...",
+   "source": "Maritime Executive",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "DP World extends Chile’s San Antonio Port Concession to 2041",
+   "link": "",
+   "published": "2026-12-23T02:55:23+00:00",
+   "summary": "The contract extension paves the way for approximately $250 million in investments to expand capacity at the port in Chile",
+   "source": "Seatrade Maritime",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Trump Rolls Back Biden-Era Financial Safeguards for Offshore Oil and Gas Decommissioning",
+   "link": "https://gcaptain.com/trump-rolls-back-biden-era-financial-safeguards-for-offshore-oil-and-gas-decommissioning/",
+   "published": "2026-12-22T22:19:27+00:00",
+   "summary": "The Trump administration on Tuesday finalized a rule easing financial assurance requirements for offshore oil and gas companies, rolling back Biden-era safeguards designed to protect taxpayers from the cost of...",
+   "source": "gCaptain",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "U.S. Forces Disable Panama-Flagged Ship in Eighth Blockade Enforcement Strike Since July",
+   "link": "https://gcaptain.com/u-s-forces-disable-panama-flagged-ship-in-eighth-blockade-enforcement-strike-since-july/",
+   "published": "2026-12-22T21:26:10+00:00",
+   "summary": "U.S. forces struck and disabled a Panama-flagged commercial cargo vessel in the Gulf of Oman on Tuesday after its crew ignored repeated warnings and attempted to evade the ongoing U.S....",
+   "source": "gCaptain",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "EU Expands Shadow Fleet Crackdown With Russian Tanker Insurance Restrictions",
+   "link": "https://gcaptain.com/eu-expands-shadow-fleet-crackdown-with-russian-tanker-insurance-restrictions/",
+   "published": "2026-12-22T20:19:08+00:00",
+   "summary": "The European Union is moving to cut oil and LNG tankers carrying Russian protection and indemnity (P&I) insurance off from European ports and maritime services, significantly expanding its sanctions regime...",
+   "source": "gCaptain",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Supertanker Rates Likely to Stay Elevated After Soaring in 2026",
+   "link": "https://gcaptain.com/supertanker-rates-likely-to-stay-elevated-after-soaring-in-2026/",
+   "published": "2026-12-22T20:09:49+00:00",
+   "summary": "The cost of shipping oil on the largest tankers has stabilized at historically high levels after October's record peaks and will likely remain above pre-war levels in 2027 as attacks on ships continue around the Strait of Hormuz.",
+   "source": "gCaptain",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "China-Bound Tankers With Venezuelan Oil Pivot to Southeast Asia",
+   "link": "https://gcaptain.com/china-bound-tankers-with-venezuelan-oil-pivot-to-southeast-asia/",
+   "published": "2026-12-22T20:09:08+00:00",
+   "summary": "Two tankers carrying Venezuelan oil are heading toward Southeast Asia, after previously signaling they would deliver the first cargoes from the country to China since the ouster of Nicolás Maduro.",
+   "source": "gCaptain",
    "kind": "market",
    "nordic": false
   },
@@ -12691,195 +12951,6 @@
    "published": "2026-11-23T13:00:40+00:00",
    "summary": "Today, Monday, November 23 2026, the Baltic Dry Index climbed 102 points, 3000 points. Baltic Dry Index is compiled by the London-based Baltic Exchange and covers prices for transported cargo such as coal, grain and iron ore. The index is based on a daily survey of agents all over the world. Baltic Dry hit a ...",
    "source": "Hellenic Shipping News",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Vitol’s unit plans to start construction on South African LNG-to-power project in late 2028",
-   "link": "https://lngprime.com/africa/vitols-unit-plans-to-start-construction-on-south-african-lng-to-power-project-in-late-2028/200461/",
-   "published": "2026-11-23T12:36:03+00:00",
-   "summary": "Vitol's unit Engen plans to start construction on an integrated LNG-to-power project in Durban, South Africa, in late 2028.",
-   "source": "LNG Prime",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Russia’s Northern Sea Route Breaks 40 Million-Tonne Barrier For First Time, but Putin’s Ambitions Remain Out of Reach",
-   "link": "https://gcaptain.com/russias-northern-sea-route-breaks-40-million-tonne-barrier-for-first-time-but-putins-ambitions-remain-out-of-reach/",
-   "published": "2026-11-23T12:32:54+00:00",
-   "summary": "Cargo volumes along Russia’s Northern Sea Route (NSR) have surpassed 40 million tonnes for the first time, setting a new record for the Arctic shipping corridor. The milestone marks continued growth in Russian Arctic shipping, although volumes remain far below the ambitious targets set forth by President Vladimir Putin over the past decade.",
-   "source": "gCaptain",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Fake Iran Tanker Highlights Uncertainty Around Hormuz Traffic",
-   "link": "https://gcaptain.com/fake-iran-tanker-highlights-uncertainty-around-hormuz-traffic/",
-   "published": "2026-11-23T12:31:26+00:00",
-   "summary": "An Iranian oil tanker with no track record signaled earlier on Monday that it had sailed past a US blockade outside the Strait of Hormuz — an unlikely trajectory that is raising fresh questions about obfuscation tactics and analysts’ limited ability to accurately track movements in the area.",
-   "source": "gCaptain",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Ukraine Sinks Russian Warship in Libya as Conflict Spreads Beyond Europe",
-   "link": "https://gcaptain.com/ukraine-sinks-russian-warship-in-libya-as-conflict-spreads-beyond-europe/",
-   "published": "2026-11-23T12:29:52+00:00",
-   "summary": "Ukraine sank a Russian naval corvette in a Libyan port using naval drones on Sunday, the day after a drone strike on a Russian military-linked cargo ship in the Gulf of Finland, President Volodymyr Zelenskiy said.",
-   "source": "gCaptain",
-   "kind": "market",
-   "nordic": true
-  },
-  {
-   "title": "IMO talks to address concerns over Net Zero Framework resume today with ISWG-GHG 23",
-   "link": "https://ship.energy/information/imo-talks-to-address-concerns-over-net-zero-framework-resume-today-with-iswg-ghg-23/",
-   "published": "2026-11-23T12:09:30+00:00",
-   "summary": "The 23rd meeting of the Intersessional Working Group on Reduction of GHG Emissions from Ships (ISWG-GHG 23) began earlier today at the IMO, with the working group aiming to make headway in addressing concerns related to the Net Zero Framework (NZF) prior to MEPC 85. Considerations of guidelines to support ‘uniform and effective implementation’ of the NZF are set to form a key part of discussions and will cover: the G",
-   "source": "Bunkerspot",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Precious Shipping secures year-long ultramax charter",
-   "link": "https://splash247.com/precious-shipping-secures-year-long-ultramax-charter/",
-   "published": "2026-11-23T12:05:00+00:00",
-   "summary": "Thailand’s Precious Shipping has secured another index-linked ultramax charter with Singapore’s PACC Line, fixing the 2015-built Sarita Naree for up to 13 months at a current equivalent rate of around $23,700 per day. The Khalid Hashim-led owner said the 62,964 dwt vessel started an 11-to-13-month charter on November 22 at a gross variable rate equivalent …",
-   "source": "Splash247",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Kansai Electric takes 40% stake in Polish offshore wind project",
-   "link": "https://splash247.com/kansai-electric-takes-40-stake-in-polish-offshore-wind-project/",
-   "published": "2026-11-23T12:02:00+00:00",
-   "summary": "Japan’s Kansai Electric Power has agreed to acquire a 40% interest in Ocean Winds’ 390 MW BC-Wind offshore wind development in Poland, marking its first investment in the country. The Japanese utility signed a share purchase agreement with Ocean Winds on November 19, and the transaction will be carried out through its wholly owned subsidiary, …",
-   "source": "Splash247",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Equinor and NCL extending alt.fuels collaboration",
-   "link": "https://ship.energy/energy/equinor-and-ncl-extending-alt-fuels-collaboration/",
-   "published": "2026-11-23T11:39:05+00:00",
-   "summary": "Equinor and North Sea Container Line have announced that they are extending their collaboration on low-carbon marine fuels into next year. In a notice posted on LinkedIn today (23 November), the companies said that the extension follows on from ‘a successful partnership throughout 2026’. Equinor’s Tjeldbergodden plant is certified to produce biomethanol using mass-balanced biomethane supplied by EU producers through ",
-   "source": "Bunkerspot",
-   "kind": "market",
-   "nordic": true
-  },
-  {
-   "title": "UN Secretary-General ‘deeply disappointed’ as COP31 ends without a climate pact",
-   "link": "https://ship.energy/policy/un-secretary-general-deeply-disappointed-as-cop31-ends-without-a-climate-pact/",
-   "published": "2026-11-23T11:29:43+00:00",
-   "summary": "The United Nations Secretary-General António Guterres said that he was ‘deeply disappointed that COP31 has ended without consensus on an overarching outcome’ on Sunday (22 November). Guterres said that he ‘shared the very profound frustration of all those who expected governments to rise to the moment the climate crisis demands’. But he maintained that ‘this setback does not change the facts’ – which are that ‘fossil",
-   "source": "Bunkerspot",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Jinhui finds new buyer for supramax at higher price",
-   "link": "https://splash247.com/jinhui-finds-new-buyer-for-supramax-at-higher-price/",
-   "published": "2026-11-23T11:10:00+00:00",
-   "summary": "Hong Kong-based dry bulk owner Jinhui Shipping and Transportation has found a new buyer for its 2012-built supramax Jin Bi, securing $17.8m for a vessel it unsuccessfully tried to sell for $14.4m earlier this year. The Oslo-listed company has signed a memorandum of agreement with Singapore-based Global Pacific Shipping for the 56,361 dwt bulker, with …",
-   "source": "Splash247",
-   "kind": "market",
-   "nordic": true
-  },
-  {
-   "title": "BIMCO-initiated proposal for an ISO methodology on shipbuilding emissions enters the ISO process",
-   "link": "https://www.hellenicshippingnews.com/bimco-initiated-proposal-for-an-iso-methodology-on-shipbuilding-emissions-enters-the-iso-process/",
-   "published": "2026-11-23T11:00:59+00:00",
-   "summary": "A proposed ISO Technical Specification would set a common way to calculate greenhouse gas (GHG) emissions from building a ship. We invite experts to help shape it through their national standards body. A proposal for a new ISO project has been submitted to the International Organization for Standardization (ISO). The project would develop a common ...",
-   "source": "Hellenic Shipping News",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "LNG Market Remained Under Pressure Last Week, As LPGs Firmed",
-   "link": "https://www.hellenicshippingnews.com/lng-market-remained-under-pressure-last-week-as-lpgs-firmed/",
-   "published": "2026-11-23T11:00:57+00:00",
-   "summary": "The LNG market remained under pressure this week, with an abundance of prompt vessel availability in the Atlantic continuing to weigh on freight rates. Increased fixing activity and firmer requirements offered little support to rates, as ample tonnage allowed charterers to maintain aggressive bids. On the BLNG1 Gladstone–Tokyo route, rates declined $2,800 week-on-week to settle ...",
-   "source": "Hellenic Shipping News",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Hong Kong advances green marine fuel trading platform, eyes tax cut vote",
-   "link": "https://www.hellenicshippingnews.com/hong-kong-advances-green-marine-fuel-trading-platform-eyes-tax-cut-vote/",
-   "published": "2026-11-23T11:00:55+00:00",
-   "summary": "Hong Kong has formed an industry group to develop a green marine fuel trading platform and to explore a transaction-based price index, while the government expects lawmakers to pass a tax-break bill covering physical fuel trades on Nov. 25, officials said during Hong Kong Maritime Week 2026. The platform would connect fuel suppliers in mainland ...",
-   "source": "Hellenic Shipping News",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Iran asserts control over Hormuz as strikes on Bahrain, Saudi Arabia escalate",
-   "link": "https://www.hellenicshippingnews.com/iran-asserts-control-over-hormuz-as-strikes-on-bahrain-saudi-arabia-escalate/",
-   "published": "2026-11-23T11:00:53+00:00",
-   "summary": "Iran asserted control over the Strait of Hormuz on Sunday after claiming strikes on U.S. air defense radars in Bahrain, as renewed Houthi attacks on Saudi Arabia threatened to widen the regional conflict. Iranian army spokesman Mohammad Akraminia said Tehran, rather than foreign forces, controlled the strategic waterway, an obstacle to negotiations to end the ...",
-   "source": "Hellenic Shipping News",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Arabian Drilling picks up $400m in long-term offshore work",
-   "link": "https://splash247.com/arabian-drilling-picks-up-400m-in-long-term-offshore-work/",
-   "published": "2026-11-23T11:00:00+00:00",
-   "summary": "Saudi Arabian drilling contractor Arabian Drilling has secured a SAR1.5bn ($400m) long-term contract from Khafji Joint Operations (KJO) to provide and operate two self-propelled offshore service units. The agreement replaces existing contracts covering two offshore service units operating for KJO. The first unit will operate under a 10-year contract, with work expected to commence in …",
-   "source": "Splash247",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "CULines and Gulftainer partner on Middle East logistics corridor",
-   "link": "",
-   "published": "2026-11-23T10:44:27+00:00",
-   "summary": "Carrier to upgrade service to weekly frequency in return for reliable berth allocation and stevedoring services.",
-   "source": "Seatrade Maritime",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Argentina approves RIGI investment scheme for YPF’s LNG project",
-   "link": "https://lngprime.com/lng-terminals/argentina-approves-rigi-investment-scheme-for-ypfs-lng-project/200448/",
-   "published": "2026-11-23T10:37:45+00:00",
-   "summary": "Argentina has approved the inclusion of the YPF-led Argentina LNG project in the country's ‌RIGI investment incentive regime, according to Energy Minister Luis Caputo.",
-   "source": "LNG Prime",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Shipping Corp of India casts $3.2bn net for 22 ships",
-   "link": "https://splash247.com/shipping-corp-of-india-casts-3-2bn-net-for-22-ships/",
-   "published": "2026-11-23T10:20:00+00:00",
-   "summary": "State-owned Shipping Corporation of India (SCI) is pressing ahead with a fleet expansion drive worth an estimated $3.2bn, launching tenders for up to 22 newbuildings across the gas carrier, tanker and container segments, alongside a separate push for secondhand tonnage. The Mumbai-listed owner has issued tenders covering eight 88,000 cu m very large gas carriers …",
-   "source": "Splash247",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "ExxonMobil greenlights $4bn Angola offshore redevelopment",
-   "link": "https://splash247.com/exxonmobil-greenlights-4bn-angola-offshore-redevelopment/",
-   "published": "2026-11-23T10:00:00+00:00",
-   "summary": "US energy major ExxonMobil and its partners have taken a final investment decision worth an estimated $4bn to redevelop the Kizomba A and B fields offshore Angola, while announcing a fresh hydrocarbon discovery in the same block. The investment decision, formalised on November 19, completes the approvals for the Block 15 Life Extension Project, following …",
-   "source": "Splash247",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Singapore Shipping orders two LNG-powered PCTCs in China",
-   "link": "https://lngprime.com/asia/singapore-shipping-orders-two-lng-powered-pctcs-in-china/200439/",
-   "published": "2026-11-23T09:43:15+00:00",
-   "summary": "Singapore Shipping has ordered two LNG dual-fuel pure and car truck carriers from China's Guangzhou Shipyard International.",
-   "source": "LNG Prime",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Dynagas LNG’s Q3 net income almost flat",
-   "link": "https://lngprime.com/americas/dynagas-lngs-q3-net-income-almost-flat/200425/",
-   "published": "2026-11-23T08:38:26+00:00",
-   "summary": "Dynagas LNG Partners, the operator of six LNG carriers that work under long-term charters, reported a slight decrease in net income in the third quarter of this year.",
-   "source": "LNG Prime",
    "kind": "market",
    "nordic": false
   }
