@@ -696,19 +696,6 @@
    "nordic": true
   },
   {
-   "title": "Capital Tankers Corp.   Approval and publication of prospectus and transfer of listing from Euronext Growth Oslo to Euronext Oslo Børs",
-   "link": "https://newsweb.oslobors.no/message/687310",
-   "published": "2026-11-24T14:59:06+00:00",
-   "source": "Oslo Børs",
-   "ticker": "CAPT",
-   "company": "Capital Tankers Corp.",
-   "category": "Prospectus",
-   "kind": "company",
-   "routine": false,
-   "rank": 3,
-   "nordic": true
-  },
-  {
    "title": "Klaveness Combination Carriers ASA   New share capital registered",
    "link": "https://newsweb.oslobors.no/message/689592",
    "published": "2026-12-22T12:21:07+00:00",
@@ -1180,6 +1167,114 @@
    "published": "2027-03-16T15:00:00+00:00",
    "summary": "",
    "source": "Seatrade Maritime",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Removal of Diesel Cargo From Capsized Tanker Med Emre Completed",
+   "link": "https://maritime-executive.com/article/removal-of-diesel-cargo-from-capsized-tanker-med-emre-completed",
+   "published": "2026-12-24T18:25:44+00:00",
+   "summary": "Spanish authorities confirmed on December 24 that the effort to stabilize the overturned tanker Med Emre and remove the cargo of diesel fuel has been...",
+   "source": "Maritime Executive",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Australia Intensifies Illicit Tobacco Crackdown With 3.5T Melbourne Seizure",
+   "link": "https://maritime-executive.com/article/australia-intensifies-illicit-tobacco-crackdown-with-3-5t-melbourne-seizure",
+   "published": "2026-12-24T18:16:00+00:00",
+   "summary": "Australia, the most lucrative market for illicit tobacco, is demonstrating its determination to stop the entry of illegal products into the country af...",
+   "source": "Maritime Executive",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "A New Wave of Naval Soft Power in the Western Indian Ocean",
+   "link": "https://maritime-executive.com/article/a-new-wave-of-naval-soft-power-in-the-western-indian-ocean",
+   "published": "2026-12-24T18:12:00+00:00",
+   "summary": "With the ongoing security upheavals in the Western Indian Ocean (WIO), foreign navies this year have expanded their soft power efforts in the region....",
+   "source": "Maritime Executive",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "APMT Modernizes Barcelona Terminal With New STS Cranes",
+   "link": "https://maritime-executive.com/article/apm-terminals-barcelona-advances-modernization-with-arrival-of-new-cranes",
+   "published": "2026-12-24T18:09:00+00:00",
+   "summary": "Global terminal operator APM Terminals is determined to enhance the operational capacity and competitiveness of its terminal at the Port of Barcelona...",
+   "source": "Maritime Executive",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Royal Navy at Risk of a Gap in Frigate Coverage by 2028",
+   "link": "https://maritime-executive.com/article/royal-navy-at-risk-of-a-gap-in-frigate-coverage-by-2028",
+   "published": "2026-12-24T18:00:00+00:00",
+   "summary": "A report from Navy Lookout has once again raised the possibility that the Royal Navy could be without a single seagoing frigate by the end of 2028. Ac...",
+   "source": "Maritime Executive",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Yinson adds fourth Brazilian FPSO project with $3.6bn win",
+   "link": "https://splash247.com/yinson-adds-fourth-brazilian-fpso-project-with-3-6bn-win/",
+   "published": "2026-12-24T15:44:18+00:00",
+   "summary": "Malaysia’s Yinson Production has won a pair of contracts worth about $3.6bn to build and operate a floating production, storage and offloading unit for Brazilian state oil giant Petrobras. The P-88 FPSO will replace two ageing production units at the Albacora field in the Campos basin, some 110 km off Rio de Janeiro, with first …",
+   "source": "Splash247",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Eldorado Drilling strikes deal for SFL semisub",
+   "link": "https://splash247.com/eldorado-drilling-strikes-deal-for-sfl-semisub/",
+   "published": "2026-12-24T15:40:11+00:00",
+   "summary": "John Fredriksen-backed SFL Corporation has agreed to sell its 2008-built semisubmersible Hercules to Eldorado Drilling. The New York-listed owner said Eldorado-controlled companies would take over the subsidiaries behind the rig. SFL did not disclose the price. The deal is subject to customary closing conditions, with SFL expecting to wrap up the sale by the end …",
+   "source": "Splash247",
+   "kind": "market",
+   "nordic": true
+  },
+  {
+   "title": "Saipem and Subsea 7 backers extend merger pact into 2027",
+   "link": "https://splash247.com/saipem-and-subsea-7-backers-extend-merger-pact-into-2027/",
+   "published": "2026-12-24T15:34:37+00:00",
+   "summary": "The three main shareholders backing the merger of offshore contractors Saipem and Subsea 7 have extended their agreement by three months as the two companies work towards closing the deal early next year. Saipem shareholders Eni and CDP Equity and Subsea 7’s Siem Industries signed the amendment to extend the memorandum of understanding, originally signed …",
+   "source": "Splash247",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Shearwater finds buyer for two idle seismic vessels",
+   "link": "https://splash247.com/shearwater-finds-buyer-for-two-idle-seismic-vessels/",
+   "published": "2026-12-24T15:30:36+00:00",
+   "summary": "Norwegian seismic player Shearwater GeoServices has struck a deal to sell two cold-stacked vessels for conversion out of the seismic market. The Bergen-based company said the pair would undergo extensive modifications before taking up work in another sector. It did not name the ships, the buyer or their next assignment. The sale, for an undisclosed …",
+   "source": "Splash247",
+   "kind": "market",
+   "nordic": true
+  },
+  {
+   "title": "Finder hands SLB OneSubsea full Timor-Leste contract",
+   "link": "https://splash247.com/finder-hands-slb-onesubsea-full-timor-leste-contract/",
+   "published": "2026-12-24T15:25:33+00:00",
+   "summary": "Australia’s Finder Energy has signed up SLB OneSubsea to supply the subsea production and boosting systems for its Kuda Tasi and Jahal oilfields off Timor-Leste. The engineering, procurement and construction deal follows an early works award announced on December 3, when Finder gave the go-ahead for engineering and orders for long-lead equipment. SLB OneSubsea will …",
+   "source": "Splash247",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Two Tankers Attacked Off Oman, UKMTO Says",
+   "link": "https://gcaptain.com/two-tankers-attacked-off-oman-ukmto-says/",
+   "published": "2026-12-24T13:14:33+00:00",
+   "summary": "Two tankers were attacked off Oman, with one strike resulting in multiple casualties, the United Kingdom Maritime Trade Operations (UKMTO) agency said on Thursday, as shipping attacks intensify in the Gulf during a stalemate in the Iran war.",
+   "source": "gCaptain",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "US Plans $45 Billion LNG Sales to Europe Over 13 Years, Report Says",
+   "link": "https://gcaptain.com/us-plans-45-billion-lng-sales-to-europe-over-13-years-report-says/",
+   "published": "2026-12-24T13:12:07+00:00",
+   "summary": "The US expects to sell $45 billion worth of liquefied natural gas to Europe over the next 13 years as an upcoming ban on Russian supplies creates opportunities for American exporters, the Financial Times reported.",
+   "source": "gCaptain",
    "kind": "market",
    "nordic": false
   },
@@ -12529,240 +12624,6 @@
    "published": "2026-11-24T19:31:52+00:00",
    "summary": "Ukrainian President Volodymyr Zelenskiy confirmed his country was responsible for Saturday's drone strike on a Russian cargo ship in the Gulf of Finland, while Norway, a strong supporter of Kyiv, urged it to exercise caution in such operations.Finnish…",
    "source": "MarineLink",
-   "kind": "market",
-   "nordic": true
-  },
-  {
-   "title": "Maersk and ONE Eye Landmark Global North-South Shipping Alliance",
-   "link": "https://gcaptain.com/maersk-and-one-eye-landmark-global-north-south-shipping-alliance/",
-   "published": "2026-11-24T19:22:39+00:00",
-   "summary": "The formation of container shipping’s first global liner alliance covering the north-south trades appears to be taking shape, The Loadstar has learned.",
-   "source": "gCaptain",
-   "kind": "market",
-   "nordic": true
-  },
-  {
-   "title": "India’s State Shipping Giant Seeks Up to 22 New Ships in Major Domestic Shipbuilding Push",
-   "link": "https://gcaptain.com/indias-state-shipping-giant-seeks-up-to-22-new-ships-in-major-domestic-shipbuilding-push/",
-   "published": "2026-11-24T19:12:21+00:00",
-   "summary": "The state-owned Shipping Corporation of India (SCI) is seeking to acquire up to 22 new vessels in a multibillion-dollar fleet expansion that could provide a major boost to India’s domestic...",
-   "source": "gCaptain",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Ex-Petrofac Executives on Trial After Alleged Bribes",
-   "link": "https://www.marinelink.com/news/expetrofac-executives-trial-alleged-544567",
-   "published": "2026-11-24T19:09:07+00:00",
-   "summary": "Two former executives at British oilfield services provider Petrofac were involved in the payment of bribes to secure multibillion-dollar contracts in the United Arab Emirates, prosecutors said at the start of their trial on Tuesday.Marwan Chedid…",
-   "source": "MarineLink",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Grounded Bulk Carrier MIRO G Successfully Refloated Off French Beach",
-   "link": "https://gcaptain.com/grounded-bulk-carrier-miro-g-successfully-refloated-off-french-beach/",
-   "published": "2026-11-24T19:04:01+00:00",
-   "summary": "French authorities have successfully refloated the Malta-flagged bulk carrier MIRO G, four days after the vessel ran aground on France’s Atlantic coast during severe weather. The Atlantic Maritime Prefecture confirmed Tuesday afternoon that...",
-   "source": "gCaptain",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Neptun Deep Project Will Help Economic Output",
-   "link": "https://www.marinelink.com/news/neptun-deep-project-help-economic-output-544565",
-   "published": "2026-11-24T18:52:21+00:00",
-   "summary": "Romania's Black Sea Neptun Deep offshore gas project will add 0.2 percentage points to economic output next year and narrow the current account deficit by 0.6%, BCR bank said in a research note on Tuesday.The project is a joint venture between OMV Petrom, which is controlled by Austria's OMV OMVV.VI",
-   "source": "MarineLink",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Oil Prices Rise on Hormuz Vessel Attacks",
-   "link": "https://www.marinelink.com/news/oil-prices-rise-hormuz-vessel-attacks-544564",
-   "published": "2026-11-24T18:43:29+00:00",
-   "summary": "Oil prices edged higher on Tuesday in a choppy session as new attacks were reported on vessels in the Strait of Hormuz, but gains were capped by an outlook for surplus global supplies.Brent crude futures bounced off a session trough that was their lowest since August 27 and were up 45 cents…",
-   "source": "MarineLink",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Four More Ships Attacked as Iran Widens Hormuz Crackdown to Tugboats",
-   "link": "https://gcaptain.com/four-more-ships-attacked-as-iran-widens-hormuz-crackdown-to-tugboats/",
-   "published": "2026-11-24T18:19:57+00:00",
-   "summary": "Four more commercial vessels have been attacked in and around the Strait of Hormuz, bringing the number of reported tanker strikes in the strategic waterway to 10 in a single...",
-   "source": "gCaptain",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "OPEC+ Faces Its Most Consequential Supply Decision of the Year",
-   "link": "https://gcaptain.com/opec-faces-its-most-consequential-supply-decision-of-the-year/",
-   "published": "2026-11-24T17:53:42+00:00",
-   "summary": "When OPEC+ oil ministers gather at the end of this month to figure out how much crude to supply the world, they’ll face their most consequential decision of the year.",
-   "source": "gCaptain",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Why proactive self-assessment of mental health matters for seafarers",
-   "link": "",
-   "published": "2026-11-24T17:36:26+00:00",
-   "summary": "MarinePALS CEO Capt. Pradeep Chawla explores how tracking mental wellbeing can help crew anticipate and prepare for challenging periods at sea.",
-   "source": "Seatrade Maritime",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Sri Lankan authorities responding to MGO leak at Colombo Port",
-   "link": "https://ship.energy/policy/ports/sri-lankan-authorities-responding-to-mgo-leak-at-colombo-port/",
-   "published": "2026-11-24T17:29:21+00:00",
-   "summary": "Sri Lanka’s Marine Environment Protection Authority (MEPA) has announced it is coordinating response and clean-up operations following an oil leakage incident reported on Saturday (21 November) at a storage tank within the Colombo Port area. ‘The leaked oil entered the municipal drainage system and subsequently reached the sea through the drainage outlet at Muthuwella Beach, causing oil contamination along a section ",
-   "source": "Bunkerspot",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "EU faces industry backlash over Indian ship recycling rejection",
-   "link": "",
-   "published": "2026-11-24T17:15:34+00:00",
-   "summary": "Shipping associations warn that rejecting compliant Indian recycling yards risks undermining the credibility of the EU’s own legislation.",
-   "source": "Seatrade Maritime",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Maersk storms into megamax league",
-   "link": "https://splash247.com/maersk-storms-into-megamax-league/",
-   "published": "2026-11-24T17:04:41+00:00",
-   "summary": "Danish liner giant AP Moller-Maersk has confirmed an order for 12 ultra-large containerships of 24,000 teu, marking its entry into the largest boxship segment with an investment estimated at around $2.9bn. The Copenhagen-based group said the dual-fuel vessels would be delivered in 2030 and 2031, becoming the biggest ships in its fleet. Each vessel will …",
-   "source": "Splash247",
-   "kind": "market",
-   "nordic": true
-  },
-  {
-   "title": "Grounded bulker pulled free off French coast",
-   "link": "https://splash247.com/grounded-bulker-pulled-free-off-french-coast/",
-   "published": "2026-11-24T16:43:11+00:00",
-   "summary": "Salvors have successfully refloated the 28,200 dwt bulk carrier Miro G, four days after the ship was driven onto a beach on France’s Atlantic coast. The 2011-built, Malta-flagged bulker was pulled clear of the shoreline at Cap de l’Homy, near Lit-et-Mixe, on Tuesday afternoon by Les Abeilles International’s emergency response tug Abeille Bretagne. The vessel …",
-   "source": "Splash247",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Maersk orders 12 LNG-powered 24,000 TEU container ships",
-   "link": "https://ship.energy/energy/maersk-orders-12-lng-powered-24000-teu-container-ships/",
-   "published": "2026-11-24T15:30:49+00:00",
-   "summary": "Container shipping giant Maersk has announced it has ordered 12 LNG-powered, 24,000 TEU (twenty-foot equivalent unit) newbuilds. Upon delivery, which is scheduled for 2030 and 2031, the vessels will be the largest vessels in the Maersk fleet, the company said in a statement sent to ship.energy today (24 November). ‘With their capacity, the vessels are well-suited for deployment on the most cargo-intensive services an",
-   "source": "Bunkerspot",
-   "kind": "market",
-   "nordic": true
-  },
-  {
-   "title": "Work underway on £3.8 million project to advance greener shipping at Port of Inverness",
-   "link": "https://ship.energy/energy/work-underway-on-3-8-million-project-to-advance-greener-shipping-at-port-of-inverness/",
-   "published": "2026-11-24T14:39:06+00:00",
-   "summary": "A major upgrade of the Port of Inverness’ Longman Quay that will support the adoption of port electrification and less carbon-intensive fuels has got underway. The £3.8 million project includes installing infrastructure for shore power and new ducting to allow the Scottish port to offer alternative marine fuels, including hydrogen and LNG, as they become available. Just under 50% of the project funding comes from the",
-   "source": "Bunkerspot",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Danaos bags $611m in fresh boxship charters",
-   "link": "https://splash247.com/danaos-bags-611m-in-fresh-boxship-charters/",
-   "published": "2026-11-24T14:37:17+00:00",
-   "summary": "Greek containership owner Danaos has secured another $611m in contracted revenue through a string of new fixtures and charter extensions, taking its forward revenue backlog to $5bn. The John Coustas-led company revealed the deals in its latest quarterly update, with a comparison of its fleet employment schedules showing fresh contracts for six containership newbuildings alongside …",
-   "source": "Splash247",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Shipping’s silo mentality carries a $20bn price tag",
-   "link": "",
-   "published": "2026-11-24T14:21:19+00:00",
-   "summary": "Torvald Klaveness argues that fragmented commercial interests are preventing the shipping industry from realising billions of dollars in annual savings.",
-   "source": "Seatrade Maritime",
-   "kind": "market",
-   "nordic": true
-  },
-  {
-   "title": "Connected engines unlock fuel savings and greater reliability",
-   "link": "",
-   "published": "2026-11-24T14:13:04+00:00",
-   "summary": "Always-on connectivity enables shore-based engineers to identify performance issues, reduce fuel consumption and prevent downtime.",
-   "source": "Seatrade Maritime",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "ShipVet Appoints New CEO as Founder Steps Back",
-   "link": "https://www.marinelink.com/news/shipvet-appoints-new-ceo-founder-steps-544557",
-   "published": "2026-11-24T14:10:32+00:00",
-   "summary": "Marine assurance and vessel vetting company ShipVet has appointed James Stairmand as chief executive officer, effective November 2026, as founder Captain Fintan Cullen moves to a non-executive role.Stairmand, previously the company's chief commercial officer…",
-   "source": "MarineLink",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "EnEarth takes control of Scottish carbon storage project",
-   "link": "https://splash247.com/enearth-takes-control-of-scottish-carbon-storage-project/",
-   "published": "2026-11-24T14:00:00+00:00",
-   "summary": "Carbon storage developer EnEarth has agreed to acquire Storegga’s 30% stake in the Acorn carbon capture and storage project in northeast Scotland, taking over as lead developer of the North Sea scheme. The transaction will transfer Storegga’s project interest and development responsibilities to EnEarth, together with the management team and staff currently working on Acorn. …",
-   "source": "Splash247",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Coast Guard Orders Salvage Assessment of ‘Healy’ Engine After Major Failure",
-   "link": "https://gcaptain.com/coast-guard-orders-salvage-assessment-of-healy-engine-after-major-failure/",
-   "published": "2026-11-24T13:50:31+00:00",
-   "summary": "The U.S. Coast Guard has sought a specialized salvage inspection of the damaged No. 2 diesel generator aboard USCGC Healy, seeking to identify components that can be reclaimed and reused following a catastrophic engine failure.",
-   "source": "gCaptain",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Ukraine Insists Attack on Russian Ships in Libya was Self-Defense",
-   "link": "https://gcaptain.com/ukraine-insists-attack-on-russian-ships-in-libya-was-self-defense/",
-   "published": "2026-11-24T13:40:38+00:00",
-   "summary": "Ukraine's foreign minister said on Tuesday a drone attack against a Russian military vessel and cargo ship in Libyan waters at the weekend was a legitimate act of self-defense, following criticism from the government in Tripoli.",
-   "source": "gCaptain",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "DOF Strikes Sale-and-Leaseback Deal for Skandi Forza CSV",
-   "link": "https://www.marinelink.com/news/dof-strikes-saleandleaseback-deal-skandi-544555",
-   "published": "2026-11-24T13:28:40+00:00",
-   "summary": "Norwegian offshore vessel operator DOF Group has agreed to sell its construction support vessel (CSV) Skandi Forza in a transaction that will allow the company to continue using the vessel under a two-year bareboat charter.The 2008-built vessel…",
-   "source": "MarineLink",
-   "kind": "market",
-   "nordic": true
-  },
-  {
-   "title": "Baltic Dry Index climbs to 3068 up 68 points",
-   "link": "https://www.hellenicshippingnews.com/baltic-dry-index-climbs-to-3068-up-68-points/",
-   "published": "2026-11-24T13:00:15+00:00",
-   "summary": "Today, Tuesday, November 24 2026, the Baltic Dry Index climbed 68 points, 3068 points. Baltic Dry Index is compiled by the London-based Baltic Exchange and covers prices for transported cargo such as coal, grain and iron ore. The index is based on a daily survey of agents all over the world. Baltic Dry hit a ...",
-   "source": "Hellenic Shipping News",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "DOF sells CSV in $35m gain deal",
-   "link": "https://splash247.com/dof-sells-csv-in-35m-gain-deal/",
-   "published": "2026-11-24T13:00:00+00:00",
-   "summary": "Norwegian offshore vessel owner DOF has agreed to sell its 2008-built subsea construction vessel (CSV) Skandi Forza, while retaining access to the ship through a two-year bareboat charterback arrangement. The vessel is expected to be delivered to its new owners in the fourth quarter of 2026, with DOF continuing to operate it under the charter …",
-   "source": "Splash247",
-   "kind": "market",
-   "nordic": true
-  },
-  {
-   "title": "Banks and public lenders ‘keep billions flowing to fossil-fuel-only ships’, claims new report from South Korean NGO",
-   "link": "https://ship.energy/energy/banks-and-public-lenders-keep-billions-flowing-to-fossil-fuel-only-ships-claims-new-report-from-south-korean-ngo/",
-   "published": "2026-11-24T12:47:32+00:00",
-   "summary": "South Korea-based NGO Solutions for Our Climate (SFOC) has published a new report which claims that: ‘Private and public financial institutions are continuing to channel billions of dollars into the construction of ships that can only run on fossil fuels.’ In compiling its report, SFOC examined lending by the 10 largest commercial bank creditors to shipping-related entities of the world’s top 10 containership groups,",
-   "source": "Bunkerspot",
    "kind": "market",
    "nordic": true
   }
