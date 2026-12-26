@@ -527,19 +527,6 @@
    "nordic": true
   },
   {
-   "title": "Financial calendar",
-   "link": "https://newsweb.oslobors.no/message/687560",
-   "published": "2026-11-26T12:21:38+00:00",
-   "source": "Oslo Børs",
-   "ticker": "WAWI",
-   "company": "Wallenius Wilhelmsen ASA",
-   "category": "Regulated information",
-   "kind": "company",
-   "routine": false,
-   "rank": 2,
-   "nordic": true
-  },
-  {
    "title": "Klaveness Combination Carriers ASA   New share capital registered",
    "link": "https://newsweb.oslobors.no/message/689592",
    "published": "2026-12-22T12:21:07+00:00",
@@ -941,32 +928,6 @@
    "routine": true,
    "rank": 8,
    "nordic": true
-  },
-  {
-   "title": "NOTIFICATION OF MAJOR HOLDINGS",
-   "link": "https://newsweb.oslobors.no/message/687593",
-   "published": "2026-11-26T17:19:51+00:00",
-   "source": "Oslo Børs",
-   "ticker": "HSHP",
-   "company": "Himalaya Shipping Ltd",
-   "category": "Shareholding disclosure",
-   "kind": "company",
-   "routine": true,
-   "rank": 8,
-   "nordic": true
-  },
-  {
-   "title": "Rentefastsettelse",
-   "link": "https://newsweb.oslobors.no/message/687504",
-   "published": "2026-11-26T12:09:48+00:00",
-   "source": "Oslo Børs",
-   "ticker": "WAWI",
-   "company": "Wallenius Wilhelmsen ASA",
-   "category": "Interest rate adjustment",
-   "kind": "company",
-   "routine": true,
-   "rank": 8,
-   "nordic": true
   }
  ],
  "market": [
@@ -989,37 +950,46 @@
    "nordic": false
   },
   {
-   "title": "Smart Ship Hub on Its Way to 900 Contracted Vessels as Demand Grows",
-   "link": "https://maritime-executive.com/article/smart-ship-hub-on-its-way-to-900-contracted-vessels-as-demand-grows",
-   "published": "2026-12-26T03:21:00+00:00",
-   "summary": "Leading maritime intelligence platform Smart Ship Hub (SSH) technology is now on its way to being deployed to 900 vessels across shipowners, operators...",
-   "source": "Maritime Executive",
-   "kind": "market",
-   "nordic": false
-  },
-  {
    "title": "YILPORT Oslo Marks a Year of Cleaner Cargo Handling",
    "link": "https://maritime-executive.com/article/yilport-oslo-marks-a-year-of-cleaner-cargo-handling",
-   "published": "2026-12-26T03:21:00+00:00",
+   "published": "2026-12-26T17:01:00+00:00",
    "summary": "Electric equipment at Sjursøya and the first steps toward automation in 2027As Christmas approaches, YILPORT Oslo thanks its employees, customers, par...",
    "source": "Maritime Executive",
    "kind": "market",
    "nordic": true
   },
   {
-   "title": "Beyond the Sea: -14% Fuel Use for a Chemical Tanker With a 1/4-Scale Kite",
-   "link": "https://maritime-executive.com/article/beyond-the-sea-14-fuel-use-for-a-chemical-tanker-with-a-1-4-scale-kite",
-   "published": "2026-12-26T03:20:00+00:00",
-   "summary": "The M/T Huemul chemical tanker (161.12 meters), operated by Ultranav off the west coast of South America, conducted another series of sea trials with...",
+   "title": "SDHI Secures Order from Norway's Wilson ASA for Four Dry Cargo Vessels",
+   "link": "https://maritime-executive.com/article/sdhi-secures-order-from-norway-s-wilson-asa-for-four-dry-cargo-vessels",
+   "published": "2026-12-26T16:52:00+00:00",
+   "summary": "Swan Defence and Heavy Industries Limited (SDHI), India's largest shipbuilding and heavy engineering company, has secured an order from leading Norweg...",
+   "source": "Maritime Executive",
+   "kind": "market",
+   "nordic": true
+  },
+  {
+   "title": "Crowley Supports Future Maritime Professionals With 2026 Scholarship Awards",
+   "link": "https://maritime-executive.com/article/crowley-supports-future-maritime-professionals-with-2026-scholarship-awards",
+   "published": "2026-12-26T16:19:00+00:00",
+   "summary": "Crowley has named 17 students from seven U.S. maritime academies as recipients of its 2026 Thomas B. Crowley Sr. Memorial Scholarship, continuing the...",
    "source": "Maritime Executive",
    "kind": "market",
    "nordic": false
   },
   {
-   "title": "Crowley Supports Future Maritime Professionals With 2026 Scholarship Awards",
-   "link": "https://maritime-executive.com/article/crowley-supports-future-maritime-professionals-with-2026-scholarship-awards",
-   "published": "2026-12-26T03:19:00+00:00",
-   "summary": "Crowley has named 17 students from seven U.S. maritime academies as recipients of its 2026 Thomas B. Crowley Sr. Memorial Scholarship, continuing the...",
+   "title": "Smart Ship Hub on Its Way to 900 Contracted Vessels as Demand Grows",
+   "link": "https://maritime-executive.com/article/smart-ship-hub-on-its-way-to-900-contracted-vessels-as-demand-grows",
+   "published": "2026-12-26T15:21:00+00:00",
+   "summary": "Leading maritime intelligence platform Smart Ship Hub (SSH) technology is now on its way to being deployed to 900 vessels across shipowners, operators...",
+   "source": "Maritime Executive",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Beyond the Sea: -14% Fuel Use for a Chemical Tanker With a 1/4-Scale Kite",
+   "link": "https://maritime-executive.com/article/beyond-the-sea-14-fuel-use-for-a-chemical-tanker-with-a-1-4-scale-kite",
+   "published": "2026-12-26T03:20:00+00:00",
+   "summary": "The M/T Huemul chemical tanker (161.12 meters), operated by Ultranav off the west coast of South America, conducted another series of sea trials with...",
    "source": "Maritime Executive",
    "kind": "market",
    "nordic": false
@@ -1113,15 +1083,6 @@
    "source": "Maritime Executive",
    "kind": "market",
    "nordic": false
-  },
-  {
-   "title": "SDHI Secures Order from Norway's Wilson ASA for Four Dry Cargo Vessels",
-   "link": "https://maritime-executive.com/article/sdhi-secures-order-from-norway-s-wilson-asa-for-four-dry-cargo-vessels",
-   "published": "2026-12-25T03:52:00+00:00",
-   "summary": "Swan Defence and Heavy Industries Limited (SDHI), India's largest shipbuilding and heavy engineering company, has secured an order from leading Norweg...",
-   "source": "Maritime Executive",
-   "kind": "market",
-   "nordic": true
   },
   {
    "title": "Austal USA Delivers Final EPF to Navy",
@@ -11695,96 +11656,6 @@
    "published": "2026-11-26T18:28:45+00:00",
    "summary": "Fincantieri delivered the first of two new cruise ships to Viking that are outfitted with the latest advancements in hydrogen propulsion. While the sh...",
    "source": "Maritime Executive",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Hormuz-bound ships drive rush for GPS resilience technology",
-   "link": "",
-   "published": "2026-11-26T17:39:58+00:00",
-   "summary": "Shipowners are flying alternative positioning equipment to the Middle East for immediate installation ahead of Strait of Hormuz transits.",
-   "source": "Seatrade Maritime",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Seafarer Dies and Others Hospitalized as Product Tanker Capsizes off Spain",
-   "link": "https://maritime-executive.com/article/seafarer-dies-and-others-hospitalized-after-product-tanker-capsizes-off-spa",
-   "published": "2026-11-26T16:50:09+00:00",
-   "summary": "Spain mounted a search and rescue operation overnight into Thursday, November 26, after a product tanker laden with a cargo of diesel fuel capsized. T...",
-   "source": "Maritime Executive",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Seafarer seriously injured in Hormuz tanker attack",
-   "link": "",
-   "published": "2026-11-26T16:06:15+00:00",
-   "summary": "Hong Kong-flagged tanker Kun Peng struck during outbound transit leading to engine room fire.",
-   "source": "Seatrade Maritime",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Hormuz Tanker Traffic Rises This Month Even as Attacks Increase",
-   "link": "https://gcaptain.com/hormuz-tanker-traffic-rises-this-month-even-as-attacks-increase/",
-   "published": "2026-11-26T14:48:04+00:00",
-   "summary": "Tanker traffic through the Strait of Hormuz has risen this month, according to data from Vortexa, even as attacks on vessels in the contested waterway have increased.",
-   "source": "gCaptain",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Crew Member Dies After Diesel Tanker Capsizes Off Ibiza, No Pollution So Far",
-   "link": "https://gcaptain.com/crew-member-dies-after-diesel-tanker-capsizes-off-ibiza-no-pollution-so-far/",
-   "published": "2026-11-26T14:44:22+00:00",
-   "summary": "At least one crew member aboard a ship carrying diesel has died after the vessel capsized and partially sank off the Spanish island of Ibiza on Thursday, regional authorities said, adding there were no signs of pollution so far.",
-   "source": "gCaptain",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Tariffs return to haunt box shipping",
-   "link": "",
-   "published": "2026-11-26T13:49:30+00:00",
-   "summary": "Donald Trump’s latest tariff merry-go-round has raised the ire of American trading partners in Europe and China and could again disrupt and distort container shipping and trade.",
-   "source": "Seatrade Maritime",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Fincantieri delivers Viking Libra cruise ship featuring hybrid propulsion",
-   "link": "https://ship.energy/energy/fincantieri-delivers-viking-libra-cruise-ship-featuring-hybrid-propulsion/",
-   "published": "2026-11-26T12:45:13+00:00",
-   "summary": "Italian shipbuilder Fincantieri has delivered Viking Libra, a cruise ship built for Viking which incorporates a hybrid propulsion system that will use liquefied hydrogen and fuel cells. Construction of the 54,300 GT cruise ship was undertaken at Fincantieri’s Ancona shipyard, where work is currently underway on a sister ship, Viking Astrea, which will also have the same hybrid propulsion system The delivery ceremony ",
-   "source": "Bunkerspot",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Oil bounces as Houthi-Saudi strikes escalate",
-   "link": "",
-   "published": "2026-11-26T12:35:39+00:00",
-   "summary": "Jazan and Jeddah ports targeted, Ras Tanura billows smoke, and a tanker has explosive near-miss off Dubai.",
-   "source": "Seatrade Maritime",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "SeaRoad takes delivery of LNG-powered Ro-Ro",
-   "link": "https://ship.energy/energy/searoad-takes-delivery-of-lng-powered-ro-ro/",
-   "published": "2026-11-26T12:28:07+00:00",
-   "summary": "Melbourne-based SeaRoad has announced it has taken delivery of the LNG-powered Ro-Ro vessel, SeaRoad I. As previously reported by ship.energy, the 210-metre-long vessel, which is now Australia-flagged, was built at FSG Shipyard in Germany. The contract was signed in 2021 and the keel was laid in September 2023. Having completed sea trials, a flag ceremony was held in Germany on Monday (23 November) to mark the delive",
-   "source": "Bunkerspot",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Sulnox secures U.S. patent for fuel oil reclamation technology",
-   "link": "https://ship.energy/energy/sulnox-secures-u-s-patent-for-fuel-oil-reclamation-technology/",
-   "published": "2026-11-26T12:23:56+00:00",
-   "summary": "Marine fuel additives company Sulnox has been granted a patent in the United States for its fuel oil reclamation technology, which is marketed as Sulnox Reclaim and manages the recovery of heavy fuel oil from ship slops. The patent protects an improved oil/water separation, or ‘demulsification’, process developed by Sulnox, incorporating its already patented Berol 6446 formulation. It provides additional US intellect",
-   "source": "Bunkerspot",
    "kind": "market",
    "nordic": false
   }
