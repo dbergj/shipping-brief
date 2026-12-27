@@ -514,19 +514,6 @@
    "nordic": true
   },
   {
-   "title": "Financial calendar",
-   "link": "https://newsweb.oslobors.no/message/687605",
-   "published": "2026-11-27T05:12:22+00:00",
-   "source": "Oslo Børs",
-   "ticker": "HAUTO",
-   "company": "Höegh Autoliners ASA",
-   "category": "Regulated information",
-   "kind": "company",
-   "routine": false,
-   "rank": 2,
-   "nordic": true
-  },
-  {
    "title": "Klaveness Combination Carriers ASA   New share capital registered",
    "link": "https://newsweb.oslobors.no/message/689592",
    "published": "2026-12-22T12:21:07+00:00",
@@ -915,19 +902,6 @@
    "routine": true,
    "rank": 8,
    "nordic": true
-  },
-  {
-   "title": "NOTIFICATION OF MAJOR HOLDINGS",
-   "link": "https://newsweb.oslobors.no/message/687620",
-   "published": "2026-11-27T07:09:23+00:00",
-   "source": "Oslo Børs",
-   "ticker": "HSHP",
-   "company": "Himalaya Shipping Ltd",
-   "category": "Shareholding disclosure",
-   "kind": "company",
-   "routine": true,
-   "rank": 8,
-   "nordic": true
   }
  ],
  "market": [
@@ -946,6 +920,51 @@
    "published": "2027-03-16T15:00:00+00:00",
    "summary": "",
    "source": "Seatrade Maritime",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Dominican Republic Says It Seized Diesel Fuel Headed For Cuba",
+   "link": "https://gcaptain.com/dominican-republic-says-it-seized-diesel-fuel-headed-for-cuba/",
+   "published": "2026-12-27T01:25:47+00:00",
+   "summary": "By Manuela Tobias Dec 26, 2026 (Bloomberg) –The Dominican Republic said it seized a shipment of diesel fuel heading to Cuba Saturday as the US ramps up pressure on Havana. Read...",
+   "source": "gCaptain",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Russian LNG Rushes To Make It To EU Before Looming Import Ban",
+   "link": "https://gcaptain.com/russian-lng-rushes-to-make-it-to-eu-before-looming-import-ban/",
+   "published": "2026-12-26T22:27:35+00:00",
+   "summary": "By Elena Mazneva Dec 26, 2026 (Bloomberg) –Tankers carrying Russian liquefied natural gas are rushing to make it to the European Union by New Year’s Eve, as the region’s ban on...",
+   "source": "gCaptain",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Iran Designates Australian Navy As ‘Terrorist Organization’",
+   "link": "https://gcaptain.com/iran-designates-australian-navy-as-terrorist-organization/",
+   "published": "2026-12-26T22:00:49+00:00",
+   "summary": "Dec 25 (Reuters) – Iran has designated the Australian navy as a “terrorist organization” in response to Australia’s listing of the Islamic Revolutionary Guard Corps (IRGC) as a state sponsor of terrorism, the Iranian...",
+   "source": "gCaptain",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "US Warship Spotted Off Cuba As Fears Of Military Strike Mount",
+   "link": "https://gcaptain.com/us-warship-spotted-off-cuba-as-fears-of-military-strike-mount/",
+   "published": "2026-12-26T21:44:30+00:00",
+   "summary": "By Alejandro Gael Montiel and Leila Miller BUENOS AIRES, Dec 25 (Reuters) – The US navy warship Hershel “Woody” Williams was spotted over the Christmas holiday off the coast of Cuba by passengers on a...",
+   "source": "gCaptain",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Korea Coast Guard Responds After Tankers Collide Off Southern Coast",
+   "link": "https://maritime-executive.com/article/korea-coast-guard-responds-after-tankers-collide-on-southern-coast",
+   "published": "2026-12-26T18:01:20+00:00",
+   "summary": "Two small Korean-flagged product tankers maneuvering along South Korea’s southern coast collided early on Friday, December 25. The Korea Coast Guard w...",
+   "source": "Maritime Executive",
    "kind": "market",
    "nordic": false
   },
@@ -11440,222 +11459,6 @@
    "published": "2026-11-27T13:00:00+00:00",
    "summary": "Indian offshore vessel operator Seamec has secured a charter from compatriot oil and gas company Hindustan Oil Exploration Company (HOEC) for one of its diving support vessels (DSVs). The Mumbai-based company signed a BIMCO charterparty to deploy the 1983-built Seamec III at an oilfield off India’s western coast. The vessel will undertake saturation and air …",
    "source": "Splash247",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Netherlands opens 2GW offshore wind tender",
-   "link": "https://splash247.com/netherlands-opens-2gw-offshore-wind-tender/",
-   "published": "2026-11-27T12:00:00+00:00",
-   "summary": "The Netherlands has launched tenders for two offshore wind farms with a combined generating capacity of 2GW, backed by a maximum subsidy budget of nearly €9.5bn ($10.43bn). The Netherlands Enterprise Agency (RVO) opened applications on Thursday for development permits for the IJmuiden Ver Gamma-A and Gamma-B offshore wind sites. Each site can accommodate a 1GW …",
-   "source": "Splash247",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Brazil’s Log-In Logística using Spinergie to strengthen vessel reporting and regulatory compliance",
-   "link": "https://ship.energy/technology/brazils-log-in-logistica-using-spinergie-to-strengthen-vessel-reporting-and-regulatory-compliance/",
-   "published": "2026-11-27T11:25:45+00:00",
-   "summary": "The Brazilian shipping and logistics company Log-In Logística has selected Spinergie to consolidate and streamline vessel reporting and regulatory compliance across its fleet of nine container ships. Before deploying the Spinergie solution, Log-In Logística’s marine operations and performance teams were managing voyage data across multiple Excel-based workflows, which meant there were risks of data gaps between sea p",
-   "source": "Bunkerspot",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Navibulgar adds handymax pair to growing China orderbook",
-   "link": "https://splash247.com/navibulgar-adds-handymax-pair-to-growing-china-orderbook/",
-   "published": "2026-11-27T11:10:25+00:00",
-   "summary": "Bulgarian dry bulk owner Navibulgar has returned to China’s Yangzijiang Shipbuilding for another pair of handymax bulk carriers, expanding its newbuilding programme to 13 vessels. The Varna-based company has signed up for two 47,000 dwt bulkers at Jiangsu New Yangzi Shipbuilding, with both scheduled for delivery in 2030. Financial terms have not been disclosed. Navibulgar’s …",
-   "source": "Splash247",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Atlantic and Pacific LNG rates down for third week in a row",
-   "link": "https://lngprime.com/americas/atlantic-and-pacific-lng-rates-down-for-third-week-in-a-row/200662/",
-   "published": "2026-11-27T11:08:26+00:00",
-   "summary": "Atlantic and Pacific spot liquefied natural gas (LNG) shipping rates dropped for the third week in a row, according to Spark Commodities.",
-   "source": "LNG Prime",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Shell, IRH seal LNG supply deal",
-   "link": "https://lngprime.com/contracts-and-tenders/shell-irh-seal-lng-supply-deal/200686/",
-   "published": "2026-11-27T11:06:10+00:00",
-   "summary": "IRH Global Trading, part of UAE-based IRH, has signed a term deal to buy liquefied natural gas (LNG) from a unit of UK-based LNG giant Shell.",
-   "source": "LNG Prime",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "EDT Offshore kicks off fleet renewal with subsea newbuild",
-   "link": "https://splash247.com/edt-offshore-kicks-off-fleet-renewal-with-subsea-newbuild/",
-   "published": "2026-11-27T11:05:00+00:00",
-   "summary": "Cyprus-based EDT Offshore has ordered a subsea construction vessel at China’s ZPMC, with an option for a second unit, kicking off a newbuilding programme aimed at expanding its offshore capabilities. The Limassol-headquartered owner has signed a contract with the Shanghai-based shipbuilder for a Skipsteknisk-designed energy subsea construction vessel (ESCV), with delivery scheduled for early 2029. …",
-   "source": "Splash247",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Shipping fuel shocks could hit consumer prices in vulnerable economies nearly twice as hard",
-   "link": "https://www.hellenicshippingnews.com/shipping-fuel-shocks-could-hit-consumer-prices-in-vulnerable-economies-nearly-twice-as-hard/",
-   "published": "2026-11-27T11:00:59+00:00",
-   "summary": "A sustained 70–80% rise in maritime fuel costs could increase consumer prices by 0.35% in least developed countries (LDCs), almost twice the global average of 0.19%. Small island developing states (SIDS) could also face disproportionate impacts, with consumer prices estimated to rise by 0.27%, according to the Review of Maritime Transport 2026, published by UN ...",
-   "source": "Hellenic Shipping News",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "UK port congestion, empty-container restrictions add upward pressure to freight rates",
-   "link": "https://www.hellenicshippingnews.com/uk-port-congestion-empty-container-restrictions-add-upward-pressure-to-freight-rates/",
-   "published": "2026-11-27T11:00:57+00:00",
-   "summary": "Congestion across the UK container logistics network is tightening effective vessel and equipment capacity, adding upward pressure to freight prices as carriers contend with import backlogs, schedule disruption and restrictions on empty-container returns. Maersk said in a Nov. 24 customer advisory that sustained high import volumes, network congestion, adverse weather and recent rail disruption had ...",
-   "source": "Hellenic Shipping News",
-   "kind": "market",
-   "nordic": true
-  },
-  {
-   "title": "BIMCO regrets European Parliament vote to exclude Indian yards",
-   "link": "https://www.hellenicshippingnews.com/bimco-regrets-european-parliament-vote-to-exclude-indian-yards/",
-   "published": "2026-11-27T11:00:55+00:00",
-   "summary": "BIMCO is concerned by the European Parliament’s decision on 25 November to reject the inclusion of two Indian yards on the European List of ship recycling facilities. The two yards have undergone an extensive, independent inspection process carried out by the EU Commission, the results of which are publicly available in the Commission’s inspection reports. ...",
-   "source": "Hellenic Shipping News",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "VHBS New ConTex Container Ship Time Charter Assessment Index Week 48",
-   "link": "https://www.hellenicshippingnews.com/vhbs-new-contex-container-ship-time-charter-assessment-index-week-48-3/",
-   "published": "2026-11-27T11:00:54+00:00",
-   "summary": "The New ConTex gained another 5 points this week, bringing the index to 1,697. This represents an increase of 0.3% week-on-week and 1.1% over the Source: Verband Hamburger und Bremer Schiffsmakler e.V",
-   "source": "Hellenic Shipping News",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "OFAC Iran-sanctioned tanker crosses US blockade",
-   "link": "",
-   "published": "2026-11-27T09:41:27+00:00",
-   "summary": "Windward flagged up two OFAC sanctioned tankers that appeared to be openly lining up attempts to run the US blockade at the edge of the Gulf of Oman",
-   "source": "Seatrade Maritime",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "MISC reports lower LNG earnings in Q3",
-   "link": "https://lngprime.com/asia/misc-reports-lower-lng-earnings-in-q3/200648/",
-   "published": "2026-11-27T09:26:33+00:00",
-   "summary": "Malaysia’s LNG shipping player MISC, a unit of Petronas, said its LNG business posted lower operating profit and revenue in the third quarter of this year. MISC also expects spot LNG carrier rates to remain under pressure in the near term amid ongoing Middle East LNG supply disruptions.",
-   "source": "LNG Prime",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Petronas takes FID on Suriname FLNG project",
-   "link": "https://lngprime.com/americas/petronas-takes-fid-on-suriname-flng-project/200638/",
-   "published": "2026-11-27T07:53:21+00:00",
-   "summary": "Malaysian energy giant Petronas and Suriname’s state-owned oil and gas company Staatsolie have taken the final investment decision on the $1.6 billion Sloanea gas field development in offshore Block 52, which includes a floating liquefied natural gas (FLNG) facility.",
-   "source": "LNG Prime",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Guangdong plans Greater Bay Area world-class port cluster by 2030",
-   "link": "",
-   "published": "2026-11-27T07:12:58+00:00",
-   "summary": "Annual cargo handling capacity of Guangdong is expected to hit 2.4 billion tonnes",
-   "source": "Seatrade Maritime",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Trump’s latest tariffs could undermine sea trade growth in 2027",
-   "link": "",
-   "published": "2026-11-27T06:43:57+00:00",
-   "summary": "Unctad projected a recovery in seaborne trade growth next year, but the forecast was made before the latest US tariff announcement",
-   "source": "Seatrade Maritime",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "NorthStandard Celebrates 10th Anniversary of Shanghai Office",
-   "link": "https://maritime-executive.com/article/northstandard-celebrates-10th-anniversary-of-shanghai-office",
-   "published": "2026-11-27T02:13:00+00:00",
-   "summary": "NorthStandard is marking the 10th anniversary of its Shanghai office, a milestone in nearly four decades of relationships with the Chinese shipping co...",
-   "source": "Maritime Executive",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Iceland Has Deadliest Maritime Accident in Decades as Fishing Vessel Sinks",
-   "link": "https://maritime-executive.com/article/iceland-has-deadliest-maritime-accident-in-decades-as-fishing-vessel-sinks",
-   "published": "2026-11-26T23:11:58+00:00",
-   "summary": "Iceland is reporting that it suffered one of its deadliest maritime accidents in decades as a fishing boat went down in heavy seas east of the Island....",
-   "source": "Maritime Executive",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "VLCC Supply Builds as Gulf–China Loadings Hold Steady",
-   "link": "https://www.hellenicshippingnews.com/vlcc-supply-builds-as-gulf-china-loadings-hold-steady/",
-   "published": "2026-11-26T22:00:59+00:00",
-   "summary": "VLCC earnings fell first on Atlantic routes in Week 45 and then on Gulf routes in Week 46. Over the same period, Signal Ocean’s net-supply data showed more VLCCs available for Arabian Gulf–China loading. Net supply for the Arabian Gulf–China trade averaged 93.2 vessels in 1–22 November, 13.2% above the full-October average of 82.3 and ...",
-   "source": "Hellenic Shipping News",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Greek-Owned Fleet Retains Global Lead, While Greek Flag Remains Outside the Top Five",
-   "link": "https://www.hellenicshippingnews.com/greek-owned-fleet-retains-global-lead-while-greek-flag-remains-outside-the-top-five/",
-   "published": "2026-11-26T22:00:59+00:00",
-   "summary": "Greece maintained its position as the world’s leading shipowning nation in 2025, accounting for 15.8 per cent of global shipping capacity, according to the United Nations Conference on Trade and Development (UNCTAD) Review of Maritime Transport 2026. The Greek-owned fleet totalled 5,168 vessels, with a combined carrying capacity of approximately 397.1 million deadweight tons (dwt), ...",
-   "source": "Hellenic Shipping News",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Global maritime trade set to stall in 2026 amid shipping disruptions and trade uncertainty",
-   "link": "https://www.hellenicshippingnews.com/global-maritime-trade-set-to-stall-in-2026-amid-shipping-disruptions-and-trade-uncertainty/",
-   "published": "2026-11-26T22:00:58+00:00",
-   "summary": "Global maritime trade is expected to stagnate in 2026 amid disruptions to major shipping routes and chokepoints, as well as wider trade uncertainty, according to the Review of Maritime Transport 2026, released by UN Trade and Development (UNCTAD). Disruptions across major shipping routes and chokepoints have forced vessels onto longer journeys, extending transit times, increasing ...",
-   "source": "Hellenic Shipping News",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Global shipping’s changing map: Where trade connections are growing and vulnerabilities are deepening",
-   "link": "https://www.hellenicshippingnews.com/global-shippings-changing-map-where-trade-connections-are-growing-and-vulnerabilities-are-deepening/",
-   "published": "2026-11-26T22:00:57+00:00",
-   "summary": "Global maritime trade is being reshaped by geopolitical tensions, changing production networks and shifting shipping routes. In the 2026 Review of Maritime Transport, UN Trade and Development (UNCTAD) examines how these changes are affecting developing regions. The report highlights a rising number of ship visits at African ports, an increase in the average sizes of ...",
-   "source": "Hellenic Shipping News",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Tanker Shipping Market Overview & Outlook: Disruptions still dominate tanker market outlook",
-   "link": "https://www.hellenicshippingnews.com/tanker-shipping-market-overview-outlook-disruptions-still-dominate-tanker-market-outlook/",
-   "published": "2026-11-26T22:00:57+00:00",
-   "summary": "“This year, tanker markets have been affected by disruption to transits through the Strait of Hormuz, the Houthi blockade of Saudi Arabian Red Sea exports, and attacks on Russian refineries and on ships in the Black Sea. As a result, year to date, crude oil and dirty-product cargo volumes are down 5% on last year, ...",
-   "source": "Hellenic Shipping News",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Iraqi Navy Seizes Tugboats Suspected of Fuel Smuggling",
-   "link": "https://maritime-executive.com/article/iraqi-navy-seizes-tugboats-suspected-of-fuel-smuggling",
-   "published": "2026-11-26T20:06:42+00:00",
-   "summary": "The Iraqi Navy highlighted its interception of two tugboats, which it asserts had illegally entered territorial waters and were suspected of involveme...",
-   "source": "Maritime Executive",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Fincantieri Delivers Hybrid Hydrogen-Powered Cruise Ship to Viking",
-   "link": "https://maritime-executive.com/article/fincantieri-delivers-hybrid-hydrogen-powered-cruise-ship-to-viking",
-   "published": "2026-11-26T18:28:45+00:00",
-   "summary": "Fincantieri delivered the first of two new cruise ships to Viking that are outfitted with the latest advancements in hydrogen propulsion. While the sh...",
-   "source": "Maritime Executive",
    "kind": "market",
    "nordic": false
   }
