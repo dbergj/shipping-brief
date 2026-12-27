@@ -475,42 +475,16 @@
    "nordic": true
   },
   {
-   "title": "Financial calendar",
-   "link": "https://newsweb.oslobors.no/message/687677",
-   "published": "2026-11-27T13:21:50+00:00",
+   "title": "FRO - Notification of trade",
+   "link": "https://newsweb.oslobors.no/message/689775",
+   "published": "2026-12-27T17:00:00+00:00",
    "source": "Oslo Børs",
-   "ticker": "VLCC",
-   "company": "Volare Shipping Ltd.",
-   "category": "Regulated information",
+   "ticker": "FRO",
+   "company": "Frontline plc",
+   "category": "Managers’ Transaction",
    "kind": "company",
    "routine": false,
-   "rank": 2,
-   "nordic": true
-  },
-  {
-   "title": "Financial calendar",
-   "link": "https://newsweb.oslobors.no/message/687643",
-   "published": "2026-11-27T12:57:48+00:00",
-   "source": "Oslo Børs",
-   "ticker": "ODF",
-   "company": "Odfjell SE",
-   "category": "Regulated information",
-   "kind": "company",
-   "routine": false,
-   "rank": 2,
-   "nordic": true
-  },
-  {
-   "title": "Finansiell kalender",
-   "link": "https://newsweb.oslobors.no/message/687642",
-   "published": "2026-11-27T12:57:48+00:00",
-   "source": "Oslo Børs",
-   "ticker": "ODF",
-   "company": "Odfjell SE",
-   "category": "Regulated information",
-   "kind": "company",
-   "routine": false,
-   "rank": 2,
+   "rank": 4,
    "nordic": true
   },
   {
@@ -638,19 +612,6 @@
    "ticker": "BWLPG",
    "company": "BW LPG Limited",
    "category": "Ex Date",
-   "kind": "company",
-   "routine": false,
-   "rank": 4,
-   "nordic": true
-  },
-  {
-   "title": "2020 Bulkers Ltd. (Euronext Oslo Børs  2020  and Euronext NOTC  2020T ): Mandatory notification of trade",
-   "link": "https://newsweb.oslobors.no/message/687681",
-   "published": "2026-11-27T14:02:05+00:00",
-   "source": "Oslo Børs",
-   "ticker": "2020",
-   "company": "2020 Bulkers Ltd.",
-   "category": "Managers’ Transaction",
    "kind": "company",
    "routine": false,
    "rank": 4,
@@ -920,6 +881,60 @@
    "published": "2027-03-16T15:00:00+00:00",
    "summary": "",
    "source": "Seatrade Maritime",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Projectile strikes tanker off Saudi Arabia’s Al Jubail, UKMTO says",
+   "link": "https://www.hellenicshippingnews.com/projectile-strikes-tanker-off-saudi-arabias-al-jubail-ukmto-says/",
+   "published": "2026-12-27T18:00:58+00:00",
+   "summary": "A projectile struck a tanker 66 nautical miles off Al Jubail, Saudi Arabia, on Friday, causing a fire that was later extinguished, the United Kingdom Maritime Trade Operations (UKMTO) said. The incident adds to maritime security concerns in the region, with vessels operating in nearby waters facing risks from projectile attacks. UKMTO said it was ...",
+   "source": "Hellenic Shipping News",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Iran says four oil tankers hit sea mines and caught fire in Strait of Hormuz",
+   "link": "https://www.hellenicshippingnews.com/iran-says-four-oil-tankers-hit-sea-mines-and-caught-fire-in-strait-of-hormuz/",
+   "published": "2026-12-27T18:00:56+00:00",
+   "summary": "Iran’s Revolutionary Guards also announced in the early hours of Thursday the “destruction of the fourth unmanned US vessel” in the Strait of Hormuz. Four more oil tankers in the eastern waters of the Strait of Hormuz caught fire due to “collisions with sea mines” between Wednesday evening and Thursday morning, Iran announced. Iran said ...",
+   "source": "Hellenic Shipping News",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Pakistan eyes Oman as gateway to Gulf, African markets, signs port and ferry deals",
+   "link": "https://www.hellenicshippingnews.com/pakistan-eyes-oman-as-gateway-to-gulf-african-markets-signs-port-and-ferry-deals/",
+   "published": "2026-12-27T18:00:54+00:00",
+   "summary": "Prime Minister Shehbaz Sharif identified Oman as a potential trade gateway for Pakistan to Gulf and African markets this week, as the two countries signed agreements on ferry services, port cooperation and transport connectivity. The announcements came on Tuesday at the Pakistan-Oman Business Forum in Muscat, where Sharif outlined his vision for expanding the two ...",
+   "source": "Hellenic Shipping News",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Ctg port sets record in container handling in 2026",
+   "link": "https://www.hellenicshippingnews.com/ctg-port-sets-record-in-container-handling-in-2026/",
+   "published": "2026-12-27T18:00:52+00:00",
+   "summary": "Bangladesh’s principal gateway for import and export trade, Chattogram Port, has achieved a historic milestone in container handling in 2026. Eight days before the year ended, on December 23, the port surpassed its total container handling volume of the previous year, setting a new record, the Ministry of Shipping said. The information was disclosed on ...",
+   "source": "Hellenic Shipping News",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "China securities group urges coordinated support to stabilize stock market: report",
+   "link": "https://www.hellenicshippingnews.com/china-securities-group-urges-coordinated-support-to-stabilize-stock-market-report/",
+   "published": "2026-12-27T18:00:50+00:00",
+   "summary": "China’s securities industry association has proposed closer coordination between state-backed stock market stabilization funds and central bank liquidity facilities to contain sharp market volatility, Securities Times reported on Sunday. The Securities Association of China recommended that stabilization funds intervene during periods of market disorder or when systemic risks threaten to spread, rather than in respons",
+   "source": "Hellenic Shipping News",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Russia Struggles To Restore Heating And Water In Key Arctic Port",
+   "link": "https://gcaptain.com/russia-struggles-to-restore-heating-and-water-in-key-arctic-port/",
+   "published": "2026-12-27T16:20:20+00:00",
+   "summary": "By Bloomberg News Dec 27, 2026 (Bloomberg) –Russia is struggling to fully restore heating and water supplies to the Arctic port city of Dudinka nearly a week after a major power...",
+   "source": "gCaptain",
    "kind": "market",
    "nordic": false
   },
@@ -11315,150 +11330,6 @@
    "published": "2026-11-27T19:05:22+00:00",
    "summary": "In an extraordinary piece of journalism, considering how tightly the press is controlled in Iran, an editorial published on the WANA News Agency websi...",
    "source": "Maritime Executive",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "HMM and NEXTPOWER Agree on Green Sailing Service Partnership",
-   "link": "https://www.hellenicshippingnews.com/hmm-and-nextpower-agree-on-green-sailing-service-partnership/",
-   "published": "2026-11-27T18:00:59+00:00",
-   "summary": "HMM has entered into a strategic partnership with NEXTPOWER, a U.S.-based global renewable energy company, under its Green Sailing Service program. This collaboration facilitates the transfer of verified greenhouse gas (GHG) emission reductions, supporting NEXTPOWER’s sustainability commitments and supply chain decarbonization goals. HMM’s ‘Green Sailing Service’ transfers GHG reductions achieved by using low-carbon ",
-   "source": "Hellenic Shipping News",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "At the Helm of Change: Athens to Host Critical Maritime Industry Conversations in 2027",
-   "link": "https://www.hellenicshippingnews.com/at-the-helm-of-change-athens-to-host-critical-maritime-industry-conversations-in-2027-2/",
-   "published": "2026-11-27T18:00:57+00:00",
-   "summary": "The future of shipping is being shaped by decisions made today. From the growing complexity of environmental regulations to the rapid advancement of maritime technology, the industry faces a period of transformation that demands more than theoretical solutions. On May 25-26, 2027, Athens will provide a meeting point for the people navigating these changes at ...",
-   "source": "Hellenic Shipping News",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "KCC taking concrete steps on whale exposure with insights from HUB Ocean",
-   "link": "https://www.hellenicshippingnews.com/kcc-taking-concrete-steps-on-whale-exposure-with-insights-from-hub-ocean/",
-   "published": "2026-11-27T18:00:57+00:00",
-   "summary": "In 2025, Klaveness Combination Carriers ASA (KCC) and HUB Ocean announced a collaboration to better understand how KCC’s shipping operations interact with sensitive marine ecosystems. Now, KCC is taking the next steps to turn those insights into action. The project saw HUB Ocean develop a data product that combines KCC’s AIS and operational data with ...",
-   "source": "Hellenic Shipping News",
-   "kind": "market",
-   "nordic": true
-  },
-  {
-   "title": "DP World And H.Essers Win Logistics Award For Belgium-Spain Freight Rail Service",
-   "link": "https://www.hellenicshippingnews.com/dp-world-and-h-essers-win-logistics-award-for-belgium-spain-freight-rail-service/",
-   "published": "2026-11-27T18:00:53+00:00",
-   "summary": "DP World’s Marine Services business, Multimodal Solutions (“Multimodal Solutions”) and H.Essers have jointly received the 2026 Trailblazing Logistics Service Provider Award (Baanbrekende Logistieke Dienstverlener) from the Flanders Institute for Logistics (VIL), recognising their innovative rail freight service connecting Belgium and Spain. The partnership demonstrates how logistics providers can combine cargo volume",
-   "source": "Hellenic Shipping News",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Euro Area Consumer Inflation Expectations Rise for 3rd Month",
-   "link": "https://www.hellenicshippingnews.com/euro-area-consumer-inflation-expectations-rise-for-3rd-month/",
-   "published": "2026-11-27T18:00:51+00:00",
-   "summary": "Median expectations for price growth over the next 12 months in the Euro Area increased for a third consecutive month to 3.5% in October 2026, the highest since May, compared to 3.1% in September. Also, median expectations for inflation three years ahead increased to 3% from 2.9%. Median expectations for inflation five years ahead were ...",
-   "source": "Hellenic Shipping News",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Cuba Runs SAR Op for Three Missing Seafarers After Containership Sinks",
-   "link": "https://maritime-executive.com/article/cuba-runs-sar-op-for-three-missing-seafarers-after-containership-sinks",
-   "published": "2026-11-27T17:52:13+00:00",
-   "summary": "Cuba’s Maritime Administration reported that a search and rescue operation had been launched after a small containership with a spotty record sank nor...",
-   "source": "Maritime Executive",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Precious Shipping lines up five-ship buying spree",
-   "link": "https://splash247.com/precious-shipping-lines-up-five-ship-buying-spree/",
-   "published": "2026-11-27T17:50:09+00:00",
-   "summary": "Thailand’s Precious Shipping is lining up the acquisition of five more vessels through a fresh series of joint ventures with Malaysia’s Emstraits Navigation and Singapore-based Lianson Fleet. The Khalid Hashim-led dry bulk owner said its wholly owned Singapore subsidiary, PSL Energy, had signed five joint venture agreements with the two companies, paving the way for …",
-   "source": "Splash247",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "MEPC 85: ‘I don’t expect the framework to be adopted in the form agreed in April 2025,’ says NAPA’s Pekka Pakkanen",
-   "link": "https://ship.energy/information/mepc-85-i-dont-expect-the-framework-to-be-adopted-in-the-form-agreed-in-april-2025-says-napas-pekka-pakkanen/",
-   "published": "2026-11-27T17:40:36+00:00",
-   "summary": "Pekka Pakkanen Executive Vice President, Shipping Solutions at NAPA, has told ship.energy that the ‘best outcome’ for MEPC 85 ‘would be adoption of the Net-Zero Framework… with its fuel standard and pricing mechanism intact’ – but he conceded that: ‘Realistically, I don’t expect the framework to be adopted in the form agreed in April 2025.’ Summing up his best-case scenario for next week’s meeting in an email sent to",
-   "source": "Bunkerspot",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "MEPC 85: ‘I hope for the best but plan for the worst’ – Smart Green Shipping",
-   "link": "https://ship.energy/information/mepc-85-i-hope-for-the-best-but-plan-for-the-worst-smart-green-shipping/",
-   "published": "2026-11-27T15:54:05+00:00",
-   "summary": "Diane Gilpin, CEO / Founder of Smart Green Shipping, has informed ship.energy ahead of MEPC85 that: ‘I hope for the best but plan for the worst’. In an email sent today (27 November), the wind technology company leader said that while she’d be thrilled to see the full Net Zero Framework (NZF) adopted next week, she was losing faith in the United Nations process. She explained: ‘COP31 failed to deliver, MEPC 85 couldn",
-   "source": "Bunkerspot",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Chinese Military Tests New Taiwan Landing Tactics in Coastal Drills",
-   "link": "https://gcaptain.com/chinese-military-tests-new-taiwan-landing-tactics-in-coastal-drills/",
-   "published": "2026-11-27T15:37:27+00:00",
-   "summary": "China is staging a weeks-long amphibious landing drill in the province facing Taiwan, testing a new method to land troops ashore by linking civilian vessels into a makeshift floating bridge, satellite images and a research report showed.",
-   "source": "gCaptain",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Rio Tinto Ships First Ore From Giant Simandou Mine to Europe",
-   "link": "https://gcaptain.com/rio-tinto-ships-first-ore-from-giant-simandou-mine-to-europe/",
-   "published": "2026-11-27T15:32:47+00:00",
-   "summary": "Guinea’s giant Simandou iron ore project, which began stepping up production this year, has exported its first cargo to a European customer, according to Kpler.",
-   "source": "gCaptain",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Building a Culture of Safety: Leadership, Accountability, and Workforce Commitment",
-   "link": "https://gcaptain.com/building-a-culture-of-safety-leadership-accountability-and-workforce-commitment/",
-   "published": "2026-11-27T15:26:39+00:00",
-   "summary": "In the ship repair industry, safety is more than a regulatory requirement or a box to check. It is a fundamental part of successful operations and a responsibility that must be reinforced...",
-   "source": "gCaptain",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "MISC Profit Surges 78%, LNG Fleet Expansion Accelerates",
-   "link": "https://www.marinelink.com/news/misc-profit-surges-lng-fleet-expansion-544592",
-   "published": "2026-11-27T14:50:19+00:00",
-   "summary": "Strong petroleum shipping markets, offshore construction activity and fleet renewal lifted MISC's third-quarter results, although the Malaysian shipping group sees contrasting prospects for tanker and LNG carrier markets.Malaysia's MISC Berhad…",
-   "source": "MarineLink",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Marine Alliance snaps up German marine insurance broker Marincon",
-   "link": "https://splash247.com/marine-alliance-snaps-up-german-marine-insurance-broker-marincon/",
-   "published": "2026-11-27T13:42:53+00:00",
-   "summary": "Norwegian marine insurance group Marine Alliance has acquired Hamburg-based Marincon, adding a fourth specialist brokerage to its growing European network. The company has taken full ownership of Marincon GmbH & Co. KG, a marine and transport insurance broker established in 2004. Financial terms of the transaction were not disclosed. Marincon provides insurance services covering protection …",
-   "source": "Splash247",
-   "kind": "market",
-   "nordic": true
-  },
-  {
-   "title": "Baltic Dry Index falls to 3137 down 15 points",
-   "link": "https://www.hellenicshippingnews.com/baltic-dry-index-falls-to-3137-down-15-points/",
-   "published": "2026-11-27T13:00:50+00:00",
-   "summary": "Today, Friday, November 27 2026, the Baltic Dry Index decreased by 15 points, reaching 3137 points. Baltic Dry Index is compiled by the London-based Baltic Exchange and covers prices for transported cargo such as coal, grain and iron ore. The index is based on a daily survey of agents all over the world. Baltic Dry ...",
-   "source": "Hellenic Shipping News",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Seamec lands fresh DSV charter offshore India",
-   "link": "https://splash247.com/seamec-lands-fresh-dsv-charter-offshore-india/",
-   "published": "2026-11-27T13:00:00+00:00",
-   "summary": "Indian offshore vessel operator Seamec has secured a charter from compatriot oil and gas company Hindustan Oil Exploration Company (HOEC) for one of its diving support vessels (DSVs). The Mumbai-based company signed a BIMCO charterparty to deploy the 1983-built Seamec III at an oilfield off India’s western coast. The vessel will undertake saturation and air …",
-   "source": "Splash247",
    "kind": "market",
    "nordic": false
   }
