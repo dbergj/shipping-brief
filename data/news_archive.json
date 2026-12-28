@@ -53,6 +53,19 @@
    "nordic": true
   },
   {
+   "title": "Performance Shipping Inc. Issues 2025 ESG Report",
+   "link": "https://newsweb.oslobors.no/message/689827",
+   "published": "2026-12-28T14:36:12+00:00",
+   "source": "Oslo Børs",
+   "ticker": "PSHIP",
+   "company": "Performance Shipping Inc.",
+   "category": "Press release",
+   "kind": "company",
+   "routine": false,
+   "rank": 2,
+   "nordic": true
+  },
+  {
    "title": "Himalaya Shipping Ltd.(HSHP)   Amendments to financing terms",
    "link": "https://newsweb.oslobors.no/message/689720",
    "published": "2026-12-23T07:30:08+00:00",
@@ -618,6 +631,58 @@
    "nordic": true
   },
   {
+   "title": "The Goldman Sachs Group, Inc. Disclosure in HIMALAYA SHIPPING LTD",
+   "link": "https://newsweb.oslobors.no/message/689791",
+   "published": "2026-12-28T07:18:01+00:00",
+   "source": "Oslo Børs",
+   "ticker": "HSHP",
+   "company": "Himalaya Shipping Ltd",
+   "category": "Shareholding disclosure",
+   "kind": "company",
+   "routine": true,
+   "rank": 8,
+   "nordic": true
+  },
+  {
+   "title": "The Goldman Sachs Group, Inc. Disclosure in HIMALAYA SHIPPING LTD",
+   "link": "https://newsweb.oslobors.no/message/689790",
+   "published": "2026-12-28T07:16:31+00:00",
+   "source": "Oslo Børs",
+   "ticker": "HSHP",
+   "company": "Himalaya Shipping Ltd",
+   "category": "Shareholding disclosure",
+   "kind": "company",
+   "routine": true,
+   "rank": 8,
+   "nordic": true
+  },
+  {
+   "title": "The Goldman Sachs Group, Inc. Disclosure in HIMALAYA SHIPPING LTD",
+   "link": "https://newsweb.oslobors.no/message/689788",
+   "published": "2026-12-28T07:12:43+00:00",
+   "source": "Oslo Børs",
+   "ticker": "HSHP",
+   "company": "Himalaya Shipping Ltd",
+   "category": "Shareholding disclosure",
+   "kind": "company",
+   "routine": true,
+   "rank": 8,
+   "nordic": true
+  },
+  {
+   "title": "Shareholder Disclosure Notification",
+   "link": "https://newsweb.oslobors.no/message/689786",
+   "published": "2026-12-28T07:04:50+00:00",
+   "source": "Oslo Børs",
+   "ticker": "HSHP",
+   "company": "Himalaya Shipping Ltd",
+   "category": "Shareholding disclosure",
+   "kind": "company",
+   "routine": true,
+   "rank": 8,
+   "nordic": true
+  },
+  {
    "title": "Ny rente",
    "link": "https://newsweb.oslobors.no/message/689749",
    "published": "2026-12-23T13:12:36+00:00",
@@ -881,6 +946,204 @@
    "published": "2027-03-16T15:00:00+00:00",
    "summary": "",
    "source": "Seatrade Maritime",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Will 2027 Mark the Beginning of the Next OSV Upcycle in Asia Pacific?",
+   "link": "https://www.marinelink.com/news/mark-beginning-next-osv-upcycle-asia-545367",
+   "published": "2026-12-28T11:27:58+00:00",
+   "summary": "As 2026 draws to a close, the Asia Pacific OSV market finds itself at an interesting crossroads. What began as a year of cautious expectations has largely played out as anticipated, with subdued chartering activity, shifting project schedules and uneven vessel demand across the region.",
+   "source": "MarineLink",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Sanctioned Tankers Loiter Among North Sea Oil Fields East of Shetland",
+   "link": "https://www.hellenicshippingnews.com/sanctioned-tankers-loiter-among-north-sea-oil-fields-east-of-shetland/",
+   "published": "2026-12-28T11:00:59+00:00",
+   "summary": "Seven sanctioned tankers sailing from Russia slowed to a crawl among UK and Norwegian oil fields east of Shetland this year, each staying a day or more. It is a small number, but it is more than four times the rate for other tankers and cargo ships crossing the same waters. It also comes as ...",
+   "source": "Hellenic Shipping News",
+   "kind": "market",
+   "nordic": true
+  },
+  {
+   "title": "Mideast Gulf clean product export recovery and path forward",
+   "link": "https://www.hellenicshippingnews.com/mideast-gulf-clean-product-export-recovery-and-path-forward/",
+   "published": "2026-12-28T11:00:57+00:00",
+   "summary": "Since the start of the Middle East conflict, attacks on refining infrastructure and logistical supply lines, i.e. pipelines and shipping, have disrupted the supply of clean products (including LPG) from the key Gulf countries (excluding Iran). This analysis also includes flows out of Oman, as STS operations off Sohar are critical in moving volumes outside ...",
+   "source": "Hellenic Shipping News",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Veson Nautical 2026 Year in Review: How We Built the Veson Platform for the Future of Maritime Trade",
+   "link": "https://www.hellenicshippingnews.com/veson-nautical-2026-year-in-review-how-we-built-the-veson-platform-for-the-future-of-maritime-trade/",
+   "published": "2026-12-28T11:00:55+00:00",
+   "summary": "This year marked a significant chapter in Veson’s evolution. Over the past twelve months, we’ve brought together more than two decades of products, data, and capabilities under one roof to create the Veson Platform. With this milestone, we laid the foundation for more connected and efficient maritime trade. When I joined Veson in April as ...",
+   "source": "Hellenic Shipping News",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Fatigue at sea: Looking beyond rest hours",
+   "link": "https://www.hellenicshippingnews.com/fatigue-at-sea-looking-beyond-rest-hours/",
+   "published": "2026-12-28T11:00:53+00:00",
+   "summary": "The safety risk on board does not always lie in the job itself. The condition of the person carrying it out matters too, particularly when fatigue affects performance. Gard’s Crew Claims Report 2026 found that most injuries occurred during routine work and often involved experienced crew members performing familiar tasks. The report also identified recurring ...",
+   "source": "Hellenic Shipping News",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "China’s shipyard expansion threatens South Korean shipbuilders",
+   "link": "https://www.hellenicshippingnews.com/chinas-shipyard-expansion-threatens-south-korean-shipbuilders/",
+   "published": "2026-12-28T11:00:51+00:00",
+   "summary": "China’s shipbuilding industry, which has secured about 78% of global ship orders this year, is rapidly expanding production capacity through large-scale investment. South Korean shipbuilders could lose ground if their Chinese rivals compete more aggressively for orders to keep their expanded facilities busy. Hudong–Zhonghua Shipbuilding, a subsidiary of state-owned China State Shipbuilding Corp. (CSSC), recently ...",
+   "source": "Hellenic Shipping News",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Seagems’ Jade MPSV Up for $30M Subsea Campaign Offshore Brazil",
+   "link": "https://www.marinelink.com/news/seagems-jade-mpsv-m-subsea-campaign-545364",
+   "published": "2026-12-28T10:38:06+00:00",
+   "summary": "Paratus Energy's Seagems joint venture with Vantris Energy has received a conditional letter of award for subsea installation work offshore Brazil using its multi-purpose pipelay support vessel (MPSV) Jade, with the firm scope valued at approximately $30 million.The proposed contract…",
+   "source": "MarineLink",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Cadeler Lines Up Two-Vessel Offshore Wind Job Worth Up to $320M",
+   "link": "https://www.marinelink.com/news/cadeler-lines-twovessel-offshore-wind-job-545361",
+   "published": "2026-12-28T10:12:18+00:00",
+   "summary": "Offshore wind installation contractor Cadeler has signed a contract with an undisclosed client for the transport and installation of offshore wind foundations in Europe.The agreement, with an expected value of $210 million to $320 million (€200 million to €300 million)…",
+   "source": "MarineLink",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Tanker Struck off Oman, All Crew Reported Safe",
+   "link": "https://www.marinelink.com/news/tanker-struck-off-oman-crew-reported-safe-545360",
+   "published": "2026-12-28T09:59:31+00:00",
+   "summary": "A tanker was struck by an unknown projectile 18 nautical miles northeast of Oman's Khasab, the United Kingdom Maritime Trade Operations (UKMTO) said on Sunday.It said all crew were reported safe.Khasab lies on Oman's Musandam Peninsula at the entrance to the Strait of ⁠Hormuz, which carried nearly o",
+   "source": "MarineLink",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Russian LNG Tankers Race to Beat EU Ban as Yamal Fleet Faces Insurance Disruption",
+   "link": "https://gcaptain.com/russian-lng-tankers-race-to-beat-eu-ban-as-yamal-fleet-faces-insurance-disruption/",
+   "published": "2026-12-28T09:37:21+00:00",
+   "summary": "Russian LNG carriers are racing to deliver the final cargoes from the Arctic Yamal LNG project to European terminals before a European Union import ban takes effect January 1. Uncertainty over insurance coverage is already disrupting the project's specialized ice-class shipping fleet.",
+   "source": "gCaptain",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "US Launches ‘Precision Strike’ On Cuba in Dramatic Escalation",
+   "link": "https://gcaptain.com/us-launches-precision-strike-on-cuba-in-dramatic-escalation/",
+   "published": "2026-12-28T09:23:38+00:00",
+   "summary": "The US launched airstrikes on a Cuban naval shipyard that officials said was producing attack drones, a major escalation in the Trump administration’s push to weaken — and potentially topple — the country’s Communist regime.",
+   "source": "gCaptain",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "South Korea sweetens newbuild financing for smaller shipowners",
+   "link": "https://splash247.com/south-korea-sweetens-newbuild-financing-for-smaller-shipowners/",
+   "published": "2026-12-28T08:14:41+00:00",
+   "summary": "South Korea is stepping up financial incentives for smaller domestic shipowners to order vessels at home, offering preferential borrowing terms alongside an expansion of state-backed shipbuilding guarantees. The Korea Ocean Business Corporation (KOBC) unveiled measures on Monday under which smaller shipping companies contracting vessels at domestic small and midsized yards could qualify for loan-to-value ratios …",
+   "source": "Splash247",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Wilson goes bigger with Indian newbuild quartet",
+   "link": "https://splash247.com/wilson-goes-bigger-with-indian-newbuild-quartet/",
+   "published": "2026-12-28T08:07:40+00:00",
+   "summary": "Norwegian shortsea shipping heavyweight Wilson has extended its newbuilding drive in India, turning to Swan Defence and Heavy Industries for four ships that will become the largest in its fleet. The Bergen-based owner has contracted four 9,000 dwt methanol-ready dry cargo vessels at the Pipavav shipyard, with the first ship due within 27 months and …",
+   "source": "Splash247",
+   "kind": "market",
+   "nordic": true
+  },
+  {
+   "title": "ADNOC L&S splashes $525m on VLGC quartet",
+   "link": "https://splash247.com/adnoc-ls-splashes-525m-on-vlgc-quartet/",
+   "published": "2026-12-28T08:01:01+00:00",
+   "summary": "Abu Dhabi-listed ADNOC Logistics & Services has returned to the secondhand market with a $525m deal for four very large gas carriers, extending one of the biggest fleet expansion drives in energy shipping. The company said that all four ships, equivalent to an average investment of around $131m per unit, are earmarked for immediate employment …",
+   "source": "Splash247",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Australia Sees Nuclear Sub Spending Surging Over $46 Billion",
+   "link": "https://gcaptain.com/australia-sees-nuclear-sub-spending-surging-over-46-billion/",
+   "published": "2026-12-28T03:55:06+00:00",
+   "summary": "By James Mayger Dec 27, 2026 (Bloomberg) –Australia expects its cost for developing a nuclear-powered sub fleet to increase dramatically, with Canberra now planning to spend at least A$71 billion ($46...",
+   "source": "gCaptain",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Worker Falls to His Death During Block Transport at Hanwha Ocean Geoje",
+   "link": "https://maritime-executive.com/article/worker-falls-to-his-death-during-block-transport-at-hanwha-ocean-geoje",
+   "published": "2026-12-28T02:44:00+00:00",
+   "summary": "A worker at South Korean shipbuilder Hanwha Ocean fell to their death on Christmas Day, according to the company and local officials. At about 1529 ho...",
+   "source": "Maritime Executive",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Fate of Historic Australian Vessel Sealed with Dismantling Underway",
+   "link": "https://maritime-executive.com/article/fate-of-australias-historic-vessel-sealed-with-dismantling-underway",
+   "published": "2026-12-28T01:49:00+00:00",
+   "summary": "The fate of Australia's only remaining lighthouse service tender has been sealed. This comes after a state government embarked on a project to dismant...",
+   "source": "Maritime Executive",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Two Russia-Linked Shadow Fleet Tankers Spotted Loitering Near Subsea Cable",
+   "link": "https://maritime-executive.com/article/two-russia-linked-shadow-fleet-tankers-spotted-loitering-near-subsea-cable",
+   "published": "2026-12-28T01:44:00+00:00",
+   "summary": "Two shadow-fleet tankers with ties to Russia have been spotted loitering near subsea communications cables off the coast of the Faroe Islands, reports...",
+   "source": "Maritime Executive",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Indonesia is Creating a State-Owned Shipping Giant",
+   "link": "https://maritime-executive.com/article/indonesia-is-creating-a-state-owned-shipping-giant",
+   "published": "2026-12-28T01:32:00+00:00",
+   "summary": "Indonesian state wealth fund Danantara is consolidating most government-held merchant vessels under a single owner, the newly formed Armada Niaga Nusa...",
+   "source": "Maritime Executive",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Rare Onboard Video Shows Attack on Bulker off Novorossiysk",
+   "link": "https://maritime-executive.com/article/rare-onboard-video-shows-attack-on-bulker-off-novorossiysk",
+   "published": "2026-12-27T23:23:00+00:00",
+   "summary": "Rare onboard crew video footage has emerged of the moment of a drone strike on the Turkish-operated bulker Barra, which was hit in an attack off Novor...",
+   "source": "Maritime Executive",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Saudi-Led Coalition Targets Four More Ships Accused of Supplying Houthis",
+   "link": "https://gcaptain.com/saudi-led-coalition-targets-four-more-ships-accused-of-supplying-houthis/",
+   "published": "2026-12-27T18:21:24+00:00",
+   "summary": "The Saudi-led military coalition in Yemen has targeted four vessels accused of smuggling supplies to the Iran-backed Houthis through the Red Sea port of Ras Isa. Coalition spokesperson Major General...",
+   "source": "gCaptain",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Deadly Christmas Attacks on Shipping Push Gulf Maritime Crisis Past 250 Incidents",
+   "link": "https://gcaptain.com/deadly-christmas-attacks-on-shipping-push-gulf-maritime-crisis-past-250-incidents/",
+   "published": "2026-12-27T18:17:16+00:00",
+   "summary": "Attacks on commercial shipping continued unabated over the Christmas holiday, leaving two seafarers dead and three injured aboard a tanker off Oman as fresh strikes across the Persian Gulf and...",
+   "source": "gCaptain",
    "kind": "market",
    "nordic": false
   },
@@ -11177,159 +11440,6 @@
    "published": "2026-11-28T14:58:06+00:00",
    "summary": "By Sam Tobin and Leila Miller LONDON/BUENOS AIRES, Nov 28 (Reuters) – Argentina’s push to stop British-authorized oil drilling near the Falkland Islands was rejected by an international court on Saturday, in a setback...",
    "source": "gCaptain",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "US forces disable bulker day after it turned back from blockade",
-   "link": "",
-   "published": "2026-11-28T06:31:07+00:00",
-   "summary": "US Central Command said its forces disabled the Pacific Archer in the Gulf of Oman after it tried to run its blockade of Iranian ports",
-   "source": "Seatrade Maritime",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Elaine Chao Outlines Priorities for U.S. Maritime Future at Webb Institute",
-   "link": "https://maritime-executive.com/article/elaine-chao-outlines-priorities-for-us-maritime-future-at-webb-institute",
-   "published": "2026-11-28T02:36:25+00:00",
-   "summary": "Webb Institute welcomed the Honorable Elaine Chao, 18th U.S. Secretary of Transportation and 24th U.S. Secretary of Labor, on November 16, 2026, and c...",
-   "source": "Maritime Executive",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Austal USA Completes First Drydocking Event, Wins LCS 30 DSRA Contract",
-   "link": "https://maritime-executive.com/article/austal-usa-completes-first-drydocking-event-wins-lcs-30-dsra-contract",
-   "published": "2026-11-28T02:35:56+00:00",
-   "summary": "The first Navy ship at Austal USA's West Coast repair facility, onsite for repairs requiring a dry dock, successfully exited Dry Dock Independence rec...",
-   "source": "Maritime Executive",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Carnival Corporation Hosts Caribbean Tourism Leaders Aboard AIDAbella",
-   "link": "https://maritime-executive.com/article/carnival-corporation-hosts-caribbean-tourism-leaders-aboard-aidabella",
-   "published": "2026-11-28T02:35:12+00:00",
-   "summary": "Carnival Corporation (NYSE: CCL), the world's largest cruise company, shared its approach to community engagement and onboard environmental operations...",
-   "source": "Maritime Executive",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Record Number of Entries for TT Club Innovation in Safety Awards",
-   "link": "https://maritime-executive.com/article/record-number-of-entries-for-tt-club-innovation-in-safety-awards",
-   "published": "2026-11-28T01:37:08+00:00",
-   "summary": "A record 62 entries have been submitted for the TT Club Innovation in Safety Awards, demonstrating the cargo handling and logistics industry's growing...",
-   "source": "Maritime Executive",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "‘Everything is at stake’ going into MEPC 85, warns UCL’s Smith",
-   "link": "https://ship.energy/information/everything-is-at-stake-going-into-mepc-85-warns-ucls-smith/",
-   "published": "2026-11-28T01:00:00+00:00",
-   "summary": "The IMO’s 23rd Intersessional Working Group on GHG emissions (ISWG-GHG 23) has concluded in London, with Dr Tristan Smith, Professor of Energy and Transport at UCL Shipping and Oceans Research Group, warning that ‘everything is at stake’ going into next week’s MEPC 85 meeting, where member states will attempt to reach consensus on the Net Zero Framework (NZF). In a statement issued on 27 November, UCL said that while",
-   "source": "Bunkerspot",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Salvage Operation Pulls Final Section of MSC Baltic III Ashore in Canada",
-   "link": "https://maritime-executive.com/article/salvage-operation-pulls-final-section-of-msc-baltic-iii-ashore-in-canada",
-   "published": "2026-11-28T00:35:33+00:00",
-   "summary": "The Canadian Coast Guard and Resolve Marine reported on November 27 that the final section of the wrecked containership MSC Baltic III has been pulled...",
-   "source": "Maritime Executive",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Container fleet correction set for 2028",
-   "link": "",
-   "published": "2026-11-27T23:45:34+00:00",
-   "summary": "Shipbroker Braemar believes that the fleet correction is coming, but the major influx of capacity will be in 2028, the immediate future is less certain.",
-   "source": "Seatrade Maritime",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Shipping Industry Statement Calling for Convergence Towards Pragmatic Alternative Global Framework",
-   "link": "https://www.hellenicshippingnews.com/shipping-industry-statement-calling-for-convergence-towards-pragmatic-alternative-global-framework/",
-   "published": "2026-11-27T22:00:59+00:00",
-   "summary": "As the International Maritime Organization prepares for MEPC 85, the industry calls on Member States to seize this opportunity to bridge differences surrounding the IMO Mid-Term Measures and converge toward an alternative global framework. The industry highlights preference for a globally aligned and effective regulatory framework over fragmented regional measures undermining a coherent approach for ...",
-   "source": "Hellenic Shipping News",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Newbuilding Activity: Orderbook At All Time High",
-   "link": "https://www.hellenicshippingnews.com/newbuilding-activity-orderbook-at-all-time-high/",
-   "published": "2026-11-27T22:00:59+00:00",
-   "summary": "Newbuilding ordering activity is booming and this is starting to be reflected on the numbers. In a recent report, shipbroker Banchero Costa, revealed that “the orderbook for bulkcarriers, crude, product and chemical tankers, LNG and LPG carriers and containerships reached 172.3 mln CGT at end-October 2026 (5,488 ships), +24.0% y-o-y and the highest of all ...",
-   "source": "Hellenic Shipping News",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "How emission reduction and commercial outcomes go hand in hand",
-   "link": "https://www.hellenicshippingnews.com/how-emission-reduction-and-commercial-outcomes-go-hand-in-hand/",
-   "published": "2026-11-27T22:00:58+00:00",
-   "summary": "As maritime emissions regulation becomes increasingly complex, owners, operators and charterers face a growing challenge: understanding what carbon compliance means for their commercial decisions. With the FuelEU Maritime and the EU Emissions Trading System (EU ETS) regulations already influencing economics, and further developments at the International Maritime Organization (IMO) still under discussion, the cost of ",
-   "source": "Hellenic Shipping News",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Baltic Dry Index Falls on Friday, But Rises 4.6% This Week",
-   "link": "https://www.hellenicshippingnews.com/baltic-dry-index-falls-on-friday-but-rises-4-6-this-week/",
-   "published": "2026-11-27T22:00:57+00:00",
-   "summary": "The Baltic Dry index decreased 0.5% to 3,137 on Friday, but rose 4.6% for the week. The capesize index, which typically transports 150,000-metric-ton cargoes including iron ore and coal, fell 1.5% to 5,023, but was up 5.1% for the week. The panamax index, which usually carry 60,000 to 70,000 tons of coal or grain, went ...",
-   "source": "Hellenic Shipping News",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Are North-South container alliances on the way?",
-   "link": "https://www.hellenicshippingnews.com/are-north-south-container-alliances-on-the-way/",
-   "published": "2026-11-27T22:00:57+00:00",
-   "summary": "Speculation that Maersk and Ocean Network Express (ONE) could establish a North-South container shipping alliance raises an interesting question: are we approaching a new phase in liner industry cooperation, one in which alliances extend beyond the traditional East-West trades? Vessel-sharing agreements (VSAs) are not new to North-South routes, but the more structured and longer-lasting alliance ...",
-   "source": "Hellenic Shipping News",
-   "kind": "market",
-   "nordic": true
-  },
-  {
-   "title": "US Disables Chinese-Owned Bulker Running the Iran Blockade",
-   "link": "https://maritime-executive.com/article/us-disables-chinese-owned-bulker-running-the-iran-blockade",
-   "published": "2026-11-27T21:23:26+00:00",
-   "summary": "US Central Command is reporting that American forces disabled a Chinese-owned bulker on Thursday, November 26, which it is accusing of attempting to r...",
-   "source": "Maritime Executive",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Russia Plans to Build Railway Ferries to Supply Cut-off Kaliningrad",
-   "link": "https://maritime-executive.com/article/russia-plans-to-build-railway-ferries-to-supply-cut-off-kaliningrad",
-   "published": "2026-11-27T20:43:00+00:00",
-   "summary": "Russia is building two railway ferries in the expectation that land routes from mainland Russia to the exclave of Kaliningrad will be further restrict...",
-   "source": "Maritime Executive",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Dutch Court Auctions Bulkers for Crew Wages as Fraud Allegations Loom",
-   "link": "https://maritime-executive.com/article/dutch-court-auctions-bulkers-for-crew-wages-as-fraud-allegations-loom",
-   "published": "2026-11-27T20:09:52+00:00",
-   "summary": "A Dutch court is moving forward with the sale of bulkers owned by a bankrupt shipping company, using the proceeds to settle the crews’ back-wage claim...",
-   "source": "Maritime Executive",
-   "kind": "market",
-   "nordic": true
-  },
-  {
-   "title": "Iran Ponders How to Break the US Naval Blockade – and Concludes it Can’t",
-   "link": "https://maritime-executive.com/article/iran-ponders-how-to-break-the-us-naval-blockade-and-concludes-it-can-t",
-   "published": "2026-11-27T19:05:22+00:00",
-   "summary": "In an extraordinary piece of journalism, considering how tightly the press is controlled in Iran, an editorial published on the WANA News Agency websi...",
-   "source": "Maritime Executive",
    "kind": "market",
    "nordic": false
   }
