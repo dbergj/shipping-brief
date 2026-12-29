@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T14:46:55+00:00",
+ "updated": "2026-12-29T13:54:25+00:00",
  "stories": [
   {
    "id": "lng-freight-slide",
@@ -19,8 +19,8 @@
     "LNG Shipping Market Under Pressure"
    ],
    "first_seen": "2026-12-06",
-   "last_update": "2026-12-28",
-   "days_running": 23,
+   "last_update": "2026-12-29",
+   "days_running": 24,
    "days_since_update": 0
   },
   {
@@ -43,8 +43,8 @@
    ],
    "first_seen": "2026-10-30",
    "last_update": "2026-12-06",
-   "days_running": 60,
-   "days_since_update": 22
+   "days_running": 61,
+   "days_since_update": 23
   },
   {
    "id": "imo-netzero-framework",
@@ -66,8 +66,8 @@
     "UK Government investing £121 million to advance cleaner shipping"
    ],
    "first_seen": "2026-11-24",
-   "last_update": "2026-12-28",
-   "days_running": 35,
+   "last_update": "2026-12-29",
+   "days_running": 36,
    "days_since_update": 0
   },
   {
@@ -88,8 +88,8 @@
     "MSC Buys Former ‘Newnew Polar Bear’, Vessel With Arctic and Baltic Sea Incident History"
    ],
    "first_seen": "2026-12-02",
-   "last_update": "2026-12-28",
-   "days_running": 27,
+   "last_update": "2026-12-29",
+   "days_running": 28,
    "days_since_update": 0
   },
   {
@@ -111,29 +111,8 @@
    ],
    "first_seen": "2026-11-19",
    "last_update": "2026-12-04",
-   "days_running": 40,
-   "days_since_update": 24
-  },
-  {
-   "id": "us-blockade-iran-ports",
-   "title": "US blockade of Iranian ports and Gulf escalation",
-   "status": "closed",
-   "what": "US Central Command is enforcing a blockade of Iranian ports and disabled the bulk carrier Pacific Archer in the Gulf of Oman. Saudi-Houthi strikes on Riyadh, Hodeidah and Ras Tanura remain unresolved.",
-   "why_it_matters": "Interdiction of merchant ships and strikes on loading terminals at the entrance to the Arabian Gulf affect routing, war-risk cover and owners' willingness to fix Gulf business.",
-   "latest": null,
-   "watch": [
-    "vlcc_tce",
-    "suezmax_tce",
-    "brent",
-    "vlsfo_fuj"
-   ],
-   "sources": [
-    "HMS Prince of Wales Sailed Through Houthi Drone Attack"
-   ],
-   "first_seen": "2026-11-28",
-   "last_update": "2026-11-29",
-   "days_running": 31,
-   "days_since_update": 29
+   "days_running": 41,
+   "days_since_update": 25
   }
  ]
 }

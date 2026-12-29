@@ -53,6 +53,32 @@
    "nordic": true
   },
   {
+   "title": "Financial calendar",
+   "link": "https://newsweb.oslobors.no/message/689839",
+   "published": "2026-12-29T06:27:08+00:00",
+   "source": "Oslo Børs",
+   "ticker": "JIN",
+   "company": "Jinhui Shipping and Transport. Ltd",
+   "category": "Regulated information",
+   "kind": "company",
+   "routine": false,
+   "rank": 2,
+   "nordic": true
+  },
+  {
+   "title": "Financial calendar",
+   "link": "https://newsweb.oslobors.no/message/689837",
+   "published": "2026-12-29T06:00:04+00:00",
+   "source": "Oslo Børs",
+   "ticker": "HAFNI",
+   "company": "Hafnia Limited",
+   "category": "Regulated information",
+   "kind": "company",
+   "routine": false,
+   "rank": 2,
+   "nordic": true
+  },
+  {
    "title": "Performance Shipping Inc. Issues 2025 ESG Report",
    "link": "https://newsweb.oslobors.no/message/689827",
    "published": "2026-12-28T14:36:12+00:00",
@@ -946,6 +972,159 @@
    "published": "2027-03-16T15:00:00+00:00",
    "summary": "",
    "source": "Seatrade Maritime",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Bibby Marine's SOV Completes Dry Dock Ahead of RWE Charter",
+   "link": "https://www.marinelink.com/news/bibby-marines-sov-completes-dry-dock-545388",
+   "published": "2026-12-29T11:59:54+00:00",
+   "summary": "Bibby Marine's service operation vessel (SOV) Bibby WaveMaster 1 has completed its second special survey and dry dock in Amsterdam, ahead of its next charter with offshore wind developer RWE, scheduled to begin in late January 2027.The vessel…",
+   "source": "MarineLink",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "UAE Subsea Firm Adds Multi-Vessel Offshore Project to Work Backlog",
+   "link": "https://www.marinelink.com/news/uae-subsea-firm-adds-multivessel-offshore-545386",
+   "published": "2026-12-29T11:39:45+00:00",
+   "summary": "CCC Underwater Engineering (CCCUWE) has secured a multi-vessel offshore project from an unnamed regional engineering, procurement and construction (EPC) contractor, with two of its diving support vessels set to be deployed for the assignment.The…",
+   "source": "MarineLink",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Top Ships Announces Sale of Suezmax Tanker M/T Eco Oceano CA Resulting in Cash Proceeds of Approximately $31 Million",
+   "link": "https://www.hellenicshippingnews.com/top-ships-announces-sale-of-suezmax-tanker-m-t-eco-oceano-ca-resulting-in-cash-proceeds-of-approximately-31-million/",
+   "published": "2026-12-29T11:00:59+00:00",
+   "summary": "TOP Ships Inc., an international owner and operator of modern, fuel-efficient “ECO” tanker vessels, announced today that Central Tankers Chartering Inc. (“CTC”), a related party and the time charterer of the Company’s 157,000 dwt Suezmax tanker M/T Eco Oceano CA (the “Vessel”), has provided notice of the exercise of its option to purchase the Vessel ...",
+   "source": "Hellenic Shipping News",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Strait of Hormuz chokepoint to shut in Middle East chemicals and plastics exports. Can the US help close the gap?",
+   "link": "https://www.hellenicshippingnews.com/strait-of-hormuz-chokepoint-to-shut-in-middle-east-chemicals-and-plastics-exports-can-the-us-help-close-the-gap/",
+   "published": "2026-12-29T11:00:57+00:00",
+   "summary": "With war in the Middle East, crude oil and natural gas prices are surging as ships are held back at the Strait of Hormuz with obvious negative implications for global economies. But another big constraint is exports of chemicals and plastics from the region which will put upward pressure on prices. Massive export volumes of ...",
+   "source": "Hellenic Shipping News",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "IMO Net Zero Framework: Implications for Shipping Decarbonization in Japan and South Korea",
+   "link": "https://www.hellenicshippingnews.com/imo-net-zero-framework-implications-for-shipping-decarbonization-in-japan-and-south-korea/",
+   "published": "2026-12-29T11:00:55+00:00",
+   "summary": "As discussions continue at the International Maritime Organization (IMO) on the Net Zero Framework (NZF), countries and shipping stakeholders face important questions about how global regulations could reshape the economics of maritime transport and accelerate the transition to zero- and near-zero (ZNZ) emission fuels. Understanding the potential costs, opportunities, and investment implications of these policies ...",
+   "source": "Hellenic Shipping News",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Iran claims three oil tankers struck mines in Strait of Hormuz",
+   "link": "https://www.hellenicshippingnews.com/iran-claims-three-oil-tankers-struck-mines-in-strait-of-hormuz/",
+   "published": "2026-12-29T11:00:53+00:00",
+   "summary": "Explosions and major fires broke out aboard three oil tankers after they struck sea mines while attempting to navigate unauthorised routes in the Strait of Hormuz several hours ago, Iran’s Islamic Revolutionary Guard Corps (IRGC) announced. “Despite air support from US military fighter jets, one of the oil tankers struck a sea mine and exploded ...",
+   "source": "Hellenic Shipping News",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Beyond Paint and Certificates: Why Pre-Purchase Surveys Need a 48-Hour Digital X-Ray",
+   "link": "https://www.hellenicshippingnews.com/beyond-paint-and-certificates-why-pre-purchase-surveys-need-a-48-hour-digital-x-ray/",
+   "published": "2026-12-29T11:00:51+00:00",
+   "summary": "A 24-hour physical inspection at berth cannot show how a vessel’s machinery behaved under full sea load. Here is what 30 days of historical logs expose before you sign the MOA. When buying an 8-to-22-year-old Panamax bulker, container vessel, or reefer, buyers routinely spend millions based on a visual pre-purchase inspection conducted while the ship ...",
+   "source": "Hellenic Shipping News",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Seatrium Secures $2.3B Contract for Mexico's Amigo LNG Project",
+   "link": "https://www.marinelink.com/news/seatrium-secures-b-contract-mexicos-amigo-545382",
+   "published": "2026-12-29T10:36:46+00:00",
+   "summary": "Singapore-based Seatrium has secured an engineering, procurement, construction, installation and commissioning (EPCIC) contract worth more than $2.3 billion (S$3 billion) from LNG Alliance for the Amigo LNG project on Mexico’s Pacific coast…",
+   "source": "MarineLink",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Navantia Picks Amper for Electrical Systems on Two Spanish Navy Ships",
+   "link": "https://www.marinelink.com/news/navantia-picks-amper-electrical-systems-545381",
+   "published": "2026-12-29T10:13:04+00:00",
+   "summary": "Spanish technology group Amper has secured two contracts with shipbuilder Navantia to supply electrical distribution and emergency power systems for the Spanish Navy's new Maritime Action Ships (BAM 7 and 8).The agreements, signed through Amper's subsidiary Elinsa…",
+   "source": "MarineLink",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Russia Sends LNG Tanker on Risky Midwinter Arctic Crossing as EU Import Ban Looms",
+   "link": "https://gcaptain.com/russia-sends-lng-tanker-on-risky-midwinter-arctic-crossing-as-eu-import-ban-looms/",
+   "published": "2026-12-29T09:07:05+00:00",
+   "summary": "Russia is sending a liquefied natural gas tanker east along the Northern Sea Route in the depths of winter, nearly four years after the last comparable voyages.",
+   "source": "gCaptain",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Iraq Tests Hormuz Workaround With Second Oil Cargo Through Syria",
+   "link": "https://gcaptain.com/iraq-tests-hormuz-workaround-with-second-oil-cargo-through-syria/",
+   "published": "2026-12-29T08:56:22+00:00",
+   "summary": "Iraq has exported its second cargo of crude from Syria in the space of a few weeks, using an overland route to bypass the Persian Gulf, where regular attacks on vessels threaten a meaningful recovery in shipments from the region.",
+   "source": "gCaptain",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Essar Ports Signs 30-Year Concession for 18 MTPA Cargo Terminal at Kandla",
+   "link": "https://maritime-executive.com/article/essar-ports-signs-30-year-concession-for-18-mtpa-cargo-terminal-at-kandla",
+   "published": "2026-12-29T02:34:00+00:00",
+   "summary": "Essar Ports Limited today signed a 30-year Concession Agreement with Deendayal Port Authority (DPA), Kandla, for the development, operation and mainte...",
+   "source": "Maritime Executive",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Eker Group Scales Up 3D Printing for Components up to 12 Meters Long",
+   "link": "https://maritime-executive.com/article/eker-group-scales-up-3d-printing-for-components-up-to-12-meters-long",
+   "published": "2026-12-29T02:33:00+00:00",
+   "summary": "Norwegian industrial design and engineering company Eker Group is making a major investment in large-scale 3D printing.The Fredrikstad-based group cur...",
+   "source": "Maritime Executive",
+   "kind": "market",
+   "nordic": true
+  },
+  {
+   "title": "Wilson Sons Launches High-Powered Tug to Handle New Panamax Ships",
+   "link": "https://maritime-executive.com/article/wilson-sons-launches-high-powered-tug-to-handle-new-panamax-ships",
+   "published": "2026-12-29T02:32:00+00:00",
+   "summary": "Wilson Sons, a port and shipping logistics operator with over 189 years of experience, held on Monday (December 21) the baptism and delivery ceremony...",
+   "source": "Maritime Executive",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "China Coast Guard Rescues Malaysian Yacht and Finds Cocaine Cargo on Board",
+   "link": "https://maritime-executive.com/article/china-coast-guard-rescues-malaysian-yacht-and-finds-cocaine-cargo-on-board",
+   "published": "2026-12-29T02:19:00+00:00",
+   "summary": "Chinese and Malaysian law enforcement agents are working together to investigate a gang of smugglers who attempted to move a small quantity of cocaine...",
+   "source": "Maritime Executive",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Iran Continues Harassing Vessel Traffic With Three More Strikes",
+   "link": "https://maritime-executive.com/article/iran-continues-harassing-tanker-traffic-with-three-more-strikes",
+   "published": "2026-12-29T01:32:00+00:00",
+   "summary": "Over the course of Sunday evening and Monday morning, Iran kept up the pace of its routine drone attacks on GCC-aligned shipping interests in the Stra...",
+   "source": "Maritime Executive",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "U.S. Destroys Another Iranian Mine-Laying Drone Days After Trump Administration Dismisses Hormuz Mine Threat",
+   "link": "https://gcaptain.com/u-s-destroys-another-iranian-mine-laying-drone-days-after-trump-administration-dismisses-hormuz-mine-threat/",
+   "published": "2026-12-28T23:51:59+00:00",
+   "summary": "U.S. forces destroyed another suspected Iranian mine-laying drone in the Strait of Hormuz on Monday, just four days after Treasury Secretary Scott Bessent dismissed Iranian claims of naval mine strikes...",
+   "source": "gCaptain",
    "kind": "market",
    "nordic": false
   },
@@ -11548,33 +11727,6 @@
    "published": "2026-11-29T14:36:57+00:00",
    "summary": "ATHENS, Nov 29 (Reuters) – Greece said on Sunday that the past 48 hours have been “the most difficult” of the year for migrant arrivals after about 1,000 people were rescued from...",
    "source": "gCaptain",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "US Disables Ship Trying To Leave Iran, As Tehran Vows To Confront Blockade",
-   "link": "https://gcaptain.com/us-disables-ship-trying-to-leave-iran-as-tehran-vows-to-confront-blockade/",
-   "published": "2026-11-29T01:16:14+00:00",
-   "summary": "DUBAI, Nov 28 (Reuters) – The US military said on Friday it disabled a commercial ship that attempted to run the US blockade of Iran, while an adviser to Iran’s supreme leader said Tehran would keep...",
-   "source": "gCaptain",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Viettel, Singtel Building Subsea Cable for Data-Hungry Vietnam",
-   "link": "https://gcaptain.com/viettel-singtel-building-subsea-cable-for-data-hungry-vietnam/",
-   "published": "2026-11-29T00:58:27+00:00",
-   "summary": "By Nguyen Xuan Quynh Nov 28, 2026 (Bloomberg) –A consortium led by Viettel Group and Singapore Telecommunications is beginning construction on a submarine cable system in Ho Chi Minh City as...",
-   "source": "gCaptain",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Multraship Christens Enforcer, Welcoming New Vessel to Dutch Partnership",
-   "link": "https://maritime-executive.com/article/multraship-christens-enforcer-welcoming-new-vessel-to-dutch-partnership",
-   "published": "2026-11-28T23:34:19+00:00",
-   "summary": "The whttp://ww.damen.com-built vessel will provide additional operational capacity for the Netherlands Coastguard as its responsibilities in the North...",
-   "source": "Maritime Executive",
    "kind": "market",
    "nordic": false
   }
