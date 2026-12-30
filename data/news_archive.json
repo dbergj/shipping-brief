@@ -40,19 +40,6 @@
    "nordic": true
   },
   {
-   "title": "Capital Tankers Corp. Announces Q3 2026 Financial Results, Exercise of 13 Newbuilding Options, Acquisition of Suezmax Newbuilding Resale and $150m Unsecured RCF",
-   "link": "https://newsweb.oslobors.no/message/687723",
-   "published": "2026-11-30T06:30:10+00:00",
-   "source": "Oslo Børs",
-   "ticker": "CAPT",
-   "company": "Capital Tankers Corp.",
-   "category": "Half-year report",
-   "kind": "company",
-   "routine": false,
-   "rank": 1,
-   "nordic": true
-  },
-  {
    "title": "Financial calendar",
    "link": "https://newsweb.oslobors.no/message/689839",
    "published": "2026-12-29T06:27:08+00:00",
@@ -451,69 +438,6 @@
    "rank": 2
   },
   {
-   "title": "DISCUSSION AND ANALYSIS OF FINANCIAL CONDITION AND RESULTS OF OPERATIONS",
-   "summary": "of the financial condition and results of operations of Star Bulk Carriers Corp. (“Star Bulk”) for the nine-month periods",
-   "link": "https://www.sec.gov/Archives/edgar/data/1386716/000095015726001298/form6-k.htm",
-   "published": "2026-11-30T12:00:00+00:00",
-   "source": "SEC EDGAR",
-   "ticker": "SBLK",
-   "company": "Star Bulk Carriers",
-   "category": "6-K",
-   "kind": "company",
-   "rank": 2
-  },
-  {
-   "title": "Nordic American Tankers filed a 6-K (periodic report)",
-   "summary": "",
-   "link": "https://www.sec.gov/Archives/edgar/data/1000177/000091957426008294/p15169616_6-k.htm",
-   "published": "2026-11-30T12:00:00+00:00",
-   "source": "SEC EDGAR",
-   "ticker": "NAT",
-   "company": "Nordic American Tankers",
-   "category": "6-K",
-   "kind": "company",
-   "rank": 2
-  },
-  {
-   "title": "Key information relating to the cash dividend to be paid by Capital Tankers Corp.",
-   "link": "https://newsweb.oslobors.no/message/687733",
-   "published": "2026-11-30T07:01:05+00:00",
-   "source": "Oslo Børs",
-   "ticker": "CAPT",
-   "company": "Capital Tankers Corp.",
-   "category": "Regulated information",
-   "kind": "company",
-   "routine": false,
-   "rank": 2,
-   "nordic": true
-  },
-  {
-   "title": "Capital Tankers Corp.   Board of Directors declares dividend of NOK 3.50 per share",
-   "link": "https://newsweb.oslobors.no/message/687730",
-   "published": "2026-11-30T07:00:10+00:00",
-   "source": "Oslo Børs",
-   "ticker": "CAPT",
-   "company": "Capital Tankers Corp.",
-   "category": "Regulated information",
-   "kind": "company",
-   "routine": false,
-   "rank": 2,
-   "nordic": true
-  },
-  {
-   "title": "Wallenius Wilhelmsen ASA - Result of bond buy-back",
-   "link": "https://newsweb.oslobors.no/message/687712",
-   "published": "2026-11-30T06:00:00+00:00",
-   "source": "Oslo Børs",
-   "ticker": "WAWI",
-   "company": "Wallenius Wilhelmsen ASA",
-   "category": "Regulated information",
-   "kind": "company",
-   "routine": false,
-   "rank": 2,
-   "nordic": true
-  },
-  {
    "title": "FRO - Notification of trade",
    "link": "https://newsweb.oslobors.no/message/689775",
    "published": "2026-12-27T17:00:00+00:00",
@@ -654,6 +578,19 @@
    "kind": "company",
    "routine": false,
    "rank": 4,
+   "nordic": true
+  },
+  {
+   "title": "The Goldman Sachs Group, Inc. Disclosure in HIMALAYA SHIPPING LTD",
+   "link": "https://newsweb.oslobors.no/message/689887",
+   "published": "2026-12-30T07:15:07+00:00",
+   "source": "Oslo Børs",
+   "ticker": "HSHP",
+   "company": "Himalaya Shipping Ltd",
+   "category": "Shareholding disclosure",
+   "kind": "company",
+   "routine": true,
+   "rank": 8,
    "nordic": true
   },
   {
@@ -976,11 +913,236 @@
    "nordic": false
   },
   {
+   "title": "Power Beneath the Surface: The Evolution of Subsea Energy Storage",
+   "link": "https://www.marinelink.com/news/power-beneath-surface-evolution-subsea-545409",
+   "published": "2026-12-30T12:02:06+00:00",
+   "summary": "Local energy storage is changing how offshore assets are designed, powered and operated. Modular battery architectures could help reduce surface dependency while enabling more autonomous underwater operations.Every intervention on a subsea asset presents a logistical challenge.",
+   "source": "MarineLink",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Maritime Enforcement in 2027: The Gap Between Detection and Authority",
+   "link": "https://www.hellenicshippingnews.com/maritime-enforcement-in-2027-the-gap-between-detection-and-authority/",
+   "published": "2026-12-30T11:00:59+00:00",
+   "summary": "Read across all six desks of Windward MIOC’s Global Maritime Risk Forecast 2027, and one pattern repeats in every region. Governments can see more of what happens at sea than at any point in the past decade. What they can lawfully do about what they see has not moved at the same rate. That gap ...",
+   "source": "Hellenic Shipping News",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "North Asian bunker market to see healthy demand amid supply concerns",
+   "link": "https://www.hellenicshippingnews.com/north-asian-bunker-market-to-see-healthy-demand-amid-supply-concerns/",
+   "published": "2026-12-30T11:00:57+00:00",
+   "summary": "North Asian bunkering hubs are expected to retain strong demand growth in 2027, although inconsistent fuel oil availability due to disruptions at the Strait of Hormuz is likely to weigh on downstream bunker fuel fundamentals. Zhoushan’s competitive pricing China’s largest bunkering port of Zhoushan has grown to become the world’s third-largest bunkering port, according to ...",
+   "source": "Hellenic Shipping News",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "CMES takes delivery of wind-assisted methanol dual-fuel car carrier",
+   "link": "https://www.hellenicshippingnews.com/cmes-takes-delivery-of-wind-assisted-methanol-dual-fuel-car-carrier/",
+   "published": "2026-12-30T11:00:55+00:00",
+   "summary": "Chinese shipowner China Merchants Energy Shipping (CMES) has taken delivery of CM Shang Hai, a wind-assisted vessel with a capacity of 7,800 car equivalent units (CEU). China Merchants Shipbuilding Industry Group built the ship at its Haimen base. CMES and China Classification Society, which surveyed it, described it as the world’s first wind-assisted methanol dual-fuel ...",
+   "source": "Hellenic Shipping News",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "China Closes Gap in LNG Carrier Orders as South Korea Faces Technology Royalty Burden",
+   "link": "https://www.hellenicshippingnews.com/china-closes-gap-in-lng-carrier-orders-as-south-korea-faces-technology-royalty-burden/",
+   "published": "2026-12-30T11:00:53+00:00",
+   "summary": "South Korea and China recorded 44 and 32 orders, respectively, for large liquefied natural gas (LNG) carriers through October this year. China, which won only three orders last year, increased its orders more than tenfold, closely trailing South Korea in the LNG carrier market—long considered the last bastion of pride for the Korean shipbuilding industry. ...",
+   "source": "Hellenic Shipping News",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "German shipbuilders warn of Asia’s growing dominance",
+   "link": "https://www.hellenicshippingnews.com/german-shipbuilders-warn-of-asias-growing-dominance/",
+   "published": "2026-12-30T11:00:51+00:00",
+   "summary": "The German shipbuilding industry has complained of distorted international competition and a lack of support from the German government. The complaint comes against the backdrop of industrial programmes to promote shipbuilding in countries such as Japan, India and the United States, alongside China. The balance of power is shifting further in Asia’s favour, the Hamburg-based ...",
+   "source": "Hellenic Shipping News",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Evergreen promotes company veteran to president",
+   "link": "https://splash247.com/evergreen-promotes-company-veteran-to-president/",
+   "published": "2026-12-30T11:00:00+00:00",
+   "summary": "Taiwanese liner giant Evergreen Marine has named company veteran Lin Wen-kuei as its next president, succeeding the retiring Wu Kuang-hui. Lin, currently chief executive vice president, will take over at the world’s seventh-largest containerline on February 1 next year, following board approval this week. He will also assume the role of company spokesman. Lin joined …",
+   "source": "Splash247",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "CDB Leasing puts GasLog LNG carrier up for auction",
+   "link": "https://splash247.com/cdb-leasing-puts-gaslog-lng-carrier-up-for-auction/",
+   "published": "2026-12-30T10:30:00+00:00",
+   "summary": "China Development Bank Financial Leasing is looking to offload an LNG carrier acquired from Peter Livanos-led GasLog nearly five years ago, with the ship heading for auction in January. The 2013-built GasLog Skagen has been put up for sale through the Guangzhou Shipping Exchange with a starting price of $97.33m. Bidding for the 155,000 cu …",
+   "source": "Splash247",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Geoquip's Converted Geotech Drilling Vessel Bound for Australia",
+   "link": "https://www.marinelink.com/news/geoquips-converted-geotech-drilling-545405",
+   "published": "2026-12-30T10:27:44+00:00",
+   "summary": "Geoquip Marine's geotechnical drilling vessel Geoquip Silvretta has completed its first project in the Asia-Pacific region and is preparing to begin a new offshore assignment in Australia in January 2027.The DP2 vessel, which relocated to the region following an announcement in July 2026…",
+   "source": "MarineLink",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "ACUA to Lead $1M UK Program to Equip USV with Counter-Drone Technology",
+   "link": "https://www.marinelink.com/news/acua-lead-m-uk-program-equip-usv-545403",
+   "published": "2026-12-30T10:15:37+00:00",
+   "summary": "British maritime technology company ACUA has secured a $1 million program to integrate electronic counter-drone technology onto its PIONEER uncrewed surface vessel (USV), aiming to protect offshore energy facilities, ports and other coastal…",
+   "source": "MarineLink",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Seatrium breaks into FLNG newbuild market with $2.3bn Mexican deal",
+   "link": "https://splash247.com/seatrium-breaks-into-flng-newbuild-market-with-2-3bn-mexican-deal/",
+   "published": "2026-12-30T10:08:00+00:00",
+   "summary": "Singapore’s Seatrium has secured its first floating LNG newbuilding contract, landing a deal worth more than S$3bn ($2.3bn) to build a pair of processing barges for Mexico’s Amigo LNG export project. The Singapore-listed yard group has been brought in by compatriot developer LNG Alliance through its subsidiary Amigo LNG Holdings to take over the engineering, …",
+   "source": "Splash247",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Russian LNG Tankers Pile Up Off Norway as Sanctions Threaten Moscow’s Arctic Gas Exports",
+   "link": "https://gcaptain.com/russian-lng-tankers-pile-up-off-norway-as-sanctions-threaten-moscows-arctic-gas-exports/",
+   "published": "2026-12-30T10:06:55+00:00",
+   "summary": "Russia's largest Arctic LNG project is showing early signs of disruption as a growing number of its specialized icebreaking tankers gather off Norway, just days before sweeping European Union and British restrictions take effect.",
+   "source": "gCaptain",
+   "kind": "market",
+   "nordic": true
+  },
+  {
+   "title": "Frontera, Excelerate Finalize FSRU Deal for Colombia LNG Project",
+   "link": "https://www.marinelink.com/news/frontera-excelerate-finalize-fsru-deal-545401",
+   "published": "2026-12-30T10:02:07+00:00",
+   "summary": "Canada's Frontera Energy has finalized agreements with Excelerate Energy to secure floating storage and regasification unit (FSRU) capacity for its Puerto Bahía LNG project in Cartagena, Colombia, with commercial operations targeted for February 2027.The arrangements…",
+   "source": "MarineLink",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Iraq Tests Hormuz Bypass With Second Oil Cargo Through Syria",
+   "link": "https://gcaptain.com/iraq-tests-hormuz-bypass-with-second-oil-cargo-through-syria/",
+   "published": "2026-12-30T09:59:04+00:00",
+   "summary": "Iraq has exported its second cargo of crude from Syria in the space of a few weeks, using an overland route to bypass the Persian Gulf, where regular attacks on vessels threaten a meaningful recovery in shipments from the region.",
+   "source": "gCaptain",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Houthis demand evacuation of Saudi Red Sea ports",
+   "link": "https://splash247.com/houthis-demand-evacuation-of-saudi-red-sea-ports/",
+   "published": "2026-12-30T09:44:25+00:00",
+   "summary": "Yemen’s Houthis have demanded the immediate evacuation of seven Saudi Arabian ports on the Red Sea, warning shipowners to cancel voyages to the kingdom’s western seaboard or risk having their vessels targeted. In a notice circulated to the shipping industry on Wednesday, the Houthi-run Humanitarian Operations Coordination Center (HOCC) warned that the ports would become …",
+   "source": "Splash247",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Shipping Corp of India locks in five-year boxship charter",
+   "link": "https://splash247.com/shipping-corp-of-india-locks-in-five-year-boxship-charter/",
+   "published": "2026-12-30T09:30:00+00:00",
+   "summary": "State-owned Shipping Corporation of India (SCI) has turned to the charter market to secure containership capacity amid a broader multibillion-dollar fleet expansion drive. The Mumbai-listed owner has fixed a 1,800 teu boxship on a time charter of around five years, with the vessel expected to join its fleet in the second half of 2027. The …",
+   "source": "Splash247",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Photos: Floating Crane Lifts Giant Tunnel Boring Machine From Baltic Seabed",
+   "link": "https://maritime-executive.com/article/floating-crane-lifts-97-tonne-tunnel-boring-machine-from-baltic-seabed",
+   "published": "2026-12-30T03:19:00+00:00",
+   "summary": "A floating crane has lifted a 97-tonne tunnel boring machine off the bottom of the Gulf of Gdansk, completing a key step in the construction of Poland...",
+   "source": "Maritime Executive",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Croatian Fast Ferry's First Mate Faces Charges After Deadly Collision",
+   "link": "https://maritime-executive.com/article/croatian-fast-ferry-s-first-mate-faces-charges-after-deadly-collision",
+   "published": "2026-12-30T01:55:00+00:00",
+   "summary": "The first officer of a Croatian ferry faces serious charges in connection with a collision that killed four people on a sailboat earlier this year. On...",
+   "source": "Maritime Executive",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Mexico’s LNG Project Moves Forward Awarding Seatrium Construction Contract",
+   "link": "https://maritime-executive.com/article/mexico-s-lng-project-moves-forward-awarding-seatrium-construction-contract",
+   "published": "2026-12-30T01:41:52+00:00",
+   "summary": "The large LNG project slated for Mexico’s Pacific Coast marked a key milestone as it awarded an engineering, procurement, construction, installation,...",
+   "source": "Maritime Executive",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Mexican Navy Seizes Cocaine Found Floating in the Pacific on Christmas Day",
+   "link": "https://maritime-executive.com/article/mexican-navy-seizes-cocaine-found-floating-in-the-pacific-on-christmas-day",
+   "published": "2026-12-30T01:09:54+00:00",
+   "summary": "The Mexican Navy believes it disrupted a cocaine smuggling operation, recovering approximately 1.2 tons of packaged cocaine found floating in the Paci...",
+   "source": "Maritime Executive",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Trump Administration Increasingly Invokes Shipping Security to Justify Cuba Strikes, but Where Was the Threat?",
+   "link": "https://gcaptain.com/trump-administration-increasingly-invokes-shipping-security-to-justify-cuba-strikes-but-where-was-the-threat/",
+   "published": "2026-12-29T23:55:41+00:00",
+   "summary": "The Trump administration is increasingly invoking the security of commercial shipping and U.S. energy exports to justify Monday’s military strikes against Cuba, raising questions about what threat the island actually...",
+   "source": "gCaptain",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "South Korea Approves Small Upgrade for Mideast Naval Mission, Angering Iran",
+   "link": "https://maritime-executive.com/article/south-korea-approves-small-upgrade-for-mideast-naval-mission-angering-iran",
+   "published": "2026-12-29T23:48:00+00:00",
+   "summary": "The South Korean parliament has approved a government motion to slightly expand the mandate of its forward-deployed naval operation in the Middle East...",
+   "source": "Maritime Executive",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Two LNG Tankers Divert Away From Florida Straits After U.S. Strikes on Cuba",
+   "link": "https://gcaptain.com/two-lng-tankers-divert-away-from-florida-straits-after-u-s-strikes-on-cuba/",
+   "published": "2026-12-29T20:36:10+00:00",
+   "summary": "Two LNG tankers have changed course away from the Florida Straits and towards the Yucatan Channel, ship tracking data showed on Tuesday, in a possible sign of rising concerns about maritime security in the region after US forces struck military facilities in Cuba early on Monday.",
+   "source": "gCaptain",
+   "kind": "market",
+   "nordic": false
+  },
+  {
    "title": "India Orders Auction of Abandoned Tanker After Rescue Months Ago",
    "link": "https://maritime-executive.com/article/india-orders-auction-of-abandoned-tanker-after-rescue-months-ago",
    "published": "2026-12-29T20:33:51+00:00",
    "summary": "Three months after the Indian Coast Guard responded to a distress call from a tanker and assisted it in entering India’s Paradip port, officials are n...",
    "source": "Maritime Executive",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Singapore’s Seatrium Bags Over $2.3 Billion Contract for Mexico LNG Project",
+   "link": "https://gcaptain.com/singapores-seatrium-bags-over-2-3-billion-contract-for-mexico-lng-project/",
+   "published": "2026-12-29T20:28:29+00:00",
+   "summary": "Seatrium said on Tuesday it had secured a contract worth more than S$3 billion ($2.31 billion) from LNG Alliance for engineering, procurement, construction, installation and commissioning (EPCIC) work on the Amigo LNG project in Mexico. Seatrium will carry out the EPCIC work for two newbuild process barges, which will form the core LNG production facility of the project in the Mexican state of Sonora. The offshore en",
+   "source": "gCaptain",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Drone Attack Kills Indian Seafarer in Strait of Hormuz",
+   "link": "https://gcaptain.com/drone-attack-kills-indian-seafarer-in-strait-of-hormuz/",
+   "published": "2026-12-29T20:23:25+00:00",
+   "summary": "A drone attack on an Antigua and Barbuda-flagged commercial vessel in the Strait of Hormuz killed an Indian seafarer, India said on Tuesday, as tensions continue to escalate in the Middle East.",
+   "source": "gCaptain",
    "kind": "market",
    "nordic": false
   },
@@ -11619,195 +11781,6 @@
    "published": "2026-11-30T13:36:40+00:00",
    "summary": "Italy's utility Enel has agreed to buy more liquefied natural gas (LNG) from US LNG exporter Cheniere.",
    "source": "LNG Prime",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Baltic Dry Index falls to 3079 down 58 points",
-   "link": "https://www.hellenicshippingnews.com/baltic-dry-index-falls-to-3079-down-58-points/",
-   "published": "2026-11-30T13:00:29+00:00",
-   "summary": "Today, Monday, November 30 2026, the Baltic Dry Index decreased by 58 points, reaching 3079 points. Baltic Dry Index is compiled by the London-based Baltic Exchange and covers prices for transported cargo such as coal, grain and iron ore. The index is based on a daily survey of agents all over the world. Baltic Dry ...",
-   "source": "Hellenic Shipping News",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Yang Ming sets sights on 24,000 teu club",
-   "link": "https://splash247.com/yang-ming-sets-sights-on-24000-teu-club/",
-   "published": "2026-11-30T12:46:49+00:00",
-   "summary": "Taiwanese liner Yang Ming is making its first move into the 24,000 teu containership segment, approving plans for six LNG dual-fuel newbuildings that would add 144,000 teu to its fleet. The Taipei-listed carrier said its board had signed off on the programme on Monday, clearing the way for management to begin tendering and negotiations with …",
-   "source": "Splash247",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Seamec awards fresh subsea work to Adsun",
-   "link": "https://splash247.com/seamec-awards-fresh-subsea-work-to-adsun/",
-   "published": "2026-11-30T12:00:00+00:00",
-   "summary": "Indian offshore services provider Seamec has awarded a contract to compatriot Adsun Offshore Diving Contractors for subsea work on an offshore pipeline replacement project. The agreement covers diving services aboard the Seamec Princess for state-owned Oil and Natural Gas Corporation’s (ONGC) Pipeline Replacement Project X (PRP-X). The contract, worth up to $3.96m, includes removing redundant …",
-   "source": "Splash247",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "MPA seeking proposals for phase two of its digital bunkering initiative",
-   "link": "https://ship.energy/information/mpa-seeking-proposals-for-phase-two-of-its-digital-bunkering-initiative/",
-   "published": "2026-11-30T11:52:57+00:00",
-   "summary": "The Maritime and Port Authority of Singapore (MPA) is asking bunker vessel operators and technology providers to trial solutions for the automated and secure capture and transmission of mass flow meter (MFM) data under ‘real-life’ bunkering conditions at the port. The call for proposals focuses on existing or sufficiently mature hardware and software solutions ready for onboard deployment and operational test-bedding",
-   "source": "Bunkerspot",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Russia Sets New Ambitious NSR Shipping Targets Despite Stagnant Traffic and Shipbuilding Delays",
-   "link": "https://gcaptain.com/russia-sets-new-ambitious-nsr-shipping-targets-despite-stagnant-traffic-and-shipbuilding-delays/",
-   "published": "2026-11-30T11:36:49+00:00",
-   "summary": "Russia has again set ambitious new cargo targets for the Northern Sea Route (NSR), aiming to increase annual shipments to as much as 150.6 million tonnes by 2035, despite years of stagnant traffic and persistent delays in building specialized Arctic vessels.",
-   "source": "gCaptain",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Trade at Rest: West Coast Rail Delays Hit Holiday Replenishment",
-   "link": "https://gcaptain.com/trade-at-rest-west-coast-rail-delays-hit-holiday-replenishment/",
-   "published": "2026-11-30T11:24:11+00:00",
-   "summary": "Delays on the rails at ports could affect the arrival of holiday replenishment goods, and pressure on intermodal, the movement of containers by rail, is mounting.",
-   "source": "gCaptain",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Taiwan Condemns Post-election Chinese Coast Guard Patrol",
-   "link": "https://gcaptain.com/taiwan-condemns-post-election-chinese-coast-guard-patrol/",
-   "published": "2026-11-30T11:10:42+00:00",
-   "summary": "Taiwan's government on Monday condemned China's latest coast guard patrol off the island's east coast as a violation of international law that would not shake Taipei's commitment to democracy despite coming shortly after key local elections.",
-   "source": "gCaptain",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Fradi succeeds von Hardenberg as InterManager president",
-   "link": "",
-   "published": "2026-11-30T11:06:54+00:00",
-   "summary": "Maryam Shipmanagement CEO takes the helm of the ship management association with seafarer safety, welfare and regulatory reform high on the agenda.",
-   "source": "Seatrade Maritime",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "LNG Shipping Softened Last Week",
-   "link": "https://www.hellenicshippingnews.com/lng-shipping-softened-last-week-2/",
-   "published": "2026-11-30T11:00:59+00:00",
-   "summary": "The LNG market softened further this week, with rates easing across all regions as hopes of a winter uplift continued to fade. The Atlantic remained particularly weak, with the arbitrage into Asia firmly closed and limited tonne-mile demand adding further pressure to freight. On the BLNG1 Gladstone–Tokyo route, rates declined $3,100 week-on-week to settle at ...",
-   "source": "Hellenic Shipping News",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "EU Tanker Sale and Resale Restrictions Clause 2026 available to support compliance in tanker sales",
-   "link": "https://www.hellenicshippingnews.com/eu-tanker-sale-and-resale-restrictions-clause-2026-available-to-support-compliance-in-tanker-sales/",
-   "published": "2026-11-30T11:00:57+00:00",
-   "summary": "The clause provides sellers with a contractual framework for obtaining information from buyers, restricting onward sales and transfers to Russia, and addressing breach. It is designed for use in tanker sale and purchase agreements alongside a general sanctions clause. The EU’s 20th Package of Sanctions against Russia introduced restrictions on the sale, transfer or export ...",
-   "source": "Hellenic Shipping News",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "How Smuggling Networks Use the Same Tactics as Sanctions Evaders",
-   "link": "https://www.hellenicshippingnews.com/how-smuggling-networks-use-the-same-tactics-as-sanctions-evaders-2/",
-   "published": "2026-11-30T11:00:55+00:00",
-   "summary": "The Same Techniques, Whatever the Cargo A tanker carrying sanctioned crude and a cargo ship carrying cocaine have different buyers and different destinations. In the middle of the voyage, they have the same problem. Neither can let anyone work out where the cargo came from. The techniques documented on both sides are the same. They ...",
-   "source": "Hellenic Shipping News",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Countdown to Athens – 3rd Ship Energy Efficiency Summit to Bring Together 40+ Maritime Industry Speakers",
-   "link": "https://www.hellenicshippingnews.com/countdown-to-athens-3rd-ship-energy-efficiency-summit-to-bring-together-40-maritime-industry-speakers/",
-   "published": "2026-11-30T11:00:54+00:00",
-   "summary": "The 3rd Ship Energy Efficiency Summit takes place next week, on 02-03 December 2026, at Grand Hyatt Athens, Greece, bringing together 200+ maritime professionals and 40+ industry speakers for two days of discussions on ship energy efficiency, decarbonisation and sustainable shipping. The confirmed speaker lineup features leading maritime professionals from across the industry, including: Soren ...",
-   "source": "Hellenic Shipping News",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Timor-Leste offshore oil project moves ahead with $583m investment",
-   "link": "https://splash247.com/timor-leste-offshore-oil-project-moves-ahead-with-583m-investment/",
-   "published": "2026-11-30T11:00:00+00:00",
-   "summary": "Australia’s Finder Energy and Timor-Leste’s national oil company, Timor GAP, have made the final investment decision on the $583m Kuda Tasi and Jahal (KTJ) offshore oil development. The investment decision comes following approval of the development work programme and budget by Timor-Leste’s petroleum regulator, the Autoridade Nacional do Petróleo (ANP). Finder operates the development with …",
-   "source": "Splash247",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "OceanSTAR Elite and Weihua strike FPSO hull deal",
-   "link": "https://splash247.com/oceanstar-elite-and-weihua-strike-fpso-hull-deal/",
-   "published": "2026-11-30T10:00:00+00:00",
-   "summary": "Singapore-based offshore engineering specialist OceanSTAR Elite has signed an agreement with China’s Weihua Group to build standardised floating production hulls. The agreement, signed at Jiangsu Weihua Marine Heavy Industry, covers the construction of hulls based on OceanSTAR’s OS ELITE-600 and OS ELITE-800 designs. OceanSTAR and Weihua aim to reduce construction and delivery times through serial …",
-   "source": "Splash247",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Capital Tankers snaps up 14 newbuilds in $1.6bn deal",
-   "link": "https://splash247.com/capital-tankers-snaps-up-14-newbuilds-in-1-6bn-deal/",
-   "published": "2026-11-30T09:35:38+00:00",
-   "summary": "Evangelos Marinakis-backed Capital Tankers has committed $1.61bn to acquire 14 tanker newbuildings from affiliated Capital Maritime & Trading, expanding its fleet to 47 ships in one of the biggest tanker transactions of the year. The Oslo-listed owner has exercised all 13 purchase options secured from its privately held sponsor, covering 11 VLCCs and two suezmaxes, …",
-   "source": "Splash247",
-   "kind": "market",
-   "nordic": true
-  },
-  {
-   "title": "Simandou sends first bulkers to Europe",
-   "link": "https://splash247.com/simandou-sends-first-bulkers-to-europe/",
-   "published": "2026-11-30T09:30:00+00:00",
-   "summary": "Guinea’s giant Simandou iron ore project has shipped its first cargoes to Europe, opening a new Atlantic trade after almost a year of exports exclusively to China. The Singapore-flagged, 82,050 dwt Tower Point (pictured) left Morebaya on November 23 carrying around 79,100 tonnes of iron ore sold by Rio Tinto-led joint venture SimFer, according to …",
-   "source": "Splash247",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "IMO Net Zero Framework headed for impasse at MEPC85",
-   "link": "",
-   "published": "2026-11-30T09:25:24+00:00",
-   "summary": "Last week’s Inter-Sessional Working Group meeting revealed deep divides and no mood from compromise from either side",
-   "source": "Seatrade Maritime",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Tanker and bulker markets log another firm week",
-   "link": "",
-   "published": "2026-11-30T08:36:46+00:00",
-   "summary": "VLCC owners are still enjoying a bull run but other sectors are also holding firm.",
-   "source": "Seatrade Maritime",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Report: Germany Warns Ukraine Not to Attack Russian Shipping in the Baltic",
-   "link": "https://maritime-executive.com/article/report-germany-warns-ukraine-not-to-attack-russian-shipping-in-the-baltic",
-   "published": "2026-11-30T04:35:00+00:00",
-   "summary": "The government of Germany has warned Ukraine that it does not want the war with Russia to spread to new regions, and wants Kyiv to rein in its growing...",
-   "source": "Maritime Executive",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Study: The World's Ice Will Keep Melting Even if We Reach Net Zero",
-   "link": "https://maritime-executive.com/article/the-world-s-ice-will-keep-melting-even-if-we-reach-net-zero",
-   "published": "2026-11-29T23:01:00+00:00",
-   "summary": "In 2015, the world agreed to work to hold climate change below 1.5°C. But that goal is no longer possible.Earth will pass 1.5°C by 2030. Some years ar...",
-   "source": "Maritime Executive",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Atlantic Tuna Commission Makes Some Progress in Enforcing Shark Finning Ban",
-   "link": "https://maritime-executive.com/article/atlantic-tuna-commission-makes-some-progress-in-enforcing-shark-finning-ban",
-   "published": "2026-11-29T21:04:00+00:00",
-   "summary": "The International Commission for the Conservation of Atlantic Tunas (ICCAT) has strengthened its rules against shark finning, clearing a conservation...",
-   "source": "Maritime Executive",
    "kind": "market",
    "nordic": false
   }
