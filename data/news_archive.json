@@ -607,6 +607,19 @@
    "nordic": true
   },
   {
+   "title": "NOTIFICATION OF MAJOR HOLDINGS",
+   "link": "https://newsweb.oslobors.no/message/689996",
+   "published": "2026-12-31T16:26:12+00:00",
+   "source": "Oslo Børs",
+   "ticker": "HSHP",
+   "company": "Himalaya Shipping Ltd",
+   "category": "Shareholding disclosure",
+   "kind": "company",
+   "routine": true,
+   "rank": 8,
+   "nordic": true
+  },
+  {
    "title": "The Goldman Sachs Group, Inc. Disclosure in HIMALAYA SHIPPING LTD",
    "link": "https://newsweb.oslobors.no/message/689887",
    "published": "2026-12-30T07:15:07+00:00",
@@ -935,6 +948,96 @@
    "published": "2027-03-16T15:00:00+00:00",
    "summary": "",
    "source": "Seatrade Maritime",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Ukraine Continues Efforts to Sell Ragtag Fleet of Seized Ships",
+   "link": "https://maritime-executive.com/article/ukraine-continues-efforts-to-sell-ragtag-fleet-of-seized-ships",
+   "published": "2026-12-31T19:50:30+00:00",
+   "summary": "Ukraine’s National Agency for Asset Recovery and Management (ARMA) has released a tender for an independent appraisal of one of the vessels the countr...",
+   "source": "Maritime Executive",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Port of Troon Set to Welcome More Cruise Ships in 2027",
+   "link": "https://maritime-executive.com/article/port-of-troon-set-to-welcome-more-cruise-ships-in-2027",
+   "published": "2026-12-31T19:49:00+00:00",
+   "summary": "Associated British Ports (ABP), the UK's largest port operator, is preparing to welcome an increased number of cruise ships to the Port of Troon in 20...",
+   "source": "Maritime Executive",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "TISG Asia Looks Beyond Its Bid for The Italian Sea Group",
+   "link": "https://maritime-executive.com/article/tisg-asia-looks-beyond-its-bid-for-the-italian-sea-group",
+   "published": "2026-12-31T19:48:00+00:00",
+   "summary": "TISG Asia Investment Holding Limited (\"TISG Asia\") reflects on its six-month involvement in the proposed acquisition of The Italian Sea Group S.p.A.,...",
+   "source": "Maritime Executive",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Navicork Launches FD02, a Peel-and-Stick Cork Decking for Boat Builders",
+   "link": "https://maritime-executive.com/article/navicork-launches-fd02-a-peel-and-stick-cork-decking-for-boat-builders",
+   "published": "2026-12-31T19:45:00+00:00",
+   "summary": "Navicork, the marine brand of Amorim Cork Solutions, has launched FD02, a cork composite decking supplied with the adhesive already integrated. Instal...",
+   "source": "Maritime Executive",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Spanish Authorities Seize Cocaine Hidden in Banana Boxes at Málaga Port",
+   "link": "https://maritime-executive.com/article/spanish-authorities-seize-cocaine-hidden-in-banana-boxes-at-malaga-port",
+   "published": "2026-12-31T19:44:00+00:00",
+   "summary": "Authorities in Spain are intensifying the fight against narcotics originating from Latin America after seizing over a ton of cocaine that was conceale...",
+   "source": "Maritime Executive",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Trump Imposes 15% Tariff on Refined Copper Imports Starting January 1",
+   "link": "https://www.marinelink.com/news/trump-imposes-tariff-refined-copper-545441",
+   "published": "2026-12-31T17:22:47+00:00",
+   "summary": "US President Donald Trump imposed a 15% tariff on refined copper imports from January 1, a move that sent global prices surging and is likely to deepen shortages in China and other markets as the metal piles up in the United States.The levies…",
+   "source": "MarineLink",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Oil Prices Jump 7% as Trump Considers Additional Strikes on Iran",
+   "link": "https://www.marinelink.com/news/oil-prices-jump-trump-considers-545439",
+   "published": "2026-12-31T17:19:26+00:00",
+   "summary": "Oil prices rose nearly 7% on Thursday after US President Donald Trump's top security officials met to discuss next steps in the Iran war, adding to upward pressure on prices following Houthi strikes on Saudi Arabia.Brent crude futures rose $5.63, or 6.69%, to $89.96 a barrel by 11:39 a.m.",
+   "source": "MarineLink",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Houthis Lay Naval Mines in Southern Red Sea",
+   "link": "https://www.marinelink.com/news/houthis-lay-naval-mines-southern-red-sea-545438",
+   "published": "2026-12-31T17:17:42+00:00",
+   "summary": "Yemen's Houthis have begun deploying drifting naval mines in the southern Red Sea, threatening commercial shipping and global supply chains, the Saudi-led coalition said on Thursday.The coalition fighting the Iran-aligned Houthis in Yemen said in a statement that its naval forces had detected and re",
+   "source": "MarineLink",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Redeploy or Retire? Inside the Ageing Floating Production Fleet",
+   "link": "https://www.marinelink.com/news/redeploy-retire-inside-ageing-floating-545437",
+   "published": "2026-12-31T13:40:07+00:00",
+   "summary": "Intelatus Global Partners identifies 460 installed units worldwide, 246 planned or on order, and another five available . Among these 711 units, 584 have a recorded construction type: 250 are classified as conversions (42.8%), and 334 fall into the newbuilt category (57.2%)…",
+   "source": "MarineLink",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Arctic LNG Tanker Heads to Africa for Unprecedented Cargo Transfer Hours Before EU Ban",
+   "link": "https://gcaptain.com/arctic-lng-tanker-heads-to-africa-for-unprecedented-cargo-transfer-hours-before-eu-ban/",
+   "published": "2026-12-31T13:09:26+00:00",
+   "summary": "A Russian Arctic icebreaking LNG tanker is preparing for an apparent ship-to-ship cargo transfer off the coast of Morocco, opening a potential new chapter in Moscow’s global liquefied natural gas trade just hours before a European Union import ban takes full effect.",
+   "source": "gCaptain",
    "kind": "market",
    "nordic": false
   },
@@ -11510,159 +11613,6 @@
    "published": "2026-12-01T21:11:08+00:00",
    "summary": "The European Union has expanded its crackdown on Russia’s shadow fleet into the Indian Ocean, with naval forces assigned to Operation ATALANTA conducting their first-ever boarding of a suspected shadow...",
    "source": "gCaptain",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Report: Zombie Tankers Are Avoiding Detection in Port State Inspections",
-   "link": "https://maritime-executive.com/article/report-zombie-tankers-are-avoiding-detection-in-port-state-inspections",
-   "published": "2026-12-01T20:14:00+00:00",
-   "summary": "The problem of “zombie” tankers assuming the identity of scrapped vessels to circumvent sanctions has long been known in the shipping industry, but a...",
-   "source": "Maritime Executive",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "IMO Carbon-Pricing Deal Appears Headed for Another Delay",
-   "link": "https://gcaptain.com/imo-carbon-pricing-deal-appears-headed-for-another-delay/",
-   "published": "2026-12-01T19:12:32+00:00",
-   "summary": "Hopes for a breakthrough in the International Maritime Organization’s long-running negotiations over global shipping emissions appear to be fading, with governments still divided over carbon pricing and parts of the...",
-   "source": "gCaptain",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "UK P&I Club and TT Club Merger Clears Final Regulatory Hurdle",
-   "link": "https://gcaptain.com/uk-pi-club-and-tt-club-merger-clears-final-regulatory-hurdle/",
-   "published": "2026-12-01T18:59:03+00:00",
-   "summary": "The UK P&I Club and TT Club have secured all necessary regulatory approvals for their planned merger, clearing the way for the creation of a new insurance group spanning the...",
-   "source": "gCaptain",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Capsized Tanker Carrying 7,000 Tonnes of Diesel Nears Spanish Port Under Tow",
-   "link": "https://gcaptain.com/capsized-tanker-carrying-7000-tonnes-of-diesel-nears-spanish-port-under-tow/",
-   "published": "2026-12-01T18:53:42+00:00",
-   "summary": "Spanish maritime authorities are preparing for the arrival of a capsized tanker carrying approximately 7,000 metric tons of diesel fuel at the port of Cartagena, nearly a week after the...",
-   "source": "gCaptain",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Russian Diesel Tanker Drifts Away From US East Coast",
-   "link": "https://www.marinelink.com/news/russian-diesel-tanker-drifts-away-us-east-544652",
-   "published": "2026-12-01T18:44:32+00:00",
-   "summary": "The Agioi Fanendes tanker carrying Russian diesel has moved away after drifting off the US coast from November 9, although its new destination remains unclear, LSEG shipping data showed on Tuesday.The medium-sized tanker was loaded with about 40,000 tons of diesel in the Russian port of Primorsk on",
-   "source": "MarineLink",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Western Allies Consider More Ship Boardings to Disrupt Russian Shadow Fleet",
-   "link": "https://www.marinelink.com/news/western-allies-consider-ship-boardings-544650",
-   "published": "2026-12-01T18:42:51+00:00",
-   "summary": "Western allies will consider stepping up boarding operations and inspections at sea to disrupt Russia's \"shadow fleet\" of oil tankers, according to a note prepared for a ministerial meeting on Friday, a move that could increase tensions with…",
-   "source": "MarineLink",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Seaspan Shipyards Acquires Ontario Shipyards to Expand in Great Lakes",
-   "link": "https://maritime-executive.com/article/seaspan-shipyards-acquires-ontario-shipyards-to-expand-in-great-lakes",
-   "published": "2026-12-01T18:41:41+00:00",
-   "summary": "Canada’s Seaspan Shipyards, based in British Columbia, Canada, announced the acquisition of Ontario Shipyards. According to the company, it will stren...",
-   "source": "Maritime Executive",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Quadrise now pursuing Q1 2027 start date for Belgian bioMSAR commercial trials",
-   "link": "https://ship.energy/energy/quadrise-now-pursuing-q1-2027-start-date-for-belgian-biomsar-commercial-trials/",
-   "published": "2026-12-01T17:32:35+00:00",
-   "summary": "Emulsion fuels producer Quadrise says that preparations for the much-delayed trials with shipowners MSC and Cargill are ‘substantially complete’ on its side, with bilateral agreements now waiting on the finalisation of bunker barge arrangements and glycerine pricing before signature. As previously reported by ship.energy, in August 2025, Quadrise acknowledged that progress on signing the bilateral agreements on full-",
-   "source": "Bunkerspot",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "‘World’s first’ diesel-to-electric CTV retrofit set for offshore ops",
-   "link": "https://ship.energy/technology/worlds-first-diesel-to-electric-ctv-retrofit-set-for-offshore-ops/",
-   "published": "2026-12-01T17:16:02+00:00",
-   "summary": "A crew transfer vessel (CTV) that is said to be the first to be retrofitted from diesel to electric propulsion is now ready to begin operations after completing sea trials. As previously reported by ship.energy, Tidal Transit’s 20-metre-long Ginny Louise, now known as e-Ginny, has been equipped with four Volvo Penta IPS propulsion units, paired with electric motors and Corvus Energy batteries. Led by Tidal Transit, t",
-   "source": "Bunkerspot",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "MRFF: Geopolitical events raising questions over fuel quality as well as price",
-   "link": "https://ship.energy/energy/mrff-geopolitical-events-raising-questions-over-fuel-quality-as-well-as-price/",
-   "published": "2026-12-01T17:14:11+00:00",
-   "summary": "Conflicts in Europe and the Middle East are sending the price of marine fuels north which in turn is driving an increase in bunker quality-related issues, fuel experts observed at the inaugural Maritime Risk & Resilience Forum in London. The remarks were made during a panel session at the ship.energy-organised event, which was held at the offices of law firm Watson Farley & Williams last week. Asked by moderator Anth",
-   "source": "Bunkerspot",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Norwegian ammonia bunkering network takes shape with triple order",
-   "link": "https://splash247.com/norwegian-ammonia-bunkering-network-takes-shape-with-triple-order/",
-   "published": "2026-12-01T17:08:57+00:00",
-   "summary": "Norway’s Azane Infrastructure has struck a deal worth more than $35m with China’s Shandong Xinneng Shipbuilding for the construction of three dedicated ammonia fuel bunkering barges. The 2,000 cu m units are scheduled for delivery in the second half of 2028 and will be stationed at Florø, Stavanger and Mongstad, forming the backbone of Norway’s …",
-   "source": "Splash247",
-   "kind": "market",
-   "nordic": true
-  },
-  {
-   "title": "Pyxis buys out boss’s kamsarmax stake in $6.7m deal",
-   "link": "https://splash247.com/pyxis-buys-out-bosss-kamsarmax-stake-in-6-7m-deal/",
-   "published": "2026-12-01T16:58:25+00:00",
-   "summary": "Greek shipowner Pyxis Tankers is moving to take full ownership of its dry bulk fleet after striking another deal with a company affiliated with its chairman and chief executive, Eddie Valentis. The Nasdaq-listed company has agreed to acquire the remaining 40% stake in the joint venture owning the 2015-built, 82,099 dwt kamsarmax Konkar Venture for …",
-   "source": "Splash247",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "IMO delays NZF decision again",
-   "link": "",
-   "published": "2026-12-01T16:51:09+00:00",
-   "summary": "Intrigue at the IMO as the Marine Environment Protection Committee (MEPC) delays discussion on Net Zero Framework (NZF).",
-   "source": "Seatrade Maritime",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Transocean completes landmark $5.8bn Valaris deal",
-   "link": "https://splash247.com/transocean-completes-landmark-5-8bn-valaris-deal/",
-   "published": "2026-12-01T16:50:16+00:00",
-   "summary": "Transocean has completed its takeover of rival offshore driller Valaris, creating a $16.5bn drilling heavyweight with a fleet of 68 rigs and a contract backlog of $12.7bn. The all-stock deal, valued at $5.8bn when announced in February, closed on Tuesday following shareholder approval last week and the subsequent green light from Bermuda’s Supreme Court. The …",
-   "source": "Splash247",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "MEPC 85: Renewable marine fuel producers are ready and just ‘waiting for a robust demand signal’, says MI",
-   "link": "https://ship.energy/energy/mepc-85-renewable-marine-fuel-producers-are-ready-and-just-waiting-for-a-robust-demand-signal-says-mi/",
-   "published": "2026-12-01T14:33:48+00:00",
-   "summary": "As the MEPC 85 deliberations continue at the IMO HQ this week, Felicia Mester, Managing Director for Europe and IMO, MI – The Global Methanol Alliance, tells ship.energy that: ‘Fuel producers are ready to take final investment decisions on numerous projects and are waiting for a robust demand signal.’ In an email sent to ship.energy today (1 December), Mester maintained that: ‘A common landing zone on the mid-term me",
-   "source": "Bunkerspot",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "DNV’s Insight: 79 Alternative-Fueled Vessels Added to November Orderbook",
-   "link": "https://www.marinelink.com/news/dnvs-insight-alternativefueled-vessels-544639",
-   "published": "2026-12-01T14:10:13+00:00",
-   "summary": "Orders for alternative-fueled vessel reached a two-year monthly high in November, with 79 new vessels added to the orderbook, according to the latest data from DNV’s Alternative Fuels Insight (AFI) platform.LNG dominated, accounting for 66 of the month’s orders.",
-   "source": "MarineLink",
-   "kind": "market",
-   "nordic": true
-  },
-  {
-   "title": "Accurate Launches AI Co-Pilot to Help Ships Avoid Collisions",
-   "link": "https://www.marinelink.com/news/accurate-launches-ai-copilot-help-ships-544636",
-   "published": "2026-12-01T13:52:10+00:00",
-   "summary": "Indian marine automation specialist Accurate Industrial Controls has launched Drishtipatha, an artificial intelligence-powered navigation assistance system designed to help ship crews identify collision risks without handing over control of steering or propulsion.The radar-based system…",
-   "source": "MarineLink",
    "kind": "market",
    "nordic": false
   }
