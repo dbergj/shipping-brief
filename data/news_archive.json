@@ -439,18 +439,6 @@
    "nordic": true
   },
   {
-   "title": "Scorpio Tankers Inc. Announces Updates on Fourth Quarter 2026 TCE Rates",
-   "summary": "MONACO, December 2, 2026 (GLOBE NEWSWIRE) — Scorpio Tankers Inc. (NYSE:STNG) (“Scorpio Tankers,” or the “Company”) announced today an update on its fourth quarter of 2026 average daily Time Charter Equivalent (“TCE”) rates.",
-   "link": "https://www.sec.gov/Archives/edgar/data/1483934/000162828026076750/stng6k-12022026.htm",
-   "published": "2026-12-02T12:00:00+00:00",
-   "source": "SEC EDGAR",
-   "ticker": "STNG",
-   "company": "Scorpio Tankers",
-   "category": "6-K",
-   "kind": "company",
-   "rank": 2
-  },
-  {
    "title": "Höegh Autoliners ASA: Mandatory notification of transaction by primary insider",
    "link": "https://newsweb.oslobors.no/message/689965",
    "published": "2026-12-31T08:03:50+00:00",
@@ -917,19 +905,6 @@
    "routine": true,
    "rank": 8,
    "nordic": true
-  },
-  {
-   "title": "NOTIFICATION OF MAJOR HOLDINGS",
-   "link": "https://newsweb.oslobors.no/message/687968",
-   "published": "2026-12-02T07:27:38+00:00",
-   "source": "Oslo Børs",
-   "ticker": "HSHP",
-   "company": "Himalaya Shipping Ltd",
-   "category": "Shareholding disclosure",
-   "kind": "company",
-   "routine": true,
-   "rank": 8,
-   "nordic": true
   }
  ],
  "market": [
@@ -948,6 +923,51 @@
    "published": "2027-03-16T15:00:00+00:00",
    "summary": "",
    "source": "Seatrade Maritime",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "RINA Welcomes Permira and CDP Equity as New Strategic Partners",
+   "link": "https://maritime-executive.com/article/rina-welcomes-permira-and-cdp-equity-as-new-strategic-partners",
+   "published": "2027-01-01T03:26:00+00:00",
+   "summary": "RINA, a global inspection, certification and consulting engineering multinational group, has announced that funds advised by global investment firm Pe...",
+   "source": "Maritime Executive",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Saudi Forces Accuse Houthis of Setting Mines Adrift in Red Sea",
+   "link": "https://maritime-executive.com/article/saudi-forces-accuse-houthis-of-setting-mines-adrift-in-red-sea",
+   "published": "2027-01-01T01:15:00+00:00",
+   "summary": "Amidst a long exchange of strikes between Saudi and Houthi forces across the northern border of Yemen, the Saudi-led coalition claimed Thursday that H...",
+   "source": "Maritime Executive",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "COSCO Makes Final $1B Addition to Already Record Containership Orderbook",
+   "link": "https://maritime-executive.com/article/cosco-makes-final-1b-addition-to-already-record-containership-orderbook",
+   "published": "2026-12-31T22:49:08+00:00",
+   "summary": "On the next-to-last day of the year, COSCO Shipping announced it has placed yet another order for containerships, adding to the sector’s already recor...",
+   "source": "Maritime Executive",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Historic Great Lakes Steamer Needs to Find a New Berth",
+   "link": "https://maritime-executive.com/article/historic-great-lakes-steamer-needs-to-find-a-new-berth",
+   "published": "2026-12-31T21:50:50+00:00",
+   "summary": "One of the Great Lakes’ most famous vessels is facing an uncertain future after the owner of the berth where she has been since 1979 asked the non-pro...",
+   "source": "Maritime Executive",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Suez Canal to Increase Transit Surcharges in 2027 as Ship Volumes Rise",
+   "link": "https://maritime-executive.com/article/suez-canal-to-increase-transit-surcharges-in-2027-as-ship-volumes-rise",
+   "published": "2026-12-31T21:21:39+00:00",
+   "summary": "After three years of challenging operations as carriers diverted due to security concerns, the Suez Canal Authority announced increases in the surchar...",
+   "source": "Maritime Executive",
    "kind": "market",
    "nordic": false
   },
@@ -11145,474 +11165,6 @@
    "published": "2026-12-02T14:20:05+00:00",
    "summary": "The United Kingdom Maritime Trade Operations (UKMTO) Center said it received a report of an incident involving an LNG carrier struck by an unknown projectile whilst transiting outbound the Strait of Hormuz.",
    "source": "LNG Prime",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Port state detentions rise in Q3: ABS report",
-   "link": "",
-   "published": "2026-12-02T13:39:33+00:00",
-   "summary": "Classification society’s data shows China and Tokyo MoU remaining focal points with ongoing scrutiny of fire safety",
-   "source": "Seatrade Maritime",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Norwegian offshore supply base workers end two-week dispute",
-   "link": "https://splash247.com/norwegian-offshore-supply-base-workers-end-two-week-dispute/",
-   "published": "2026-12-02T13:00:00+00:00",
-   "summary": "Workers at Norwegian offshore logistics hub Coast Center Base (CCB) in Ågotnes have reached a wage agreement with management, ending a work-to-rule slowdown that disrupted operations for more than two weeks. Trade union Styrke said its local branch secured a new wage settlement and improved on-call working arrangements after negotiating with the company. The industrial …",
-   "source": "Splash247",
-   "kind": "market",
-   "nordic": true
-  },
-  {
-   "title": "Fleetzero, AET Unveil Record-Range Hybrid-Electric Offshore Vessel",
-   "link": "https://www.marinelink.com/news/fleetzero-aet-unveil-recordrange-544722",
-   "published": "2026-12-02T12:51:29+00:00",
-   "summary": "Fleetzero and AET have unveiled a retrofitted offshore support vessel with an estimated all-electric range of 500 nautical miles and a hybrid range of 13,500 nautical miles, describing it as the world's longest-range plug-in hybrid-electric…",
-   "source": "MarineLink",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Aesen Adds Fuel-Saving Hybrid Vessel to Offshore Crew Boat Fleet",
-   "link": "https://www.marinelink.com/news/aesen-adds-fuelsaving-hybrid-vessel-544719",
-   "published": "2026-12-02T12:33:01+00:00",
-   "summary": "Aesen Group has added a new 42-metre hybrid propulsion crew boat to its offshore fleet, with the vessel expected to consume 30–40% less fuel than conventionally powered crew boats operating under comparable conditions.The vessel, Aesen 116H…",
-   "source": "MarineLink",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "DEME Starts Cable Laying Ops at OranjeWind Offshore Wind Farm",
-   "link": "https://www.marinelink.com/news/deme-starts-cable-laying-ops-oranjewind-544717",
-   "published": "2026-12-02T12:04:05+00:00",
-   "summary": "DEME has started installing approximately 115 kilometres of inter-array cables at the OranjeWind offshore wind farm in the Dutch North Sea, using its specialized cable laying vessel (CLV) Viking Neptun.The cables, manufactured by TKF and shipped from Eemshaven to the offshore site…",
-   "source": "MarineLink",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "NextGeo bags $54m offshore survey deal in Mediterranean",
-   "link": "https://splash247.com/nextgeo-bags-54m-offshore-survey-deal-in-mediterranean/",
-   "published": "2026-12-02T12:00:00+00:00",
-   "summary": "Italian offshore survey specialist Next Geosolutions has secured a contract worth approximately €50m ($54.3m) for a major subsea electricity interconnection project in the Eastern Mediterranean. The contract, awarded by an unnamed international power infrastructure operator, covers geophysical and geotechnical surveys, unexploded ordnance investigations and surveys of crossing points along the proposed cable route. T",
-   "source": "Splash247",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Rem Offshore Takes Delivery of Third Vard-Built CSOV",
-   "link": "https://www.marinelink.com/news/rem-offshore-takes-delivery-third-544710",
-   "published": "2026-12-02T11:11:20+00:00",
-   "summary": "Vard has delivered a new commissioning service operation vessel (CSOV) to Rem Offshore from its Vard Vung Tau shipyard in Vietnam, completing the third vessel of its kind built for the offshore vessel owner ahead of the contractual delivery date.The vessel…",
-   "source": "MarineLink",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Port of Québec’s shore power project receives C$3 million in City funding",
-   "link": "https://ship.energy/technology/port-of-quebecs-shore-power-project-receives-c3-million-in-city-funding/",
-   "published": "2026-12-02T11:10:26+00:00",
-   "summary": "Canada’s Port of Québec has welcomed the City of Québec’s financial support for its Wharf 30 shore power project. ‘The City’s [C]$3M investment is the final funding needed for this promising project,’ the Port of Québec said in a statement issued yesterday (1 December). As previously reported by ship.energy, the Wharf 30 project is anticipated to cost a total of C$23 million. In addition to the City of Québec’s fundi",
-   "source": "Bunkerspot",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Corvus Energy upgrades battery system on TESO hybrid ferry",
-   "link": "https://ship.energy/information/corvus-energy-upgrades-battery-system-on-teso-hybrid-ferry/",
-   "published": "2026-12-02T11:02:43+00:00",
-   "summary": "Corvus Energy has delivered a battery system upgrade for the hybrid vessel Texelstroom operated by the Netherlands-based ferry company TESO. In a statement issued this week, Corvus Energy said that original 1,638 kWh battery system, which had been in operation since the vessel entered service a decade ago, has been replaced with higher capacity, more compact 1,808 kWh system. Koen Boerdijk, VP Sales at Corvus Energy,",
-   "source": "Bunkerspot",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Strait of Hormuz Crisis",
-   "link": "https://www.hellenicshippingnews.com/strait-of-hormuz-crisis/",
-   "published": "2026-12-02T11:00:59+00:00",
-   "summary": "Key takeaways • The strait is open but with restrictions, running on approved routes, naval escorts and selective exemptions. This has disrupted traffic and freedom of movement and raised costs. Movement is currently at roughly a third of pre-war levels. • Security incidents are affecting pricing rather than volume. Brent dipped below USD 90 in ...",
-   "source": "Hellenic Shipping News",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Baltic Dry Falls for 2nd Session",
-   "link": "https://www.hellenicshippingnews.com/baltic-dry-falls-for-2nd-session/",
-   "published": "2026-12-02T11:00:57+00:00",
-   "summary": "The Baltic Dry Index fell by 1% to 3,049 on December 1, 2026, hitting its lowest level since November 23 as weaker Capesize rates weighed on the headline gauge. The Capesize index dropped 2.2% (104 points) to 4,742, its lowest since November 20, with average daily earnings sliding $939 to $39,509. Iron ore futures moved ...",
-   "source": "Hellenic Shipping News",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Rhine water levels drop again after brief relief",
-   "link": "https://www.hellenicshippingnews.com/rhine-water-levels-drop-again-after-brief-relief/",
-   "published": "2026-12-02T11:00:55+00:00",
-   "summary": "Water levels on the Rhine fell below 140 centimeters Nov. 30 and are forecast to pass the transport obligation threshold in the next week, providing only short-term relief to market participants after months of suppressed barge transportation. Levels at Kaub, the shallowest part of the Middle Rhine, stood at 136 cm as of the evening ...",
-   "source": "Hellenic Shipping News",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "How the Shadow Fleet Exploits AIS",
-   "link": "https://www.hellenicshippingnews.com/how-the-shadow-fleet-exploits-ais/",
-   "published": "2026-12-02T11:00:53+00:00",
-   "summary": "The Shadow Fleet Was Designed Around a Known Architecture AIS was built for collision avoidance between cooperating vessels. It works because ships broadcast their position, identity, and destination honestly, and because other ships and shore stations receive those broadcasts and act on them. Nothing about that design is defective. It is doing what it was ...",
-   "source": "Hellenic Shipping News",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Hong Kong well-placed to power APEC shipping sector’s growth",
-   "link": "https://www.hellenicshippingnews.com/hong-kong-well-placed-to-power-apec-shipping-sectors-growth/",
-   "published": "2026-12-02T11:00:51+00:00",
-   "summary": "With the global trade landscape growing more diversified and complex, Hong Kong is well positioned to leverage its strengths in maritime services, financing and a broad range of professional services to support development of the regional shipping sector, enhance supply-chain resilience, and forge coordination across the Asia-Pacific region, industry experts said. “For Hong Kong, the ...",
-   "source": "Hellenic Shipping News",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Norway looks to expand walk-to-work operations on offshore platforms",
-   "link": "https://splash247.com/norway-looks-to-expand-walk-to-work-operations-on-offshore-platforms/",
-   "published": "2026-12-02T11:00:00+00:00",
-   "summary": "Norway is looking to expand the use of walk-to-work vessels on its continental shelf, a move that could open a significant new market for offshore support vessel owners. The country’s authorities are looking to use walk-to-work solutions at permanently manned offshore oil and gas installations. The proposed regulatory changes would address Norway’s Framework Regulations, which …",
-   "source": "Splash247",
-   "kind": "market",
-   "nordic": true
-  },
-  {
-   "title": "TNPA agreements kickstart ambitious Richards Bay liquid bulk terminal projects",
-   "link": "https://ship.energy/energy/tnpa-agreements-kickstart-ambitious-richards-bay-liquid-bulk-terminal-projects/",
-   "published": "2026-12-02T10:49:36+00:00",
-   "summary": "South Africa’s Transnet National Ports Authority (TNPA) has announced five liquid bulk terminal operator agreements which could generate up to £750 million (R17 billion) of capital investment in the South Dunes Precinct at the Port of Richards Bay. The Precinct is a designated area earmarked for the phased development of liquid bulk, gas and future energy infrastructure. The development of the site is expected to sig",
-   "source": "Bunkerspot",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "USCMI launches maritime nuclear projects",
-   "link": "https://ship.energy/energy/uscmi-launches-maritime-nuclear-projects/",
-   "published": "2026-12-02T10:39:58+00:00",
-   "summary": "The US Center for Maritime Innovation (USCMI) has launched three new projects examining the potential use of nuclear energy for maritime applications, and one looking at how information sharing systems can improve port efficiency. In a statement issued yesterday (1 December), the American Bureau of Shipping (ABS) – which is the Secretariat operating the USCMI under a cooperative agreement with the US Maritime Adminis",
-   "source": "Bunkerspot",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Botas, Mercuria seal LNG carrier charter deal",
-   "link": "https://lngprime.com/asia/botas-mercuria-seal-lng-carrier-charter-deal/200950/",
-   "published": "2026-12-02T10:28:32+00:00",
-   "summary": "Turkiye’s state-owned natural gas and LNG firm Botas has signed a charter agreement for one LNG carrier with Switzerland-based energy trader Mercuria.",
-   "source": "LNG Prime",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Allseas Completes Deepwater Work for Philippines' Malampaya Gas Project",
-   "link": "https://www.marinelink.com/news/allseas-completes-deepwater-work-544706",
-   "published": "2026-12-02T10:19:17+00:00",
-   "summary": "Allseas has completed offshore installation work for the Malampaya Phase 4 gas development offshore Palawan in the Philippines, delivering subsea infrastructure connecting two new wells to the existing production system ahead of a planned first…",
-   "source": "MarineLink",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Australian watchdog approves Saipem–Subsea 7 megamerger",
-   "link": "https://splash247.com/australian-watchdog-approves-saipem-subsea-7-megamerger/",
-   "published": "2026-12-02T10:00:00+00:00",
-   "summary": "Australia’s competition regulator has approved the proposed merger between Italian offshore engineering giant Saipem and offshore engineering and construction contractor Subsea 7 following an in-depth investigation. The Australian Competition and Consumer Commission (ACCC) launched a second-phase review in July over concerns that the combination could reduce competition in the Australian market for SURF services. The",
-   "source": "Splash247",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Cargo Ship Capsizes and Sinks Near Iranian Caspian Sea Port",
-   "link": "https://www.marinelink.com/news/cargo-ship-capsizes-sinks-near-iranian-544704",
-   "published": "2026-12-02T09:53:19+00:00",
-   "summary": "A cargo ship carrying 2,800 metric tons of imported Russian corn sank early on Wednesday at the anchorage of Iran's northern port of Anzali, with 15 crew members initially reported missing, Iran's semi-official Fars news agency reported.The vessel…",
-   "source": "MarineLink",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Sanctioned LNG Carrier Calls at Norway, Raising Questions Over Norwegian Support for Russian Gas Operations",
-   "link": "https://gcaptain.com/sanctioned-lng-carrier-calls-at-norway-raising-questions-over-norwegian-support-for-russian-gas-operations/",
-   "published": "2026-12-02T09:43:09+00:00",
-   "summary": "The sanctioned LNG carrier Melicertes, formerly known as North Moon, received assistance from Norwegian port authorities for a crew exchange off the Arctic port of Vardø on Tuesday, raising fresh questions about Norway's continued provision of maritime services to vessels supporting Russia's LNG exports.",
-   "source": "gCaptain",
-   "kind": "market",
-   "nordic": true
-  },
-  {
-   "title": "Cheniere gets DOE OK to boost Corpus Christi LNG exports",
-   "link": "https://lngprime.com/americas/cheniere-gets-doe-ok-to-boost-corpus-christi-lng-exports/200925/",
-   "published": "2026-12-02T09:40:20+00:00",
-   "summary": "The US Department of Energy (DOE) authorized an increase in exports at Cheniere’s Corpus Christi liquefaction and export facility in Texas.",
-   "source": "LNG Prime",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Shell wraps up 5000th LNG bunkering op",
-   "link": "https://lngprime.com/asia/shell-wraps-up-5000th-lng-bunkering-op/200940/",
-   "published": "2026-12-02T09:38:34+00:00",
-   "summary": "A unit of UK-based LNG giant Shell has completed its 5,000th LNG bunkering operation since 2018.",
-   "source": "LNG Prime",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Iran War to Create Lasting Risk Premium for LNG Flow, Vitol Says",
-   "link": "https://gcaptain.com/iran-war-to-create-lasting-risk-premium-for-lng-flow-vitol-says/",
-   "published": "2026-12-02T09:31:00+00:00",
-   "summary": "Liquefied natural gas buyers will likely face a lasting supply risk premium on prices, potentially reshaping future contracts as the war in the Middle East continues to disrupt global flows of the fuel, according to Vitol Group.",
-   "source": "gCaptain",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Iran Says Tanker Catches Fire After Hitting Sea Mine in Strait of Hormuz",
-   "link": "https://gcaptain.com/iran-says-tanker-catches-fire-after-hitting-sea-mine-in-strait-of-hormuz/",
-   "published": "2026-12-02T09:30:00+00:00",
-   "summary": "A tanker caught fire early on Wednesday after striking a sea mine in the eastern Strait of Hormuz, having entered a prohibited area with its identification and navigation systems switched off, Iran's navy said, according to state media.",
-   "source": "gCaptain",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Two Oil Tankers Hit Sea Mines in Hormuz, Iran Says",
-   "link": "https://www.marinelink.com/news/two-oil-tankers-hit-sea-mines-hormuz-iran-544701",
-   "published": "2026-12-02T09:17:09+00:00",
-   "summary": "Two oil tankers exploded and caught fire after striking sea mines in the Strait of Hormuz on Tuesday night, one near Oman's port of Khasab and the other in the eastern part of the waterway, Iran's Revolutionary Guards navy said.Wednesday's statement followed an announcement by the Guards that three",
-   "source": "MarineLink",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Europe opens new front in shadow fleet crackdown",
-   "link": "https://splash247.com/europe-opens-new-front-in-shadow-fleet-crackdown/",
-   "published": "2026-12-02T08:40:47+00:00",
-   "summary": "The European Union has extended its maritime campaign against Russia’s shadow fleet into the Arabian Sea, while fresh figures show Ukrainian attacks have reduced Russian oil refining activity to levels last seen in the 1990s. The EU’s Operation Atalanta, originally established to combat piracy off Somalia, carried out its first boarding of a suspected Russian …",
-   "source": "Splash247",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Norway calls for IMO action over growing zombie fleet",
-   "link": "https://splash247.com/norway-calls-for-imo-action-over-growing-zombie-fleet/",
-   "published": "2026-12-02T08:30:08+00:00",
-   "summary": "Ships that have long since been consigned to the scrapyard are making an unlikely comeback, with the Norwegian Shipowners’ Association calling for international action to combat the growing phenomenon of zombie ships. An investigation by Norwegian public broadcaster NRK has uncovered 46 cases of vessels appropriating the identities of ships that have been scrapped, including …",
-   "source": "Splash247",
-   "kind": "market",
-   "nordic": true
-  },
-  {
-   "title": "Centrica, Unipec ink LNG MoU",
-   "link": "https://lngprime.com/contracts-and-tenders/centrica-unipec-ink-lng-mou/200918/",
-   "published": "2026-12-02T08:04:37+00:00",
-   "summary": "Units of UK-based Centrica and China's Unipec have signed a memorandum of understanding to further develop and expand their LNG trading cooperation during 2027 and beyond.",
-   "source": "LNG Prime",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Panama’s calm before the drought",
-   "link": "https://splash247.com/panamas-calm-before-the-drought/",
-   "published": "2026-12-02T08:00:51+00:00",
-   "summary": "The canal is easing transit restrictions just as El Niño gathers strength, offering shipowners a potentially short-lived window of relief. Gabriel Fuentes, Erik Kolstad and Lea Svendsen crunch the numbers. Why is the Panama Canal relaxing restrictions in the middle of a strengthening El Niño, when the worst consequences for shipping may still be ahead? …",
-   "source": "Splash247",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Vale forecasts 3% drop in seaborne iron ore demand by 2030",
-   "link": "https://splash247.com/vale-forecasts-3-drop-in-seaborne-iron-ore-demand-by-2030/",
-   "published": "2026-12-02T07:45:00+00:00",
-   "summary": "Brazilian mining giant Vale expects global seaborne iron ore demand to shrink by nearly 3% by 2030, with weakening Chinese appetite for the steelmaking ingredient outweighing growth across emerging markets. Presenting its outlook at its annual investor event in New York on Tuesday, the miner forecast seaborne demand would fall from around 1.62bn tonnes this …",
-   "source": "Splash247",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Azane Fuel Solutions orders ammonia bunker barge trio in China",
-   "link": "",
-   "published": "2026-12-02T07:37:13+00:00",
-   "summary": "Shandong Xinneng Shipbuilding makes its debut ammonia bunkering vessel project",
-   "source": "Seatrade Maritime",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Derecktor Begins Construction of Chartwell-Designed USACE Survey Vessel",
-   "link": "https://maritime-executive.com/article/derecktor-begins-construction-of-chartwell-designed-usace-survey-vessel",
-   "published": "2026-12-02T01:32:53+00:00",
-   "summary": "Derecktor Shipyards, an American shipbuilder specializing in commercial and government vessels, began construction of a new survey vessel at its Mamar...",
-   "source": "Maritime Executive",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "TotalEnergies and RWE Merge Three German Sites Creating 5 GW Offshore Hub",
-   "link": "https://maritime-executive.com/article/totalenergies-and-rwe-merge-three-german-sites-creating-5-gw-offshore-hub",
-   "published": "2026-12-02T01:28:22+00:00",
-   "summary": "Two of the leading developers of offshore wind energy projects have agreed to combine their three projects in the planning stages to create a superclu...",
-   "source": "Maritime Executive",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Brabo Takes Delivery of World's First Fully Electric Hydrofoil Pilot Boat",
-   "link": "https://maritime-executive.com/article/brabo-takes-delivery-of-worlds-first-fully-electric-hydrofoil-pilot-boat",
-   "published": "2026-12-02T01:06:25+00:00",
-   "summary": "Brabo Group has taken delivery of the world's first fully electric hydrofoil pilot boat, the Artemis EF-12 Pilot, marking the first customer delivery...",
-   "source": "Maritime Executive",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "EDT Offshore Orders Subsea Construction Vessel From ZPMC",
-   "link": "https://maritime-executive.com/article/edt-offshore-orders-subsea-construction-vessel-from-zpmc",
-   "published": "2026-12-02T01:05:53+00:00",
-   "summary": "EDT Offshore today announced that it has signed a shipbuilding contract with ZPMC in Shanghai, China, for one Energy Subsea Construction Vessel, with...",
-   "source": "Maritime Executive",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "PortXchange Warns of Patchwork of Shipping Rules After COP31 Collapse",
-   "link": "https://maritime-executive.com/article/portxchange-warns-of-patchwork-of-shipping-rules-after-cop31-collapse",
-   "published": "2026-12-02T01:05:18+00:00",
-   "summary": "With the IMO's Net-Zero Framework back on the table from November 30, the organization's authority as shipping's global regulator is on the lineMariti...",
-   "source": "Maritime Executive",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "IMO Members Slow Walks Decarbonization to Frustration of Shipowners",
-   "link": "https://maritime-executive.com/article/imo-members-slow-walks-decarbonization-to-frustration-of-shipowners",
-   "published": "2026-12-01T23:46:11+00:00",
-   "summary": "The 85th session of the IMO’s Marine Environment Protection Committee got underway on Monday, November 30, in London, and confirmed what everyone knew...",
-   "source": "Maritime Executive",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "U.S. Center for Maritime Innovation Launches New Projects on Maritime Nuclear Readiness and Port Efficiency",
-   "link": "https://gcaptain.com/u-s-center-for-maritime-innovation-launches-new-projects-on-maritime-nuclear-readiness-and-port-efficiency/",
-   "published": "2026-12-01T23:40:28+00:00",
-   "summary": "The U.S. Center for Maritime Innovation (USCMI) has launched four new projects, three examining the potential of nuclear energy for maritime applications and one studying how information sharing systems can...",
-   "source": "gCaptain",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Nordic American Tankers eyes record year as earnings surge",
-   "link": "",
-   "published": "2026-12-01T23:08:38+00:00",
-   "summary": "Suezmax earnings double in fourth quarter as NAT forecasts record profits despite financial impact of a Black Sea drone attack.",
-   "source": "Seatrade Maritime",
-   "kind": "market",
-   "nordic": true
-  },
-  {
-   "title": "Jan De Nul takes world’s largest cable-laying vessel into operation",
-   "link": "https://www.hellenicshippingnews.com/jan-de-nul-takes-worlds-largest-cable-laying-vessel-into-operation/",
-   "published": "2026-12-01T22:51:00+00:00",
-   "summary": "Jan De Nul has commissioned its newest cable-laying vessel: Fleeming Jenkin. The vessel has a loading capacity of 28,000 tonnes, making her the world’s largest of her kind. Fleeming Jenkin will now head to South Korea to pick up the cables for her first major assignment: the BalWin4 project under TenneT Germany’s 2GW program. Subsea ...",
-   "source": "Hellenic Shipping News",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "EU Conducts Its First Boarding of Stateless Tanker in the Indian Ocean",
-   "link": "https://maritime-executive.com/article/eu-conducts-its-first-boarding-of-stateless-tanker-in-the-indian-ocean",
-   "published": "2026-12-01T22:23:10+00:00",
-   "summary": "The European Union is expanding its efforts to pressure the shadow tanker fleet, reporting that it conducted its first boarding and inspection of a ta...",
-   "source": "Maritime Executive",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Russian Diesel Tanker Turns Away From U.S. After Three-Week Standoff",
-   "link": "https://gcaptain.com/russian-diesel-tanker-turns-away-from-u-s-after-three-week-standoff/",
-   "published": "2026-12-01T22:07:05+00:00",
-   "summary": "The Agioi Fanendes tanker carrying Russian diesel has moved away after drifting off the US coast since November 9, although its new destination remains unclear, LSEG shipping data showed on Tuesday.",
-   "source": "gCaptain",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "MABUX: Bunker Market Could Trend Downwards in December",
-   "link": "https://www.hellenicshippingnews.com/mabux-bunker-market-could-trend-downwards-in-december/",
-   "published": "2026-12-01T22:00:59+00:00",
-   "summary": "November marked a gradual shift in the fundamental balance of the global bunker market, with downward pressure from recovering crude oil supplies and weakening global demand increasingly offsetting persistent geopolitical risks and regional fuel supply constraints. The key factors shaping global bunker price dynamics in November included: • Middle East Conflict: Continued instability around the ...",
-   "source": "Hellenic Shipping News",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Newbuilding Orders Remained Strong, While Bulkers In High Demand in the S&P Market",
-   "link": "https://www.hellenicshippingnews.com/newbuilding-orders-remained-strong-while-bulkers-in-high-demand-in-the-sp-market/",
-   "published": "2026-12-01T22:00:59+00:00",
-   "summary": "Both newbuilding orders and demand for secondhand ships ramped up over the past week, as the year nears its end. In its latest weekly report, shipbroker Banchero Costa said that “newbuilding activity remained healthy this week, with a total of 61 contracts reported across a broad range of sectors. Containership orders dominated the market, highlighted ...",
-   "source": "Hellenic Shipping News",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Missing Midnight: Banking Days, Time Zones and Contractual Deadlines",
-   "link": "https://www.hellenicshippingnews.com/missing-midnight-banking-days-time-zones-and-contractual-deadlines/",
-   "published": "2026-12-01T22:00:58+00:00",
-   "summary": "When does a banking day end? It is a question that appears simple enough, but when multiple time zones are included within the definition of a banking day – which time zone applies? A recent Commercial Court decision in the case Songa Product and Chemical Tankers IV AS v Gardsea Shipping Inc [2026] EWHC 1559 ...",
-   "source": "Hellenic Shipping News",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "IMO green bunker prospects diminish, with Net-Zero Framework facing more delays",
-   "link": "https://www.hellenicshippingnews.com/imo-green-bunker-prospects-diminish-with-net-zero-framework-facing-more-delays/",
-   "published": "2026-12-01T22:00:57+00:00",
-   "summary": "International Maritime Organization member states have decided against resuming an extraordinary session to adopt the Net-Zero Framework, all but ruling out finalizing the regulation in the coming days. The UN agency was scheduled to hold the Marine Environment Protection Committee’s 85th session Nov. 30-Dec. 3 while deciding on whether the extraordinary session, adjourned last year ...",
-   "source": "Hellenic Shipping News",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Orders for alternative fuelled ships hit two-year high in November",
-   "link": "",
-   "published": "2026-12-01T21:59:54+00:00",
-   "summary": "LNG dual fuel vessels form the largest portion of new orders according to DNV as regulatory uncertainty continues",
-   "source": "Seatrade Maritime",
-   "kind": "market",
-   "nordic": true
-  },
-  {
-   "title": "Transocean Closes Valaris Acquisition, Creating $16.5 Billion Offshore Drilling Giant",
-   "link": "https://gcaptain.com/transocean-closes-valaris-acquisition-creating-16-5-billion-offshore-drilling-giant/",
-   "published": "2026-12-01T21:54:52+00:00",
-   "summary": "Transocean has completed its acquisition of rival offshore drilling contractor Valaris, creating a combined company with an enterprise value of approximately $16.5 billion and a global fleet of 68 offshore...",
-   "source": "gCaptain",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "US Court Rules Deep-Sea Mining Approvals Violated Endangered Species Act",
-   "link": "https://maritime-executive.com/article/us-court-rules-deep-sea-mining-approvals-violated-endangered-species-act",
-   "published": "2026-12-01T21:39:56+00:00",
-   "summary": "A coalition of environmental groups has won two key court decisions in their efforts to challenge the Trump administration’s plans to open sections of...",
-   "source": "Maritime Executive",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "EU Takes Russian Shadow Fleet Crackdown to Indian Ocean With First Tanker Boarding",
-   "link": "https://gcaptain.com/eu-takes-russian-shadow-fleet-crackdown-to-indian-ocean-with-first-tanker-boarding/",
-   "published": "2026-12-01T21:11:08+00:00",
-   "summary": "The European Union has expanded its crackdown on Russia’s shadow fleet into the Indian Ocean, with naval forces assigned to Operation ATALANTA conducting their first-ever boarding of a suspected shadow...",
-   "source": "gCaptain",
    "kind": "market",
    "nordic": false
   }
