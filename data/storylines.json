@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T13:55:57+00:00",
+ "updated": "2027-01-02T12:36:26+00:00",
  "stories": [
   {
    "id": "lng-freight-slide",
@@ -19,8 +19,8 @@
     "LNG Shipping Market Under Pressure"
    ],
    "first_seen": "2026-12-06",
-   "last_update": "2027-01-01",
-   "days_running": 27,
+   "last_update": "2027-01-02",
+   "days_running": 28,
    "days_since_update": 0
   },
   {
@@ -43,8 +43,8 @@
    ],
    "first_seen": "2026-10-30",
    "last_update": "2026-12-06",
-   "days_running": 64,
-   "days_since_update": 26
+   "days_running": 65,
+   "days_since_update": 27
   },
   {
    "id": "imo-netzero-framework",
@@ -66,8 +66,8 @@
     "UK Government investing £121 million to advance cleaner shipping"
    ],
    "first_seen": "2026-11-24",
-   "last_update": "2027-01-01",
-   "days_running": 39,
+   "last_update": "2027-01-02",
+   "days_running": 40,
    "days_since_update": 0
   },
   {
@@ -88,8 +88,8 @@
     "MSC Buys Former ‘Newnew Polar Bear’, Vessel With Arctic and Baltic Sea Incident History"
    ],
    "first_seen": "2026-12-02",
-   "last_update": "2027-01-01",
-   "days_running": 31,
+   "last_update": "2027-01-02",
+   "days_running": 32,
    "days_since_update": 0
   },
   {
@@ -111,8 +111,8 @@
    ],
    "first_seen": "2026-11-19",
    "last_update": "2026-12-04",
-   "days_running": 44,
-   "days_since_update": 28
+   "days_running": 45,
+   "days_since_update": 29
   }
  ]
 }
