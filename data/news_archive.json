@@ -426,19 +426,6 @@
    "nordic": true
   },
   {
-   "title": "Diana Shipping Inc. Announces Time Charter Contract for m/v Newport News with Glencore",
-   "link": "https://newsweb.oslobors.no/message/688157",
-   "published": "2026-12-03T14:16:49+00:00",
-   "source": "Oslo Børs",
-   "ticker": "DIASH",
-   "company": "Diana Shipping Inc",
-   "category": "Press release",
-   "kind": "company",
-   "routine": false,
-   "rank": 2,
-   "nordic": true
-  },
-  {
    "title": "Höegh Autoliners ASA: Mandatory notification of transaction by primary insider",
    "link": "https://newsweb.oslobors.no/message/689965",
    "published": "2026-12-31T08:03:50+00:00",
@@ -879,19 +866,6 @@
    "routine": true,
    "rank": 8,
    "nordic": true
-  },
-  {
-   "title": "Rentefastsettelse",
-   "link": "https://newsweb.oslobors.no/message/688081",
-   "published": "2026-12-03T12:46:12+00:00",
-   "source": "Oslo Børs",
-   "ticker": "KCC",
-   "company": "Klaveness Combination Carriers ASA",
-   "category": "Interest rate adjustment",
-   "kind": "company",
-   "routine": true,
-   "rank": 8,
-   "nordic": true
   }
  ],
  "market": [
@@ -910,6 +884,42 @@
    "published": "2027-03-16T15:00:00+00:00",
    "summary": "",
    "source": "Seatrade Maritime",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Wallem Group Wins Contract to Operate Hong Kong's Kai Tak Cruise Terminal",
+   "link": "https://maritime-executive.com/article/wallem-group-wins-contract-to-operate-hong-kongs-kai-tak-cruise-terminal",
+   "published": "2027-01-02T16:20:24+00:00",
+   "summary": "Wallem Group, a leading global maritime partner, has won the contract to operate and manage Hong Kong’s Kai Tak Cruise Terminal from the Hong Kong Gov...",
+   "source": "Maritime Executive",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Block Energy Signs Farm-Out Agreement on Project III in Georgia",
+   "link": "https://maritime-executive.com/article/block-energy-signs-farm-out-agreement-on-project-iii-in-georgia",
+   "published": "2027-01-02T15:21:11+00:00",
+   "summary": "Block Energy plc (AIM: BLOE), the international oil and gas company with assets in Georgia and interests offshore Gabon, is pleased to announce that i...",
+   "source": "Maritime Executive",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "TISG Asia Looks Beyond Its Bid for The Italian Sea Group",
+   "link": "https://maritime-executive.com/article/tisg-asia-looks-beyond-its-bid-for-the-italian-sea-group",
+   "published": "2027-01-02T15:19:26+00:00",
+   "summary": "TISG Asia Investment Holding Limited (\"TISG Asia\") reflects on its six-month involvement in the proposed acquisition of The Italian Sea Group S.p.A.,...",
+   "source": "Maritime Executive",
+   "kind": "market",
+   "nordic": false
+  },
+  {
+   "title": "Gulf Shipping Crisis Enters Dangerous New Phase as U.S. Resumes Iran Offensive",
+   "link": "https://gcaptain.com/gulf-shipping-crisis-enters-dangerous-new-phase-as-u-s-resumes-iran-offensive/",
+   "published": "2027-01-02T14:34:33+00:00",
+   "summary": "The maritime security crisis in the Middle East escalated dramatically Saturday as Iran threatened oil export terminals across the Persian Gulf and Gulf of Oman, the U.S. military reportedly suspended...",
+   "source": "gCaptain",
    "kind": "market",
    "nordic": false
   },
@@ -1017,15 +1027,6 @@
    "link": "https://maritime-executive.com/article/port-of-troon-set-to-welcome-more-cruise-ships-in-2027",
    "published": "2026-12-31T19:49:00+00:00",
    "summary": "Associated British Ports (ABP), the UK's largest port operator, is preparing to welcome an increased number of cruise ships to the Port of Troon in 20...",
-   "source": "Maritime Executive",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "TISG Asia Looks Beyond Its Bid for The Italian Sea Group",
-   "link": "https://maritime-executive.com/article/tisg-asia-looks-beyond-its-bid-for-the-italian-sea-group",
-   "published": "2026-12-31T19:48:00+00:00",
-   "summary": "TISG Asia Investment Holding Limited (\"TISG Asia\") reflects on its six-month involvement in the proposed acquisition of The Italian Sea Group S.p.A.,...",
    "source": "Maritime Executive",
    "kind": "market",
    "nordic": false
@@ -10621,195 +10622,6 @@
    "published": "2026-12-03T19:14:10+00:00",
    "summary": "The Panama Canal Authority (ACP) is reinstating vessel draft restrictions less than a month after restoring full draft capacity at its Neopanamax locks, following exceptionally low rainfall that has renewed...",
    "source": "gCaptain",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "UK-Seized Shadow Fleet Tanker Still Laden With Russian Oil Five Months After Boarding",
-   "link": "https://gcaptain.com/uk-seized-shadow-fleet-tanker-still-laden-with-russian-oil-five-months-after-boarding/",
-   "published": "2026-12-03T17:25:15+00:00",
-   "summary": "More than five months after British forces seized the sanctioned oil tanker Smyrtos in the English Channel, the vessel remains anchored off England’s southern coast with more than 113,000 metric tons of...",
-   "source": "gCaptain",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Growing Ship Traffic Signals Acceptance of Iran’s Hormuz Toll Scheme",
-   "link": "https://gcaptain.com/people-are-willing-to-accept-the-iranian-traffic-system-lloyds-list-intelligence/",
-   "published": "2026-12-03T17:23:57+00:00",
-   "summary": "Growing traffic on the Iranian-controlled northern route through the Strait of Hormuz signals wider acceptance of Tehran's toll scheme, according to Lloyd's List Intelligence.",
-   "source": "gCaptain",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Germany Allows Energy Majors to Hand Back Costly Wind Leases",
-   "link": "https://gcaptain.com/germany-allows-energy-majors-to-hand-back-costly-wind-leases/",
-   "published": "2026-12-03T17:17:12+00:00",
-   "summary": "Germany said it will allow energy companies to hand back certain offshore wind leases that were awarded at high prices in recent years.",
-   "source": "gCaptain",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "MEPC 85: ‘Another delay must be avoided,’ says Everllence",
-   "link": "https://ship.energy/policy/mepc-85-another-delay-must-be-avoided-says-everllence/",
-   "published": "2026-12-03T16:48:11+00:00",
-   "summary": "Engine manufacturer Everllence says the maritime sector can ill-afford further procrastination at the International Maritime Organization’s (IMO) London headquarters during this week’s Marine Environment Protection Committee (MEPC 85) meeting. ‘Our hope is simple: a decision, not another delay,’ the company said in a statement sent to ship.energy. ‘Shipping needs a global, technology-neutral framework that creates a ",
-   "source": "Bunkerspot",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Everllence to supply propulsion packages for TT-Lines’ LNG-powered ferry pair",
-   "link": "https://ship.energy/energy/everllence-to-supply-propulsion-packages-for-tt-lines-lng-powered-ferry-pair/",
-   "published": "2026-12-03T16:00:25+00:00",
-   "summary": "Engine manufacturer Everllence has announced that China Merchants Jinling Shipyard in Nanjing has ordered its propulsion packages in connection with the construction of two LNG-powered Ro-Pax ferries for TT-Line. As previously reported by ship.energy, the German ferry signed a contract with the Chinese shipyard for one ‘Green Ship 2.0’ vessel last December and this was followed by an order for a second vessel in July",
-   "source": "Bunkerspot",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Panama Canal to adjust Neopanamax draft limit following record low November rainfall",
-   "link": "https://ship.energy/information/panama-canal-to-adjust-neopanamax-draft-limit-following-record-low-november-rainfall/",
-   "published": "2026-12-03T15:57:48+00:00",
-   "summary": "The Panama Canal Authority (ACP) has announced that the maximum authorised draft for vessels transiting the Neopanamax locks will change at the end of the month. As of 27 December, the draft limit will be 49 feet (14.94 metres), the ACP said in a shipping advisory issued yesterday (2 December). ‘The measure reflects current and projected levels of water at Gatun Lake for the coming weeks, as well as the low rainfall ",
-   "source": "Bunkerspot",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "CMA CGM chooses Wärtsilä hybrids for 10 new boxships",
-   "link": "",
-   "published": "2026-12-03T15:26:49+00:00",
-   "summary": "Ultra-large containerships will have Wärtsilä systems that optimise engine loading and minimise methane emissions.",
-   "source": "Seatrade Maritime",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "IMO Net-Zero Framework Faces Major Overhaul as Climate Talks Stall Again",
-   "link": "https://gcaptain.com/imo-net-zero-framework-faces-major-overhaul-as-climate-talks-stall-again/",
-   "published": "2026-12-03T15:24:38+00:00",
-   "summary": "Governments at the International Maritime Organization (IMO) are poised to further delay the adoption of global shipping emissions regulations, while reopening key provisions of the landmark Net-Zero Framework (NZF) agreed...",
-   "source": "gCaptain",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Diana lands Glencore charter for Newcastlemax",
-   "link": "",
-   "published": "2026-12-03T15:16:13+00:00",
-   "summary": "New York-listed owner upgrades gross charter rate for Newport News as it leaves scheduled dry dock.",
-   "source": "Seatrade Maritime",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Saronic Turns to Pemamek for $60M Automation Job at Port Alpha",
-   "link": "https://www.marinelink.com/news/saronic-turns-pemamek-m-automation-job-544777",
-   "published": "2026-12-03T14:40:22+00:00",
-   "summary": "Saronic has awarded Finnish company Pemamek a $60 million contract to supply automated steel fabrication lines for its Port Alpha shipyard under construction in Brownsville, Texas, as the company advances plans to expand U.S. shipbuilding capacity.The…",
-   "source": "MarineLink",
-   "kind": "market",
-   "nordic": true
-  },
-  {
-   "title": "Brussels spells out insurance rules for blacklisted vessels",
-   "link": "https://splash247.com/brussels-spells-out-insurance-rules-for-blacklisted-vessels/",
-   "published": "2026-12-03T14:38:19+00:00",
-   "summary": "The European Commission has clarified that sanctions against individual vessels do not prevent marine insurers from compensating third parties for damage caused by blacklisted ships, provided the claimants themselves are not subject to EU sanctions. In fresh guidance issued this week, Brussels drew a distinction between providing insurance services to sanctioned vessels and settling claims …",
-   "source": "Splash247",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Petredec Expands Fortitude Fleet with Ethylene Carriers",
-   "link": "https://www.marinelink.com/news/petredec-expands-fortitude-fleet-ethylene-544775",
-   "published": "2026-12-03T14:34:17+00:00",
-   "summary": "Petredec has completed its 2026 Fortitude newbuild programme with the delivery of two 24,000-cubic-metre liquefied ethylene gas carriers, expanding the fleet to 11 vessels capable of transporting ethylene and ethane.The sister vessels, Emblematic and Eleanor…",
-   "source": "MarineLink",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "CMA CGM Picks Wärtsilä Hybrid Systems for 10 LNG-Fueled Vessels",
-   "link": "https://www.marinelink.com/news/cma-cgm-picks-wrtsil-hybrid-systems-544774",
-   "published": "2026-12-03T14:28:54+00:00",
-   "summary": "Wärtsilä has secured an order to supply integrated hybrid propulsion systems for 10 new LNG-fueled container ships being built for CMA CGM at Dalian Shipbuilding Industry in China, as the shipping group seeks to improve fuel efficiency and reduce…",
-   "source": "MarineLink",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "OMS Group's 6,500-Tonne-Capacity Cable Layer Hits Water in Vietnam",
-   "link": "https://www.marinelink.com/news/oms-groups-tonnecapacity-cable-layer-hits-544773",
-   "published": "2026-12-03T14:22:55+00:00",
-   "summary": "OMS Group has launched its new fibre-optic cable laying vessel (CLV) CS Genesis in Haiphong, Vietnam, marking a construction milestone ahead of its planned delivery in 2027 as the company expands its submarine cable installation fleet.The purpose-built vessel…",
-   "source": "MarineLink",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "IMPA study clears Anschütz remote pilotage technology for simulations",
-   "link": "",
-   "published": "2026-12-03T14:07:32+00:00",
-   "summary": "Pilot-led international study set to test remote pilotage on Canada’s St. Lawrence River after technology passes readiness assessment.",
-   "source": "Seatrade Maritime",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "‘Wind assisted propulsion volumes are in Asia’ – says Norsepower’s CEO",
-   "link": "https://ship.energy/information/wind-assisted-propulsion-volumes-are-in-asia-says-norsepowers-ceo/",
-   "published": "2026-12-03T14:05:32+00:00",
-   "summary": "Rotor sail manufacturer Norsepower has informed ship.energy that China’s new carbon intensity reduction targets for ships on international voyages have triggered massive wind assisted propulsion (WAP) newbuilding programmes with Chinese ship owners, in an area where there have been ‘zero installations in the past’. In April, the Maritime Safety Administration of the People’s Republic of China announced a mandatory ca",
-   "source": "Bunkerspot",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "The Missing Link in Lifeboat Safety",
-   "link": "https://gcaptain.com/the-missing-link-in-lifeboat-safety/",
-   "published": "2026-12-03T13:49:38+00:00",
-   "summary": "A lack of standardised terminology and clear regulatory guidelines for davit suspension parts is creating a safety-critical point of failure for lifeboats. Paul Watkins, Global Regulatory & Compliance Manager at...",
-   "source": "gCaptain",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Proof that change is possible",
-   "link": "",
-   "published": "2026-12-03T13:41:50+00:00",
-   "summary": "Progress on inclusion in maritime is slow, and too many women still walk into rooms where they are overlooked. But some companies are getting it right, and their example carries lessons for the whole industry, writes Sanjam Sahi Gupta, founder of Maritime SheEO.",
-   "source": "Seatrade Maritime",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Baltic Dry Index climbs to 3229 up 89 points",
-   "link": "https://www.hellenicshippingnews.com/baltic-dry-index-climbs-to-3229-up-89-points/",
-   "published": "2026-12-03T13:00:02+00:00",
-   "summary": "Today, Thursday, December 3 2026, the Baltic Dry Index climbed 89 points, 3229 points. Baltic Dry Index is compiled by the London-based Baltic Exchange and covers prices for transported cargo such as coal, grain and iron ore. The index is based on a daily survey of agents all over the world. Baltic Dry hit a ...",
-   "source": "Hellenic Shipping News",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Naming ceremony for Qatar Energy LNG dual fuel carriers",
-   "link": "https://ship.energy/energy/naming-ceremony-for-qatar-energy-lng-dual-fuel-carriers/",
-   "published": "2026-12-03T12:42:59+00:00",
-   "summary": "“K” Line has announced that a naming ceremony for two LNG dual fuel vessels for Qatar Energy – Al Mazrooah and Qaffal – was held at HD Hyundai Heavy Industries Co. in South Korea on 2 December. The 174,000 cubic metre LNG carriers are the eleventh and twelfth in a series of 12 LNG vessels that “K” Line has been building for Qatar Energy, and Al Mazrooah is one of three vessels in the series that will be managed by “K",
-   "source": "Bunkerspot",
-   "kind": "market",
-   "nordic": false
-  },
-  {
-   "title": "Wan Hai Lines inaugurates new berths at the Port of Kaohsiung",
-   "link": "",
-   "published": "2026-12-03T12:39:01+00:00",
-   "summary": "The new terminal doubles handling capacity to the 2 million teu",
-   "source": "Seatrade Maritime",
    "kind": "market",
    "nordic": false
   }

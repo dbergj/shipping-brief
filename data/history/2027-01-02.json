@@ -2,7 +2,7 @@
  "date": "2027-01-02",
  "values": {
   "brent": 90.33,
-  "wti": 80.64,
+  "wti": 80.82,
   "ttf": 63.8,
   "henry_hub": 2.697,
   "coal_api2": 124.75,
@@ -19,6 +19,6 @@
   "vlsfo_fuj": 799.5,
   "vlsfo_hou": 733.5,
   "refining_margin": 41.73,
-  "brent_wti_spread": 9.69
+  "brent_wti_spread": 9.51
  }
 }
